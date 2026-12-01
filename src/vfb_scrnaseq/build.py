@@ -102,10 +102,11 @@ def build_entities(project: str) -> list[dict]:
         # VFB Site node CURIE (e.g. GEO -> vfb:GEO = http://virtualflybrain.org/reports/GEO);
         # the schema's `site` owl.fstring emits hasDbXref->site annotated with the accession.
         dataset["site"] = f"vfb:{d['site']}"
-    if ds_cfg.get("licence"):
-        if ds_cfg["licence"] not in LICENCES:
-            raise ValueError(f"licence {ds_cfg['licence']!r} has no VFB License node; known: {sorted(LICENCES)}")
-        dataset["licence"] = LICENCES[ds_cfg["licence"]]
+    # Required: the licence stated with the data, else the standard CC-BY-4.0.
+    if ds_cfg.get("licence") not in LICENCES:
+        raise ValueError(f"dataset.licence {ds_cfg.get('licence')!r} has no VFB License node "
+                         f"(use the stated licence, else CC-BY-4.0); known: {sorted(LICENCES)}")
+    dataset["licence"] = LICENCES[ds_cfg["licence"]]
     if ds_cfg.get("assay_type"):
         dataset["assay_type"] = ds_cfg["assay_type"]
     if ds_counts:
