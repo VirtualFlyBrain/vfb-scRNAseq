@@ -607,8 +607,9 @@ annotations are the linkml-owl input format the schema was authored for.
 VFBquery, 2026-10-22; the old FlyBase/SCEA files did the same):
 
 - **Licence** as VFB's License individual, not the licence URL: `dc:licence`
-  `vfb:VFBlicense_CC_BY_4_0` (`build.LICENCES`, keyed by the config's `licence`; an
-  unknown licence fails the build). VFB's term info takes the logo and legal-code
+  `vfb:VFBlicense_CC_BY_4_0` (`build.LICENCES`, keyed by the config's `licence`). Every
+  Dataset has one: the licence stated with the data, else the standard CC-BY-4.0; a
+  missing or unknown licence fails the build. VFB's term info takes the logo and legal-code
   link from that node.
 - **Dataset names** are unique: "scRNAseq data from <Author> (<year>)", plus the
   config's `dataset.label_qualifier` where one paper has several datasets (the Fly
