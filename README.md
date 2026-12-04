@@ -235,7 +235,7 @@ uv run python scripts/write_fbgn_list.py --check         # FBgn list covers ever
 
 # the weekly release checks (also run by .github/workflows/fbbt-release-check.yml)
 uv run python scripts/check_fbbt_release.py [--force] [--dry-run]
-uv run python scripts/check_flybase_release.py [--dry-run]   # opens an issue on change
+uv run python scripts/check_flybase_release.py [--dry-run] [--epseq PATH]   # one issue per FlyBase release
 ```
 
 Cell-type FBbt mapping itself runs as Claude Code subagents (`map-clusters-to-fbbt`)

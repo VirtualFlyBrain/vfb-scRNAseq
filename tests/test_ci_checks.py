@@ -176,11 +176,18 @@ def test_pending_request_still_open_waits(tmp_path, monkeypatch):
     assert mod.check_pending(rel) is False and opened == []
 
 
-# --- FlyBase release -> gene id reminder ----------------------------------------
+# --- FlyBase release -> one issue: gene ids, FlyBase ids, FBdv/FBcv, checklist --------
 
-def _flybase(tmp_path, monkeypatch, website, lookup):
+OWL = ('<owl:NamedIndividual rdf:about="http://virtualflybrain.org/reports/VFBseq_1">'
+       '<rdf:type rdf:resource="http://virtualflybrain.org/reports/VFBexp_FBtp0000001FBtp0000002"/>'
+       '<x rdf:resource="http://flybase.org/reports/FBst0000003"/>'
+       '<y rdf:resource="http://purl.obolibrary.org/obo/FBdv_00005369"/>'
+       '<z rdf:resource="http://purl.obolibrary.org/obo/FBcv_0009018"/></owl:NamedIndividual>')
+
+
+def _flybase(tmp_path, monkeypatch, website, lookup, status=None, terms=None, epseq=None):
     mod = _script("check_flybase_release")
-    ug = mod.ug
+    ug, fi = mod.ug, mod.fi
     proj = tmp_path / "projects" / "p"
     proj.mkdir(parents=True)
     (proj / "gene_id_map.tsv").write_text(
@@ -188,10 +195,17 @@ def _flybase(tmp_path, monkeypatch, website, lookup):
         "input_fbgn\tinput_symbol\tstatus\tcurrent_fbgn\tcurrent_symbol\n"
         "FBgn0000001\ta\tcurrent\tFBgn0000001\ta\n"
         "FBgn0000002\tb\tcurrent\tFBgn0000002\tb\n")
+    (tmp_path / "metadata").mkdir()
+    (tmp_path / "metadata" / "vfb_scRNAseq_metadata_p.owl").write_text(OWL)
     monkeypatch.setattr(mod, "REPO_ROOT", tmp_path)
     monkeypatch.setattr(mod, "RECORD", tmp_path / "checks" / "flybase_release_check.json")
+    monkeypatch.setattr(mod.time, "sleep", lambda s: None)
     monkeypatch.setattr(ug, "flybase_release", lambda: website)
     monkeypatch.setattr(ug, "chado_lookup", lookup)
+    monkeypatch.setattr(mod, "_epseq_files", lambda local: epseq or ({}, {}))
+    monkeypatch.setattr(fi, "chado_status", status or (lambda ids: {i: {"status": "current"} for i in ids}))
+    monkeypatch.setattr(fi, "obo_terms", lambda prefix: terms or {
+        "FBdv:00005369": {"is_obsolete": False}, "FBcv:0009018": {"is_obsolete": False}})
     opened = []
 
     class _Fbbt:
@@ -204,6 +218,10 @@ def _flybase(tmp_path, monkeypatch, website, lookup):
     return mod, opened
 
 
+def _same(ids):
+    return {"FBgn0000001": [("current", "FBgn0000001", "a")], "FBgn0000002": [("current", "FBgn0000002", "b")]}
+
+
 def test_flybase_newer_release_with_changes_opens_issue_once(tmp_path, monkeypatch):
     def lookup(ids):   # FBgn0000002 retired into FBgn0000009; FBgn0000001 renamed
         return {"FBgn0000001": [("current", "FBgn0000001", "a2")],
@@ -212,45 +230,99 @@ def test_flybase_newer_release_with_changes_opens_issue_once(tmp_path, monkeypat
     assert mod.main() == 0 and len(opened) == 1
     title, body = opened[0]
     assert "FB2026_04" in title and "1 id change(s)" in body and "1 symbol change(s)" in body
-    assert "update_gene_ids.py    --project p" in body and "check_merged_genes.py --project p" in body
+    assert "for p in p; do" in body and "update_gene_ids.py    --project $p" in body
+    assert "check_merged_genes.py --project $p" in body
+    assert "3 FlyBase ids" in body and "all current" in body          # FBst + the 2 driver class parts
+    assert "make fb_downloads FB_RELEASE=FB2026_04" in body and "`fb_2026_04`" in body and "scrnaseq-publish" in body
     assert mod.main() == 0 and len(opened) == 1                      # same release: not re-reported
 
 
-def test_flybase_newer_release_no_changes_records_without_issue(tmp_path, monkeypatch):
-    def lookup(ids):
-        return {"FBgn0000001": [("current", "FBgn0000001", "a")],
-                "FBgn0000002": [("current", "FBgn0000002", "b")]}
-    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", lookup)
-    assert mod.main() == 0 and opened == []
+def test_flybase_newer_release_no_changes_still_opens_checklist(tmp_path, monkeypatch):
+    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", _same)
+    assert mod.main() == 0 and len(opened) == 1
+    body = opened[0][1]
+    assert "No gene id or symbol used by the expression output changed" in body and "for p in" not in body
+    assert "Release checklist" in body
     assert json.loads((tmp_path / "checks" / "flybase_release_check.json").read_text())["release"] == "FB2026_04"
+
+
+def test_flybase_ids_not_current_are_listed(tmp_path, monkeypatch):
+    def status(ids):
+        return {i: ({"status": "replaced", "replaced_by": ["FBtp0000009"]} if i == "FBtp0000002" else
+                    {"status": "obsolete"} if i == "FBst0000003" else {"status": "current"}) for i in ids}
+    terms = {"FBdv:00005369": {"is_obsolete": True, "replaced_by": [], "consider": ["FBdv:00000001"]},
+             "FBcv:0009018": {"is_obsolete": False}}
+    epseq = ({}, {"vfb_EPseq_metadata_e.owl": OWL})
+    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", _same,
+                           status=status, terms=terms, epseq=epseq)
+    assert mod.main() == 0
+    body = opened[0][1]
+    assert "| FBtp0000002 | replaced by FBtp0000009 |" in body
+    assert "| FBst0000003 | obsolete |" in body
+    assert "vfb-EPseq-ontology `vfb_EPseq_metadata_e.owl`" in body
+    assert "| FBdv:00005369 | obsolete (consider FBdv:00000001) |" in body
+    rec = json.loads((tmp_path / "checks" / "flybase_release_check.json").read_text())
+    assert rec["ids_not_current"]["flybase"] == ["FBst0000003", "FBtp0000002"]
 
 
 def test_flybase_chado_unreachable_still_opens_issue(tmp_path, monkeypatch):
     def lookup(ids):
         raise FileNotFoundError("psql")
+
+    def status(ids):
+        raise FileNotFoundError("psql")
+    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", lookup, status=status)
+    assert mod.main() == 0 and len(opened) == 1
+    body = opened[0][1]
+    assert "Not checked" in body and "Chado could not be queried" in body
+    assert "for p in p; do" in body                                  # commands for every map behind
+
+
+def test_flybase_transient_failure_is_retried(tmp_path, monkeypatch):
+    calls = []
+
+    def lookup(ids):
+        calls.append(1)
+        if len(calls) == 1:
+            raise ConnectionError("dropped")
+        return _same(ids)
     mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", lookup)
-    assert mod.main() == 0 and len(opened) == 1 and "could not be queried" in opened[0][1]
+    assert mod.main() == 0 and len(calls) == 2 and "Not checked" not in opened[0][1]
 
 
-def test_flybase_maps_current_records_release_once(tmp_path, monkeypatch):
+def test_flybase_maps_current_opens_checklist_once(tmp_path, monkeypatch):
     mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_03, released September 17, 2026",
                            lambda ids: (_ for _ in ()).throw(AssertionError("queried")))
     out = tmp_path / "gh_output"
     monkeypatch.setenv("GITHUB_OUTPUT", str(out))
-    record = tmp_path / "checks" / "flybase_release_check.json"
-    assert mod.main() == 0 and opened == []
-    rec = json.loads(record.read_text())
-    assert rec["release"] == "FB2026_03" and rec["maps_current"] is True
+    assert mod.main() == 0 and len(opened) == 1 and "already at FB2026_03" in opened[0][1]
     assert out.read_text() == "changed=true\n"
     assert mod.main() == 0 and out.read_text() == "changed=true\nchanged=false\n"   # once per release
+    assert len(opened) == 1
 
 
-def test_flybase_maps_current_dry_run_writes_nothing(tmp_path, monkeypatch):
-    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_03, released September 17, 2026",
-                           lambda ids: (_ for _ in ()).throw(AssertionError("queried")))
+def test_flybase_dry_run_writes_nothing(tmp_path, monkeypatch):
+    mod, opened = _flybase(tmp_path, monkeypatch, "FB2026_04, released December 1, 2026", _same)
     monkeypatch.setattr("sys.argv", ["check_flybase_release.py", "--dry-run"])
-    assert mod.main() == 0 and opened == []
+    assert mod.main() == 0
     assert not (tmp_path / "checks" / "flybase_release_check.json").exists()
+
+
+def test_flybase_ids_parsing():
+    from vfb_scrnaseq import flybase_ids as fi
+    found = fi.referenced_ids(OWL)
+    assert found == {"flybase": {"FBtp0000001", "FBtp0000002", "FBst0000003"},
+                     "FBdv": {"FBdv:00005369"}, "FBcv": {"FBcv:0009018"}}
+    rows = [("FBal1", "feature", "f"), ("FBgn2", "feature", "t"), ("FBgn2", "replaced", "FBgn9"),
+            ("FBst3", "stock", "t"), ("FBrf4", "pub", "false")]
+    assert fi.classify_rows(["FBal1", "FBgn2", "FBst3", "FBrf4", "FBzz5"], rows) == {
+        "FBal1": {"status": "current"}, "FBgn2": {"status": "replaced", "replaced_by": ["FBgn9"]},
+        "FBst3": {"status": "obsolete"}, "FBrf4": {"status": "current"}, "FBzz5": {"status": "missing"}}
+    terms = fi.parse_obo("format-version: 1.2\n\n[Term]\nid: FBdv:1\nname: a\nis_obsolete: true\n"
+                         "replaced_by: FBdv:2\n\n[Term]\nid: FBdv:2\nname: b\n\n[Typedef]\nid: r\n")
+    assert fi.term_status(["FBdv:1", "FBdv:2", "FBdv:3"], terms) == {
+        "FBdv:1": {"status": "replaced", "replaced_by": ["FBdv:2"]}, "FBdv:2": {"status": "current"},
+        "FBdv:3": {"status": "missing"}}
 
 
 def test_gene_ids_by_symbol(monkeypatch):
