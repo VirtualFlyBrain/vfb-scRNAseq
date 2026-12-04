@@ -971,15 +971,31 @@ ids where the requested labels are found in the release, and the closing reason 
 "completed"), and marks the request `released` so it is reported once. A request closed
 after the release waits for the next one.
 
-It also checks **FlyBase releases** (`scripts/check_flybase_release.py`): if flybase.org
-reports a release newer than the one recorded in the projects' `gene_id_map.tsv`
-headers, it re-classifies each project's input gene ids against FlyBase Chado (the
-committed maps list them, so no GEO files are needed) and, if any id or symbol used by
-the expression output changed, opens an issue with the counts and the commands to run
-(`update_gene_ids.py` → `check_merged_genes.py` → `build_expression.py` → `build_rdf.py`). No change → the
-release is recorded without an issue; Chado unreachable from CI → the issue is opened
-without counts. Maps already at the current release → the release is recorded (nothing to
-check). `checks/flybase_release_check.json` makes each release handled once.
+It also checks **FlyBase releases** (`scripts/check_flybase_release.py`). When flybase.org
+reports a release newer than the one recorded in `checks/flybase_release_check.json`, it
+opens one issue in this repo for the release (each release is handled once), covering this
+repo and vfb-EPseq-ontology (read from its `main` on GitHub):
+
+1. **Gene ids:** each project's input gene ids (or symbols) whose `gene_id_map.tsv` is at an
+   older release are re-classified against FlyBase Chado (the committed maps list them, so no
+   source files are needed); the issue gives the counts of changed ids and symbols and the
+   commands to update the projects that changed (`update_gene_ids.py` →
+   `check_merged_genes.py` → `build_expression.py` → `build_rdf.py`; EPseq's
+   `update_gene_ids.py` → `build.py`).
+2. **FlyBase ids:** every FlyBase id in the built metadata files (alleles, constructs,
+   insertions, split combinations, stocks, strains, pubs, and the parts of `VFBexp_` driver
+   class ids) is looked up in Chado (`src/vfb_scrnaseq/flybase_ids.py`); obsolete, missing or
+   replaced ids are listed with the files that use them.
+3. **FBdv and FBcv terms** in the metadata files are checked against those ontologies'
+   current releases (obsolete terms listed with replaced_by / consider).
+4. **Release checklist:** the vfb-scRNAseq-gene-annotations release, after replacing its
+   FlyBase files (the gene groups OBO by hand from FlyBase svn, which needs a login; the
+   gene/transcript, GO and gene group files with `make fb_downloads`), then
+   `scrnaseq-publish` and, if EPseq changed, `epseq-publish`.
+
+The issue is opened even when nothing changed, because the gene annotations need a release
+for each FlyBase release (labels, synonyms, GO and gene group annotations). Network calls are
+retried; a check that still cannot run (Chado or GitHub unreachable) is named in the issue.
 The full rebuild is not automated (it needs the GEO matrices / h5ad files and ROBOT).
 Not run on PRs: it needs OLS, which is
 sometimes unavailable.
