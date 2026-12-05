@@ -293,9 +293,8 @@ def issue_body(full: str, release: str, maps: list[dict], genes: dict, genes_err
         f"  - [ ] `sh run.sh make fb_downloads FB_RELEASE={release}` (gene/transcript mapping, GO and "
         f"gene group files); check it prints `{fb}` (and a recent GO date)",
         "- [ ] gene-annotations GitHub release (`vYYYY-MM-DD`, the three OWL files attached)",
-        "- [ ] `argo -n pipeline submit --from wftmpl/scrnaseq-publish` (the genes file and "
-        "vfb-scRNAseq's dataset files)",
-        "- [ ] `epseq-publish` if any EPseq project was rebuilt",
+        "- [ ] `argo -n pipeline submit --from wftmpl/genes-publish` (the genes file)",
+        "- [ ] `scrnaseq-publish` / `epseq-publish` if any vfb-scRNAseq / EPseq project was rebuilt",
         "- [ ] after the next VFB data release: spot-check a renamed gene and a changed id on VFB",
         "", "_Opened automatically by the weekly release check (`scripts/check_flybase_release.py`)._"]
     return "\n".join(lines)

@@ -233,7 +233,7 @@ def test_flybase_newer_release_with_changes_opens_issue_once(tmp_path, monkeypat
     assert "for p in p; do" in body and "update_gene_ids.py    --project $p" in body
     assert "check_merged_genes.py --project $p" in body
     assert "3 FlyBase ids" in body and "all current" in body          # FBst + the 2 driver class parts
-    assert "make fb_downloads FB_RELEASE=FB2026_04" in body and "`fb_2026_04`" in body and "scrnaseq-publish" in body
+    assert "make fb_downloads FB_RELEASE=FB2026_04" in body and "`fb_2026_04`" in body and "wftmpl/genes-publish" in body
     assert mod.main() == 0 and len(opened) == 1                      # same release: not re-reported
 
 
