@@ -990,8 +990,8 @@ repo and vfb-EPseq-ontology (read from its `main` on GitHub):
    current releases (obsolete terms listed with replaced_by / consider).
 4. **Release checklist:** the vfb-scRNAseq-gene-annotations release, after replacing its
    FlyBase files (the gene groups OBO by hand from FlyBase svn, which needs a login; the
-   gene/transcript, GO and gene group files with `make fb_downloads`), then
-   `scrnaseq-publish` and, if EPseq changed, `epseq-publish`.
+   gene/transcript, GO and gene group files with `make fb_downloads`), then `genes-publish`
+   (the genes file), and `scrnaseq-publish` / `epseq-publish` for any rebuilt datasets.
 
 The issue is opened even when nothing changed, because the gene annotations need a release
 for each FlyBase release (labels, synonyms, GO and gene group annotations). Network calls are

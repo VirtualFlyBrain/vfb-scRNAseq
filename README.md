@@ -259,8 +259,10 @@ automatically. After a change to `metadata/` or `expression/` is merged:
    `argo -n pipeline submit --from wftmpl/scrnaseq-publish`. It publishes this repo's
    `main` (`scripts/release_files.py`: `VFB_scRNAseq_metadata_<project>.owl` and the
    unzipped `VFB_scRNAseq_exp_<project>.owl`, replacing every earlier
-   `VFB_scRNAseq_*` dataset file) and the committed `VFB_scRNAseq_genes.owl` of
-   [vfb-scRNAseq-gene-annotations](https://github.com/VirtualFlyBrain/vfb-scRNAseq-gene-annotations).
+   `VFB_scRNAseq_*` dataset file). The genes file, `VFB_scRNAseq_genes.owl` from
+   [vfb-scRNAseq-gene-annotations](https://github.com/VirtualFlyBrain/vfb-scRNAseq-gene-annotations),
+   is published separately, after a release there, by the `genes-publish` workflow:
+   `argo -n pipeline submit --from wftmpl/genes-publish`.
 2. The change reaches the site with the next VFB data release, which reads the files
    from the OWL server.
 
