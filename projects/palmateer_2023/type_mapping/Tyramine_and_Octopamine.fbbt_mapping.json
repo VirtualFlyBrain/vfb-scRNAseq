@@ -1,0 +1,28 @@
+{
+  "cluster_label": "Tyramine and Octopamine",
+  "working_definition": "fru P1-expressing tyraminergic/octopaminergic neurons at 48 h APF, identified by Tdc2 expression and named Tyramine and Octopamine by the authors (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": ["Tyramine and Octopamine", "adult tyraminergic neuron", "adult octopaminergic neuron"],
+  "best_match": {
+    "fbbt_term": "adult tyraminergic neuron",
+    "fbbt_id": "FBbt:00058204",
+    "fbbt_definition": "Any tyraminergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult octopaminergic neuron",
+      "fbbt_id": "FBbt:00058203",
+      "fbbt_definition": "Any octopaminergic neuron of the adult.",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "A group named for two transmitter classes (Tdc2+ cells may be either), so mapped to both (rule 3); adult terms from the pharate adult stage.",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00058204 adult tyraminergic neuron and FBbt:00058203 adult octopaminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

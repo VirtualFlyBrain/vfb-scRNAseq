@@ -1,0 +1,32 @@
+{
+  "cluster_label": "full_93",
+  "working_definition": "fru P1-expressing neurons at 48 h APF with both serotonergic (SerT) and tyraminergic/octopaminergic (Tdc2) marker gene expression, named Serotonin and Octopamine by the authors (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": [
+    "Serotonin and Octopamine",
+    "adult serotonergic neuron",
+    "adult octopaminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult serotonergic neuron",
+    "fbbt_id": "FBbt:00049526",
+    "fbbt_definition": "Any serotonergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult octopaminergic neuron",
+      "fbbt_id": "FBbt:00058203",
+      "fbbt_definition": "Any octopaminergic neuron of the adult.",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "A group named for two co-expressed transmitter classes, so mapped to both (rule 3: e.g. Mip/ITP); adult terms from the pharate adult stage.",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00049526 adult serotonergic neuron and FBbt:00058203 adult octopaminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

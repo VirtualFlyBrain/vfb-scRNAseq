@@ -1,0 +1,20 @@
+{
+  "cluster_label": "Dopamine",
+  "working_definition": "fru P1-expressing dopaminergic neurons at 48 h APF, identified by DAT and/or ple expression (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": ["Dopamine", "dopaminergic neuron", "adult dopaminergic neuron"],
+  "best_match": {
+    "fbbt_term": "adult dopaminergic neuron",
+    "fbbt_id": "FBbt:00058206",
+    "fbbt_definition": "Any dopaminergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters dopaminergic (Dopamine); adult term from the pharate adult stage (48 h APF).",
+  "other_candidates": [
+    {"fbbt_term": "dopaminergic neuron", "fbbt_id": "FBbt:00005131", "fbbt_definition": "Any neuron that is capable of some dopamine secretion, neurotransmission.", "reason_rejected": "Stage-independent parent; the adult term applies."}
+  ],
+  "recommendation": "Map to FBbt:00058206 adult dopaminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

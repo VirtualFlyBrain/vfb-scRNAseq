@@ -1,0 +1,40 @@
+{
+  "cluster_label": "full_21",
+  "working_definition": "fru P1-expressing cluster at 48 h APF that the authors place in the VNC (Hox markers) and that expresses doublesex, so given both names (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": [
+    "VNC, dsx",
+    "adult doublesex neuron",
+    "adult VNC neuron",
+    "adult abdominal doublesex neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult doublesex neuron",
+    "fbbt_id": "FBbt:00047347",
+    "fbbt_definition": "Doublesex-expressing neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult VNC neuron",
+      "fbbt_id": "FBbt:00059289",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that has its soma located in some adult ventral nerve cord cell body rind (FBbt:00111082).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), as for its single-name clusters (dsx, VNC). Not narrowed to the abdominal dsx neurons: the authors name no segment.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult abdominal doublesex neuron",
+      "fbbt_id": "FBbt:00053219",
+      "fbbt_definition": "Doublesex neuron of the adult abdominal ganglion.",
+      "reason_rejected": "The authors name no segment."
+    }
+  ],
+  "recommendation": "Map to FBbt:00047347 adult doublesex neuron and FBbt:00059289 adult VNC neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

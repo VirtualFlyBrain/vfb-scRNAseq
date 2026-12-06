@@ -1,0 +1,29 @@
+{
+  "cluster_label": "full_36",
+  "working_definition": "fru P1-expressing neurons at 48 h APF with Insulin-like peptide 7 (Ilp7) as a marker gene (two clusters in each analysis; Palmateer et al. 2023, Figure 8B). Ilp7 is expressed in fru P1 neurons of both sexes, including abdominal ganglion neurons. The male analysis spells one cluster IIp7_1.",
+  "searches_performed": [
+    "Ilp7",
+    "Ilp7 neuron",
+    "adult Ilp7 neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult Ilp7 neuron",
+    "fbbt_id": "FBbt:00047231",
+    "fbbt_definition": "Ilp7 neuron of the adult. These are found in the abdominal neuromere. There is one dorsal pair of cells, four lateral pairs of cells and a posterior cluster of cells.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters for Ilp7; adult term from the pharate adult stage.",
+  "other_candidates": [
+    {
+      "fbbt_term": "Ilp7 neuron",
+      "fbbt_id": "FBbt:00047229",
+      "fbbt_definition": "Neuron that expresses Ilp7.",
+      "reason_rejected": "Stage-independent parent."
+    }
+  ],
+  "recommendation": "Map to FBbt:00047231 adult Ilp7 neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

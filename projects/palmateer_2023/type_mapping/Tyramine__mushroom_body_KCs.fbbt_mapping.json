@@ -1,0 +1,28 @@
+{
+  "cluster_label": "Tyramine, mushroom body KCs",
+  "working_definition": "fru P1-expressing cluster at 48 h APF (full analysis, cluster 51) that the authors identify as tyraminergic/octopaminergic (Tdc2) and also as a mushroom body Kenyon cell cluster ('one of the tyraminergic/octopaminergic clusters, cluster 51, is also identified as a mushroom body KC cluster'; Palmateer et al. 2023).",
+  "searches_performed": ["Tyramine, mushroom body KCs", "adult tyraminergic neuron", "adult Kenyon cell"],
+  "best_match": {
+    "fbbt_term": "adult tyraminergic neuron",
+    "fbbt_id": "FBbt:00058204",
+    "fbbt_definition": "Any tyraminergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult Kenyon cell",
+      "fbbt_id": "FBbt:00049825",
+      "fbbt_definition": "Kenyon cell of the adult mushroom body.",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "The authors give the cluster both names (Tyramine; mushroom body KCs, no subtype), so it is mapped to both classes (rule 3); adult terms from the pharate adult stage.",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00058204 adult tyraminergic neuron and FBbt:00049825 adult Kenyon cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

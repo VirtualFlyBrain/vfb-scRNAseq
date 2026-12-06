@@ -1,0 +1,41 @@
+{
+  "cluster_label": "full_73",
+  "working_definition": "fru P1-expressing cluster at 48 h APF that meets the authors' serotonergic (SerT), octopaminergic (Tdc2) and alpha/beta Kenyon cell marker criteria, so given both names (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": [
+    "Serotonin and Octopamine, ab_KCs",
+    "adult serotonergic neuron",
+    "adult octopaminergic neuron",
+    "alpha/beta Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult serotonergic neuron",
+    "fbbt_id": "FBbt:00049526",
+    "fbbt_definition": "Any serotonergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult octopaminergic neuron",
+      "fbbt_id": "FBbt:00058203",
+      "fbbt_definition": "Any octopaminergic neuron of the adult.",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    },
+    {
+      "fbbt_term": "alpha/beta Kenyon cell",
+      "fbbt_id": "FBbt:00100248",
+      "fbbt_definition": "Mushroom body neuron that bifurcates at the anterior end of the pedunculus and projects into the alpha and beta lobes of the adult mushroom body (Lee et al., 1999).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "The authors give the cluster both names, so it is mapped to each class (rule 3), as for its single-name clusters (Serotonin and Octopamine, ab_KCs).",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00049526, FBbt:00058203 and FBbt:00100248.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

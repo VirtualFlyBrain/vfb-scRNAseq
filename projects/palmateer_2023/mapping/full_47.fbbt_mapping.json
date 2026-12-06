@@ -1,0 +1,30 @@
+{
+  "cluster_label": "full_47",
+  "working_definition": "fru P1-expressing neurons at 48 h APF with doublesex (dsx) as a marker gene, named dsx by the authors (Palmateer et al. 2023: 'we annotate clusters as ... those that express doublesex'; Source data 3).",
+  "searches_performed": [
+    "dsx",
+    "doublesex neuron",
+    "adult doublesex neuron",
+    "dsx neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult doublesex neuron",
+    "fbbt_id": "FBbt:00047347",
+    "fbbt_definition": "Doublesex-expressing neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters for dsx expression; adult term from the pharate adult stage. They discuss candidate dsx ∩ fru P1 populations (e.g. TN1/TN2, pC1/pC2) for subclusters only.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult brain doublesex neuron",
+      "fbbt_id": "FBbt:00053229",
+      "fbbt_definition": "Doublesex neuron of the adult brain.",
+      "reason_rejected": "The CNS sample includes the VNC; the clusters are not placed in the brain."
+    }
+  ],
+  "recommendation": "Map to FBbt:00047347 adult doublesex neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

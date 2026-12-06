@@ -1,0 +1,36 @@
+{
+  "cluster_label": "full_33",
+  "working_definition": "fru P1-expressing gamma Kenyon cells of the mushroom body at 48 h APF: clusters with ey and/or Dop1R2, sNPF and/or Fas2, and trio as marker genes (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": [
+    "y_KCs",
+    "gamma Kenyon cell",
+    "adult gamma Kenyon cell",
+    "Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult gamma Kenyon cell",
+    "fbbt_id": "FBbt:00049828",
+    "fbbt_definition": "Gamma Kenyon cell of the adult mushroom body. It develops from a larval gamma Kenyon cell that is remodeled during the pupal stage (Lee et al., 1999; Kunz et al., 2012).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters gamma Kenyon cells (y_KCs). At 48 h APF (pharate adult stage P8) the repo uses adult terms (as Kurmangaliyev 2019), so the adult gamma Kenyon cell.",
+  "other_candidates": [
+    {
+      "fbbt_term": "gamma Kenyon cell",
+      "fbbt_id": "FBbt:00100247",
+      "fbbt_definition": "Kenyon cell whose axon projects to the gamma lobe.",
+      "reason_rejected": "Stage-independent parent; the adult term applies from the pharate adult stage."
+    },
+    {
+      "fbbt_term": "larval gamma Kenyon cell",
+      "fbbt_id": "FBbt:00049827",
+      "fbbt_definition": "Gamma Kenyon cell of the larval mushroom body.",
+      "reason_rejected": "Larval; these are pupal (48 h APF) cells."
+    }
+  ],
+  "recommendation": "Map to FBbt:00049828 adult gamma Kenyon cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

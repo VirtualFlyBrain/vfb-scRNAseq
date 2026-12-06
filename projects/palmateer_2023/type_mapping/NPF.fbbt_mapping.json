@@ -1,0 +1,20 @@
+{
+  "cluster_label": "NPF",
+  "working_definition": "fru P1-expressing neurons at 48 h APF with neuropeptide F (NPF) as a marker gene, named NPF by the authors (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": ["NPF", "NPF neuron", "adult NPF neuron"],
+  "best_match": {
+    "fbbt_term": "adult NPF neuron",
+    "fbbt_id": "FBbt:00048113",
+    "fbbt_definition": "Adult neuron that expresses neuropeptide F. There are approximately 25 in the male brain and 20 in the female brain (Lee et al., 2006).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters for NPF; adult term from the pharate adult stage.",
+  "other_candidates": [
+    {"fbbt_term": "NPF neuron", "fbbt_id": "FBbt:00053266", "fbbt_definition": "Neuron that expresses neuropeptide F.", "reason_rejected": "Stage-independent parent."}
+  ],
+  "recommendation": "Map to FBbt:00048113 adult NPF neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

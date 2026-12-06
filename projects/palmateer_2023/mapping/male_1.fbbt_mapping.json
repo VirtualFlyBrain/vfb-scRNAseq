@@ -1,0 +1,30 @@
+{
+  "cluster_label": "male_1",
+  "working_definition": "fru P1-expressing neurons of the ventral nerve cord at 48 h APF, identified by Hox segment identity genes (Antp, Ubx, abd-A, Abd-B) as marker genes (Palmateer et al. 2023, Source data 3 'segment/parasegment').",
+  "searches_performed": [
+    "VNC",
+    "adult VNC neuron",
+    "ventral nerve cord neuron",
+    "fruitless neuron of ventral nerve cord"
+  ],
+  "best_match": {
+    "fbbt_term": "adult VNC neuron",
+    "fbbt_id": "FBbt:00059289",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that has its soma located in some adult ventral nerve cord cell body rind (FBbt:00111082).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors name these clusters for their location in the VNC (Hox markers); adult term from the pharate adult stage. FBbt has no term for fru neurons of the VNC as a whole (only named fru spatial clusters such as vMS11, dMS2).",
+  "other_candidates": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "reason_rejected": "The class of every cluster; the authors name these more specifically by location."
+    }
+  ],
+  "recommendation": "Map to FBbt:00059289 adult VNC neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

@@ -1,0 +1,29 @@
+{
+  "cluster_label": "male_14",
+  "working_definition": "fru P1-expressing ellipsoid body neurons at 48 h APF: GABAergic (Gad1, VGAT) clusters with Fas2 and Poxn as marker genes, matching Croset et al.'s Ellipsoid_Body cluster (Palmateer et al. 2023, Source data 3, citing work on GABAergic ellipsoid body neurons).",
+  "searches_performed": [
+    "Ellipsoid_Body",
+    "ellipsoid body neuron",
+    "adult ellipsoid body ring neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult ellipsoid body ring neuron",
+    "fbbt_id": "FBbt:00003649",
+    "fbbt_definition": "Large field neuron that forms ring-shaped arborizations in the ellipsoid body that circle the ellipsoid body canal (Hanesch et al., 1989).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors name these clusters ellipsoid body neurons from GABAergic ring-neuron markers (Gad1, VGAT, Fas2, Poxn) and the match to Croset et al.'s Ellipsoid_Body cluster, which is the ring neurons; adult term from the pharate adult stage.",
+  "other_candidates": [
+    {
+      "fbbt_term": "immature ellipsoid body R1 neuron",
+      "fbbt_id": "FBbt:00053537",
+      "fbbt_definition": "Immature ellipsoid body ring neuron R1.",
+      "reason_rejected": "Subtype-specific immature terms; the authors name no subtype, and adult terms apply from P8."
+    }
+  ],
+  "recommendation": "Map to FBbt:00003649 adult ellipsoid body ring neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

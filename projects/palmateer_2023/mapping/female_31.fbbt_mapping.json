@@ -1,0 +1,32 @@
+{
+  "cluster_label": "female_31",
+  "working_definition": "fru P1-expressing cluster at 48 h APF that meets both the authors' octopaminergic (Tdc2) and alpha/beta Kenyon cell marker criteria, so given both names (Palmateer et al. 2023, Source data 3; e.g. 'cluster 51 is also identified as a mushroom body KC cluster').",
+  "searches_performed": [
+    "Octopamine, ab_KCs",
+    "adult octopaminergic neuron",
+    "alpha/beta Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult octopaminergic neuron",
+    "fbbt_id": "FBbt:00058203",
+    "fbbt_definition": "Any octopaminergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "alpha/beta Kenyon cell",
+      "fbbt_id": "FBbt:00100248",
+      "fbbt_definition": "Mushroom body neuron that bifurcates at the anterior end of the pedunculus and projects into the alpha and beta lobes of the adult mushroom body (Lee et al., 1999).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), each as for its single-name clusters (Octopamine, ab_KCs).",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00058203 adult octopaminergic neuron and FBbt:00100248 alpha/beta Kenyon cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
