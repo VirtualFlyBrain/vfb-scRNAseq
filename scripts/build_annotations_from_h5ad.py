@@ -20,6 +20,9 @@ Config (`annotation_build` in config.yaml):
                           `cells_by_<column>` (optional; e.g. [age, dataset])
   label_source            where the annotation comes from, for the output header
                           (default: the FCA's flycellatlas.org files)
+  cell_filter             {obs column: [values]}: only cells with one of the values are
+                          counted (e.g. {genotype: [control]} for a study's controls);
+                          other cells are left out of every entry (optional)
   unannotated_values      annotation values that are not a cell type (e.g.
                           "unannotated", "artefact"): the entry is kept, flagged
                           `unannotated`, and held (in mapping.tsv, not loaded)
@@ -72,6 +75,18 @@ def _dominant(counter: Counter) -> tuple[str | None, bool]:
         return None, False
     (v, _), *rest = counter.most_common()
     return v, bool(rest)
+
+
+def _filter_cells(obs: dict[str, list], cell_filter: dict[str, list]) -> dict[str, list]:
+    """Keep only the cells whose value in each `cell_filter` column is listed."""
+    if not cell_filter:
+        return obs
+    for col in cell_filter:
+        if col not in obs:
+            sys.exit(f"cell_filter column {col!r} not in obs")
+    keep = [i for i in range(len(obs["_index"]))
+            if all(str(obs[col][i]) in {str(v) for v in vals} for col, vals in cell_filter.items())]
+    return {k: [v[i] for i in keep] for k, v in obs.items()}
 
 
 def build_clustering(obs: dict[str, list], ab: dict, clustering: str, clustering_name: str,
@@ -142,7 +157,7 @@ def main() -> None:
     acc = cfg["dataset"]["accession"]
     wanted = [c for c in (ab["annotation_column"], ab.get("ontology_column"), ab.get("broad_column"),
                           ab.get("broad_ontology_column"), ab.get("sex_column"),
-                          *ab.get("count_columns", [])) if c]
+                          *ab.get("count_columns", []), *(ab.get("cell_filter") or {})) if c]
     lookup = {}
     if ab.get("author_ontology_from"):
         other = REPO_ROOT / "projects" / ab["author_ontology_from"] / "cell_type_annotations.json"
@@ -155,6 +170,7 @@ def main() -> None:
             missing.append(c["id"])
             continue
         obs = read_obs(path, [col for col in wanted if col in obs_columns(path)])
+        obs = _filter_cells(obs, ab.get("cell_filter") or {})
         cab = ab
         if c.get("fixed_annotation"):
             obs[ab["annotation_column"]] = [c["fixed_annotation"]] * len(obs["_index"])

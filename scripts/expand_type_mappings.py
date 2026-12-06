@@ -10,8 +10,9 @@ project's `unidentified` rules).
 
 Config (optional, config.yaml):
   type_mapping:
-    from: <project>      # also take type mappings from another project (the project's
-                         # own type_mapping/ is searched first, when it has one)
+    from: <project>      # also take type mappings from another project, or a list of
+                         # projects searched in order (the project's own type_mapping/
+                         # is searched first, when it has one)
     aliases:             # this project's type -> the type it is in `from` (e.g. an AFCA
       <type>: <type>     # "epithelial cell_head" is the FCA "epithelial cell")
     clustering_dirs:     # clusterings whose types are mapped in a subfolder of the
@@ -49,6 +50,15 @@ def _type_mapping(typ: str, type_dirs: list[Path], aliases: dict[str, str], own:
         if src.exists():
             return json.loads(src.read_text())
     return None
+
+
+def _type_dirs(projects: Path, project: str, tm: dict) -> list[Path]:
+    """type_mapping/ dirs to search: the project's own (when it has one, or nothing
+    else is given), then each `from` project's, in order."""
+    froms = tm.get("from") or []
+    froms = [froms] if isinstance(froms, str) else list(froms)
+    own = projects / project / "type_mapping"
+    return ([own] if own.is_dir() or not froms else []) + [projects / f / "type_mapping" for f in froms]
 
 
 def expand(proj: Path, type_dirs: list[Path] | Path, aliases: dict[str, str] | None = None,
@@ -92,10 +102,7 @@ def main() -> None:
     args = ap.parse_args()
     cfg = load_config(args.project)
     tm = cfg.get("type_mapping") or {}
-    own = REPO_ROOT / "projects" / args.project / "type_mapping"
-    type_dirs = [own] if own.is_dir() or not tm.get("from") else []
-    if tm.get("from"):
-        type_dirs.append(REPO_ROOT / "projects" / tm["from"] / "type_mapping")
+    type_dirs = _type_dirs(REPO_ROOT / "projects", args.project, tm)
     kind = annotation_kind(args.project, cfg)
     n, kept, missing = expand(REPO_ROOT / "projects" / args.project, type_dirs,
                               tm.get("aliases"), lambda a: kind(a) == "held", tm.get("clustering_dirs"))
