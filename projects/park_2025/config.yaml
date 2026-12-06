@@ -1,0 +1,104 @@
+# Park et al. 2025 (Neuron; FBrf0262893): the Alzheimer's Disease Fly Cell Atlas (AD-FCA).
+# Whole-organism 10x snRNA-seq of heads and bodies, female and male, of flies expressing
+# human Abeta42 or Tau 0N4R in adult neurons (tub-GAL80ts; nSyb-GAL4 > UAS-X, switched on
+# at 29 C after 1-4 days at 18 C) and of controls (> UAS-empty), at 10, 20 and 30 days
+# (GEO GSE261656, 28 libraries). Curator decisions 2026-12-06: controls only (the
+# disease-model nuclei express neurotoxic human proteins pan-neuronally); one Clustering
+# per author analysis (head, body), one Cluster per author `adfca_annotation_subcluster`
+# type over all ages, restricted to the control nuclei.
+project: park_2025
+
+source:
+  doi: 10.1016/j.neuron.2025.04.017
+  pmid: "40381615"
+  pmcid: PMC12245608
+  fbrf: FBrf0262893
+  title: "Whole organism snRNA-seq reveals systemic peripheral changes in Alzheimer's Disease fly models"
+  journal: Neuron
+  year: 2025
+  first_author: Park
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE261656
+  bioproject: PRJNA1084814
+  sra_study: SRP493721
+  platform: GPL25244            # Illumina NovaSeq 6000
+  licence: CC-BY-4.0            # none stated with the data or paper: the standard licence
+  assay_type: FBcv:0009001      # single-nucleus RNA-Seq
+
+sample_build:
+  # GSM titles are "<genotype>_<age>_<sex>_<tissue>". Controls only (curator 2026-12-06):
+  # the AB42_* and hTau_* GSMs do not match and are out of scope. Each GSM is one 10x
+  # library, so Sample:Assay 1:1. Sex from GEO.
+  title_pattern: 'regex:control_(?P<timepoint>\d+)_(?P<set>female|male)_(?P<tissue>head|body)'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  # Ages are days at 29 C (transgene on), after 1-4 days of adulthood at 18 C, so the
+  # flies were 11-14, 21-24 and 31-34 days adult. No FBdv term covers those ranges; all
+  # are after tanning, so mature adult stage.
+  age_map:
+    "10": { stage: { fbdv_id: FBdv:00007026, label: mature adult stage } }
+    "20": { stage: { fbdv_id: FBdv:00007026, label: mature adult stage } }
+    "30": { stage: { fbdv_id: FBdv:00007026, label: mature adult stage } }
+  tissue_map:
+    head: { fbbt_id: FBbt:00003007, label: adult head }
+    body: { fbbt_id: FBbt:00059181, label: adult postcephalic region }   # whole fly minus head
+  # Genotype (a cross): tub-GAL80ts (BDSC 7108) ; nSyb-GAL4 (BDSC 51635) > UAS-empty
+  # (pGW in VK33; Moulton et al. 2021; not in FlyBase). Scer\GAL4[nSyb.PS] is FlyBase's
+  # for the paper; Scer\GAL80[ts.alphaTub84B] is the tubP-GAL80[ts] of BDSC 7108.
+  genotype_includes: [FBal0147425, FBal0230185]
+  clusterings:
+    - id: head
+      name: AD Fly Cell Atlas head (controls)
+      sample_tissue_raw: head
+      h5ad: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261656/suppl/GSE261656_adata_adfca_head_v1.0.h5ad
+    - id: body
+      name: AD Fly Cell Atlas body (controls)
+      sample_tissue_raw: body
+      h5ad: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261656/suppl/GSE261656_adata_adfca_body_v1.0.h5ad.gz
+
+# Clusters (scripts/build_annotations_from_h5ad.py): one entry per author
+# `adfca_annotation_subcluster` type per analysis, over all ages, counting control nuclei
+# only. The subclusters are `adfca_annotation` with olfactory receptor neurons split by
+# receptor (head) and "LDH-high cluster" named "ABeta42-specific cluster" (it has control
+# nuclei too); in the body the two columns are identical. Labels are `<head|body>_<type>`.
+annotation_build:
+  annotation_column: adfca_annotation_subcluster
+  broad_column: adfca_annotation_broad
+  sex_column: sex
+  count_columns: [age]
+  cell_filter: { genotype: [control] }
+  unannotated_values: [unannotated]
+  label_source: "authors' AnnData files (GEO GSE261656 supplementary)"
+
+annotations:
+  review_columns: [clustering, source_cluster_id, type, author_broad]
+
+# As in the AFCA: "unannotated" is held (leftover); the numbered head types "neuron 1"-
+# "neuron N" are held as untyped. "uncharacterized CNS neuron" (a quarter of the head
+# nuclei, spread over most leiden clusters) is held as untyped too: typeable only as a
+# CNS neuron.
+unidentified:
+  rule: 'regex:neuron \d+|uncharacterized CNS neuron'
+  hold_unidentified: true
+  hold_reasons: {unannotated: leftover}
+
+# FBbt mappings: the AD-FCA labels follow the AFCA's (co-clustered with the FCA and
+# AFCA), so each type takes the AFCA's or the FCA's type-level mapping, copied per
+# cluster by scripts/expand_type_mappings.py. Types neither has are mapped here.
+type_mapping:
+  from: [lu_2023_afca, li_2022_fca_10x]
+  aliases:
+    adult fat body_head: adult fat body
+    adult fat body_body: adult fat body
+    adult reticular neuropil associated glial cell_head: adult reticular neuropil associated glial cell
+    adult reticular neuropil associated glial cell_body: adult reticular neuropil associated glial cell
+    epithelial cell_head: epithelial cell
+    epithelial cell_body: epithelial cell
+    hemocyte_head: hemocyte
+    hemocyte_body: hemocyte
+    subperineurial glial cell_head: subperineurial glial cell
+    subperineurial glial cell_body: subperineurial glial cell

@@ -1,0 +1,3971 @@
+{
+  "source": {
+    "doi": "10.1016/j.neuron.2025.04.017",
+    "title": "Whole organism snRNA-seq reveals systemic peripheral changes in Alzheimer's Disease fly models"
+  },
+  "dataset": {
+    "accession": "GSE261656",
+    "label_source": "authors' AnnData files (GEO GSE261656 supplementary), obs `adfca_annotation_subcluster`",
+    "label_level": "author cell type (one entry per annotation, per analysis)",
+    "validate_against": "paper and supplementary tables"
+  },
+  "annotations": [
+    {
+      "label": "head_ABeta42-specific cluster",
+      "type": "ABeta42-specific cluster",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "ABeta42-specific cluster",
+      "cell_number": 644,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 207,
+        "male": 437
+      },
+      "cells_by_age": {
+        "10": 23,
+        "20": 128,
+        "30": 493
+      }
+    },
+    {
+      "label": "head_Poxn neuron",
+      "type": "Poxn neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "Poxn neuron",
+      "cell_number": 317,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 153,
+        "male": 164
+      },
+      "cells_by_age": {
+        "10": 91,
+        "20": 108,
+        "30": 118
+      }
+    },
+    {
+      "label": "head_T neuron T2",
+      "type": "T neuron T2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "T neuron T2",
+      "cell_number": 618,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 240,
+        "male": 378
+      },
+      "cells_by_age": {
+        "10": 287,
+        "20": 206,
+        "30": 125
+      }
+    },
+    {
+      "label": "head_T neuron T2a",
+      "type": "T neuron T2a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "T neuron T2a",
+      "cell_number": 860,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 341,
+        "male": 519
+      },
+      "cells_by_age": {
+        "10": 343,
+        "20": 297,
+        "30": 220
+      }
+    },
+    {
+      "label": "head_T neuron T3",
+      "type": "T neuron T3",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "T neuron T3",
+      "cell_number": 708,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 257,
+        "male": 451
+      },
+      "cells_by_age": {
+        "10": 329,
+        "20": 223,
+        "30": 156
+      }
+    },
+    {
+      "label": "head_T neuron T4/T5",
+      "type": "T neuron T4/T5",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "T neuron T4/T5",
+      "cell_number": 2476,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 1093,
+        "male": 1383
+      },
+      "cells_by_age": {
+        "10": 1492,
+        "20": 688,
+        "30": 296
+      }
+    },
+    {
+      "label": "head_adult brain cell body glial cell",
+      "type": "adult brain cell body glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult brain cell body glial cell",
+      "cell_number": 2121,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 1170,
+        "male": 951
+      },
+      "cells_by_age": {
+        "10": 1106,
+        "20": 679,
+        "30": 336
+      }
+    },
+    {
+      "label": "head_adult brain perineurial glial cell",
+      "type": "adult brain perineurial glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult brain perineurial glial cell",
+      "cell_number": 2209,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 1319,
+        "male": 890
+      },
+      "cells_by_age": {
+        "10": 622,
+        "20": 788,
+        "30": 799
+      }
+    },
+    {
+      "label": "head_adult fat body_head",
+      "type": "adult fat body_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult fat body_head",
+      "cell_number": 1862,
+      "author_broad": "fat cell",
+      "cells_by_sex": {
+        "female": 1162,
+        "male": 700
+      },
+      "cells_by_age": {
+        "10": 542,
+        "20": 594,
+        "30": 726
+      }
+    },
+    {
+      "label": "head_adult lamina epithelial/marginal glial cell",
+      "type": "adult lamina epithelial/marginal glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult lamina epithelial/marginal glial cell",
+      "cell_number": 1224,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 638,
+        "male": 586
+      },
+      "cells_by_age": {
+        "10": 313,
+        "20": 621,
+        "30": 290
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron",
+      "type": "adult olfactory receptor neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron",
+      "cell_number": 538,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 333,
+        "male": 205
+      },
+      "cells_by_age": {
+        "10": 106,
+        "20": 266,
+        "30": 166
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Gr21a, Gr63a",
+      "type": "adult olfactory receptor neuron Gr21a, Gr63a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Gr21a, Gr63a",
+      "cell_number": 79,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 52,
+        "male": 27
+      },
+      "cells_by_age": {
+        "10": 29,
+        "20": 40,
+        "30": 10
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Gr39a",
+      "type": "adult olfactory receptor neuron Gr39a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Gr39a",
+      "cell_number": 65,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 32,
+        "male": 33
+      },
+      "cells_by_age": {
+        "10": 17,
+        "20": 24,
+        "30": 24
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Ir41a, Ir76b",
+      "type": "adult olfactory receptor neuron Ir41a, Ir76b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Ir41a, Ir76b",
+      "cell_number": 12,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 8,
+        "male": 4
+      },
+      "cells_by_age": {
+        "10": 3,
+        "20": 7,
+        "30": 2
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Ir56a",
+      "type": "adult olfactory receptor neuron Ir56a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Ir56a",
+      "cell_number": 14,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 8,
+        "male": 6
+      },
+      "cells_by_age": {
+        "10": 5,
+        "20": 4,
+        "30": 5
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Ir75d",
+      "type": "adult olfactory receptor neuron Ir75d",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Ir75d",
+      "cell_number": 26,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 13,
+        "male": 13
+      },
+      "cells_by_age": {
+        "10": 9,
+        "20": 10,
+        "30": 7
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Ir92a, Ir84a, Ir31a, Ir76a, Ir76b, Ir8a, Or35a",
+      "type": "adult olfactory receptor neuron Ir92a, Ir84a, Ir31a, Ir76a, Ir76b, Ir8a, Or35a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Ir92a, Ir84a, Ir31a, Ir76a, Ir76b, Ir8a, Or35a",
+      "cell_number": 69,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 33,
+        "male": 36
+      },
+      "cells_by_age": {
+        "10": 20,
+        "20": 25,
+        "30": 24
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or13a",
+      "type": "adult olfactory receptor neuron Or13a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or13a",
+      "cell_number": 27,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 14,
+        "male": 13
+      },
+      "cells_by_age": {
+        "10": 7,
+        "20": 15,
+        "30": 5
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or22a/b",
+      "type": "adult olfactory receptor neuron Or22a/b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or22a/b",
+      "cell_number": 47,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 32,
+        "male": 15
+      },
+      "cells_by_age": {
+        "10": 12,
+        "20": 15,
+        "30": 20
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or23a",
+      "type": "adult olfactory receptor neuron Or23a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or23a",
+      "cell_number": 19,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 14,
+        "male": 5
+      },
+      "cells_by_age": {
+        "10": 6,
+        "20": 9,
+        "30": 4
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or33a, Or56a",
+      "type": "adult olfactory receptor neuron Or33a, Or56a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or33a, Or56a",
+      "cell_number": 31,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 20,
+        "male": 11
+      },
+      "cells_by_age": {
+        "10": 5,
+        "20": 20,
+        "30": 6
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or42a, Or71a, Or85e",
+      "type": "adult olfactory receptor neuron Or42a, Or71a, Or85e",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or42a, Or71a, Or85e",
+      "cell_number": 177,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 117,
+        "male": 60
+      },
+      "cells_by_age": {
+        "10": 46,
+        "20": 73,
+        "30": 58
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or42b",
+      "type": "adult olfactory receptor neuron Or42b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or42b",
+      "cell_number": 71,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 45,
+        "male": 26
+      },
+      "cells_by_age": {
+        "10": 23,
+        "20": 37,
+        "30": 11
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or43a, Or2a",
+      "type": "adult olfactory receptor neuron Or43a, Or2a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or43a, Or2a",
+      "cell_number": 51,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 32,
+        "male": 19
+      },
+      "cells_by_age": {
+        "10": 12,
+        "20": 27,
+        "30": 12
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or43b",
+      "type": "adult olfactory receptor neuron Or43b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or43b",
+      "cell_number": 43,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 28,
+        "male": 15
+      },
+      "cells_by_age": {
+        "10": 11,
+        "20": 23,
+        "30": 9
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or46a",
+      "type": "adult olfactory receptor neuron Or46a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or46a",
+      "cell_number": 40,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 26,
+        "male": 14
+      },
+      "cells_by_age": {
+        "10": 10,
+        "20": 20,
+        "30": 10
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or47a, Or85f",
+      "type": "adult olfactory receptor neuron Or47a, Or85f",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or47a, Or85f",
+      "cell_number": 57,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 36,
+        "male": 21
+      },
+      "cells_by_age": {
+        "10": 12,
+        "20": 26,
+        "30": 19
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or47b",
+      "type": "adult olfactory receptor neuron Or47b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or47b",
+      "cell_number": 69,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 31,
+        "male": 38
+      },
+      "cells_by_age": {
+        "10": 17,
+        "20": 28,
+        "30": 24
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or49b, Or67b, Or69a",
+      "type": "adult olfactory receptor neuron Or49b, Or67b, Or69a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or49b, Or67b, Or69a",
+      "cell_number": 113,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 75,
+        "male": 38
+      },
+      "cells_by_age": {
+        "10": 26,
+        "20": 56,
+        "30": 31
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or59b",
+      "type": "adult olfactory receptor neuron Or59b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or59b",
+      "cell_number": 31,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 21,
+        "male": 10
+      },
+      "cells_by_age": {
+        "10": 7,
+        "20": 12,
+        "30": 12
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or65a/b/c",
+      "type": "adult olfactory receptor neuron Or65a/b/c",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or65a/b/c",
+      "cell_number": 54,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 25,
+        "male": 29
+      },
+      "cells_by_age": {
+        "10": 14,
+        "20": 18,
+        "30": 22
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or67a",
+      "type": "adult olfactory receptor neuron Or67a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or67a",
+      "cell_number": 23,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 14,
+        "male": 9
+      },
+      "cells_by_age": {
+        "10": 6,
+        "20": 10,
+        "30": 7
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or67c",
+      "type": "adult olfactory receptor neuron Or67c",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or67c",
+      "cell_number": 19,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 12,
+        "male": 7
+      },
+      "cells_by_age": {
+        "10": 3,
+        "20": 8,
+        "30": 8
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or67d",
+      "type": "adult olfactory receptor neuron Or67d",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or67d",
+      "cell_number": 77,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 42,
+        "male": 35
+      },
+      "cells_by_age": {
+        "10": 19,
+        "20": 34,
+        "30": 24
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or7a",
+      "type": "adult olfactory receptor neuron Or7a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or7a",
+      "cell_number": 39,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 21,
+        "male": 18
+      },
+      "cells_by_age": {
+        "10": 8,
+        "20": 17,
+        "30": 14
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or82a",
+      "type": "adult olfactory receptor neuron Or82a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or82a",
+      "cell_number": 41,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 28,
+        "male": 13
+      },
+      "cells_by_age": {
+        "10": 6,
+        "20": 19,
+        "30": 16
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or83c",
+      "type": "adult olfactory receptor neuron Or83c",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or83c",
+      "cell_number": 28,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 18,
+        "male": 10
+      },
+      "cells_by_age": {
+        "10": 6,
+        "20": 15,
+        "30": 7
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or85a",
+      "type": "adult olfactory receptor neuron Or85a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or85a",
+      "cell_number": 40,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 26,
+        "male": 14
+      },
+      "cells_by_age": {
+        "10": 11,
+        "20": 17,
+        "30": 12
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or88a",
+      "type": "adult olfactory receptor neuron Or88a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or88a",
+      "cell_number": 76,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 35,
+        "male": 41
+      },
+      "cells_by_age": {
+        "10": 15,
+        "20": 30,
+        "30": 31
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or92a",
+      "type": "adult olfactory receptor neuron Or92a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or92a",
+      "cell_number": 96,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 54,
+        "male": 42
+      },
+      "cells_by_age": {
+        "10": 26,
+        "20": 42,
+        "30": 28
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or98a",
+      "type": "adult olfactory receptor neuron Or98a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or98a",
+      "cell_number": 78,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 41,
+        "male": 37
+      },
+      "cells_by_age": {
+        "10": 17,
+        "20": 35,
+        "30": 26
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron Or9a",
+      "type": "adult olfactory receptor neuron Or9a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron Or9a",
+      "cell_number": 35,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 14,
+        "male": 21
+      },
+      "cells_by_age": {
+        "10": 8,
+        "20": 12,
+        "30": 15
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron acid-sensing Ir64a",
+      "type": "adult olfactory receptor neuron acid-sensing Ir64a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron acid-sensing Ir64a",
+      "cell_number": 48,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 26,
+        "male": 22
+      },
+      "cells_by_age": {
+        "10": 14,
+        "20": 23,
+        "30": 11
+      }
+    },
+    {
+      "label": "head_adult olfactory receptor neuron acid-sensing, Ir75a/b/c",
+      "type": "adult olfactory receptor neuron acid-sensing, Ir75a/b/c",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult olfactory receptor neuron acid-sensing, Ir75a/b/c",
+      "cell_number": 49,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 40,
+        "male": 9
+      },
+      "cells_by_age": {
+        "10": 12,
+        "20": 26,
+        "30": 11
+      }
+    },
+    {
+      "label": "head_adult optic chiasma glial cell",
+      "type": "adult optic chiasma glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult optic chiasma glial cell",
+      "cell_number": 804,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 411,
+        "male": 393
+      },
+      "cells_by_age": {
+        "10": 267,
+        "20": 350,
+        "30": 187
+      }
+    },
+    {
+      "label": "head_adult reticular neuropil associated glial cell_head",
+      "type": "adult reticular neuropil associated glial cell_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult reticular neuropil associated glial cell_head",
+      "cell_number": 1110,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 459,
+        "male": 651
+      },
+      "cells_by_age": {
+        "10": 355,
+        "20": 450,
+        "30": 305
+      }
+    },
+    {
+      "label": "head_adult tracheal cell_head",
+      "type": "adult tracheal cell_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "adult tracheal cell_head",
+      "cell_number": 2921,
+      "author_broad": "tracheal cell",
+      "cells_by_sex": {
+        "female": 1965,
+        "male": 956
+      },
+      "cells_by_age": {
+        "10": 936,
+        "20": 1214,
+        "30": 771
+      }
+    },
+    {
+      "label": "head_alpha'/beta' Kenyon cell",
+      "type": "alpha'/beta' Kenyon cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "alpha'/beta' Kenyon cell",
+      "cell_number": 469,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 229,
+        "male": 240
+      },
+      "cells_by_age": {
+        "10": 131,
+        "20": 150,
+        "30": 188
+      }
+    },
+    {
+      "label": "head_alpha/beta Kenyon cell",
+      "type": "alpha/beta Kenyon cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "alpha/beta Kenyon cell",
+      "cell_number": 1539,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 738,
+        "male": 801
+      },
+      "cells_by_age": {
+        "10": 484,
+        "20": 496,
+        "30": 559
+      }
+    },
+    {
+      "label": "head_auditory sensory neuron",
+      "type": "auditory sensory neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "auditory sensory neuron",
+      "cell_number": 618,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 384,
+        "male": 234
+      },
+      "cells_by_age": {
+        "10": 191,
+        "20": 229,
+        "30": 198
+      }
+    },
+    {
+      "label": "head_centrifugal neuron C2",
+      "type": "centrifugal neuron C2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "centrifugal neuron C2",
+      "cell_number": 711,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 288,
+        "male": 423
+      },
+      "cells_by_age": {
+        "10": 309,
+        "20": 221,
+        "30": 181
+      }
+    },
+    {
+      "label": "head_centrifugal neuron C3",
+      "type": "centrifugal neuron C3",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "centrifugal neuron C3",
+      "cell_number": 741,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 294,
+        "male": 447
+      },
+      "cells_by_age": {
+        "10": 310,
+        "20": 248,
+        "30": 183
+      }
+    },
+    {
+      "label": "head_columnar neuron T1",
+      "type": "columnar neuron T1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "columnar neuron T1",
+      "cell_number": 1534,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 827,
+        "male": 707
+      },
+      "cells_by_age": {
+        "10": 430,
+        "20": 563,
+        "30": 541
+      }
+    },
+    {
+      "label": "head_cone cell",
+      "type": "cone cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "cone cell",
+      "cell_number": 11199,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 6079,
+        "male": 5120
+      },
+      "cells_by_age": {
+        "10": 3206,
+        "20": 4572,
+        "30": 3421
+      }
+    },
+    {
+      "label": "head_crystal cell_head",
+      "type": "crystal cell_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "crystal cell_head",
+      "cell_number": 44,
+      "author_broad": "hemocyte",
+      "cells_by_sex": {
+        "female": 37,
+        "male": 7
+      },
+      "cells_by_age": {
+        "10": 27,
+        "20": 11,
+        "30": 6
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm1",
+      "type": "distal medullary amacrine neuron Dm1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm1",
+      "cell_number": 67,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 31,
+        "male": 36
+      },
+      "cells_by_age": {
+        "10": 27,
+        "20": 25,
+        "30": 15
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm10",
+      "type": "distal medullary amacrine neuron Dm10",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm10",
+      "cell_number": 325,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 133,
+        "male": 192
+      },
+      "cells_by_age": {
+        "10": 125,
+        "20": 112,
+        "30": 88
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm11",
+      "type": "distal medullary amacrine neuron Dm11",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm11",
+      "cell_number": 92,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 44,
+        "male": 48
+      },
+      "cells_by_age": {
+        "10": 41,
+        "20": 25,
+        "30": 26
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm12",
+      "type": "distal medullary amacrine neuron Dm12",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm12",
+      "cell_number": 92,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 33,
+        "male": 59
+      },
+      "cells_by_age": {
+        "10": 38,
+        "20": 26,
+        "30": 28
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm2",
+      "type": "distal medullary amacrine neuron Dm2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm2",
+      "cell_number": 319,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 128,
+        "male": 191
+      },
+      "cells_by_age": {
+        "10": 166,
+        "20": 102,
+        "30": 51
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm3",
+      "type": "distal medullary amacrine neuron Dm3",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm3",
+      "cell_number": 430,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 161,
+        "male": 269
+      },
+      "cells_by_age": {
+        "10": 207,
+        "20": 147,
+        "30": 76
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm4",
+      "type": "distal medullary amacrine neuron Dm4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm4",
+      "cell_number": 92,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 46,
+        "male": 46
+      },
+      "cells_by_age": {
+        "10": 38,
+        "20": 29,
+        "30": 25
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm8",
+      "type": "distal medullary amacrine neuron Dm8",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm8",
+      "cell_number": 514,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 219,
+        "male": 295
+      },
+      "cells_by_age": {
+        "10": 236,
+        "20": 162,
+        "30": 116
+      }
+    },
+    {
+      "label": "head_distal medullary amacrine neuron Dm9",
+      "type": "distal medullary amacrine neuron Dm9",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "distal medullary amacrine neuron Dm9",
+      "cell_number": 235,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 134,
+        "male": 101
+      },
+      "cells_by_age": {
+        "10": 59,
+        "20": 97,
+        "30": 79
+      }
+    },
+    {
+      "label": "head_dopaminergic PAM neuron",
+      "type": "dopaminergic PAM neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "dopaminergic PAM neuron",
+      "cell_number": 197,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 105,
+        "male": 92
+      },
+      "cells_by_age": {
+        "10": 54,
+        "20": 86,
+        "30": 57
+      }
+    },
+    {
+      "label": "head_ensheathing glial cell",
+      "type": "ensheathing glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "ensheathing glial cell",
+      "cell_number": 2410,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 1209,
+        "male": 1201
+      },
+      "cells_by_age": {
+        "10": 712,
+        "20": 993,
+        "30": 705
+      }
+    },
+    {
+      "label": "head_epithelial cell_head",
+      "type": "epithelial cell_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "epithelial cell_head",
+      "cell_number": 9046,
+      "author_broad": "epithelial cell",
+      "cells_by_sex": {
+        "female": 4790,
+        "male": 4256
+      },
+      "cells_by_age": {
+        "10": 3208,
+        "20": 3142,
+        "30": 2696
+      }
+    },
+    {
+      "label": "head_gamma Kenyon cell",
+      "type": "gamma Kenyon cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "gamma Kenyon cell",
+      "cell_number": 1638,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 771,
+        "male": 867
+      },
+      "cells_by_age": {
+        "10": 484,
+        "20": 494,
+        "30": 660
+      }
+    },
+    {
+      "label": "head_hemocyte_head",
+      "type": "hemocyte_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "hemocyte_head",
+      "cell_number": 1928,
+      "author_broad": "hemocyte",
+      "cells_by_sex": {
+        "female": 1351,
+        "male": 577
+      },
+      "cells_by_age": {
+        "10": 817,
+        "20": 728,
+        "30": 383
+      }
+    },
+    {
+      "label": "head_lamina intrinsic neuron",
+      "type": "lamina intrinsic neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina intrinsic neuron",
+      "cell_number": 559,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 289,
+        "male": 270
+      },
+      "cells_by_age": {
+        "10": 186,
+        "20": 207,
+        "30": 166
+      }
+    },
+    {
+      "label": "head_lamina monopolar neuron L1",
+      "type": "lamina monopolar neuron L1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina monopolar neuron L1",
+      "cell_number": 1047,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 449,
+        "male": 598
+      },
+      "cells_by_age": {
+        "10": 387,
+        "20": 418,
+        "30": 242
+      }
+    },
+    {
+      "label": "head_lamina monopolar neuron L2",
+      "type": "lamina monopolar neuron L2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina monopolar neuron L2",
+      "cell_number": 1484,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 760,
+        "male": 724
+      },
+      "cells_by_age": {
+        "10": 428,
+        "20": 615,
+        "30": 441
+      }
+    },
+    {
+      "label": "head_lamina monopolar neuron L3",
+      "type": "lamina monopolar neuron L3",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina monopolar neuron L3",
+      "cell_number": 909,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 370,
+        "male": 539
+      },
+      "cells_by_age": {
+        "10": 355,
+        "20": 359,
+        "30": 195
+      }
+    },
+    {
+      "label": "head_lamina monopolar neuron L4",
+      "type": "lamina monopolar neuron L4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina monopolar neuron L4",
+      "cell_number": 708,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 268,
+        "male": 440
+      },
+      "cells_by_age": {
+        "10": 264,
+        "20": 275,
+        "30": 169
+      }
+    },
+    {
+      "label": "head_lamina monopolar neuron L5",
+      "type": "lamina monopolar neuron L5",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina monopolar neuron L5",
+      "cell_number": 618,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 251,
+        "male": 367
+      },
+      "cells_by_age": {
+        "10": 254,
+        "20": 232,
+        "30": 132
+      }
+    },
+    {
+      "label": "head_lamina wide-field 1 neuron",
+      "type": "lamina wide-field 1 neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina wide-field 1 neuron",
+      "cell_number": 256,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 143,
+        "male": 113
+      },
+      "cells_by_age": {
+        "10": 76,
+        "20": 92,
+        "30": 88
+      }
+    },
+    {
+      "label": "head_lamina wide-field 2 neuron",
+      "type": "lamina wide-field 2 neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lamina wide-field 2 neuron",
+      "cell_number": 256,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 130,
+        "male": 126
+      },
+      "cells_by_age": {
+        "10": 85,
+        "20": 106,
+        "30": 65
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC10a",
+      "type": "lobula columnar neuron LC10a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC10a",
+      "cell_number": 279,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 126,
+        "male": 153
+      },
+      "cells_by_age": {
+        "10": 81,
+        "20": 94,
+        "30": 104
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC10b",
+      "type": "lobula columnar neuron LC10b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC10b",
+      "cell_number": 111,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 53,
+        "male": 58
+      },
+      "cells_by_age": {
+        "10": 44,
+        "20": 38,
+        "30": 29
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC10d",
+      "type": "lobula columnar neuron LC10d",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC10d",
+      "cell_number": 233,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 109,
+        "male": 124
+      },
+      "cells_by_age": {
+        "10": 75,
+        "20": 75,
+        "30": 83
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC12",
+      "type": "lobula columnar neuron LC12",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC12",
+      "cell_number": 285,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 131,
+        "male": 154
+      },
+      "cells_by_age": {
+        "10": 104,
+        "20": 88,
+        "30": 93
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC14",
+      "type": "lobula columnar neuron LC14",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC14",
+      "cell_number": 181,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 99,
+        "male": 82
+      },
+      "cells_by_age": {
+        "10": 49,
+        "20": 50,
+        "30": 82
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC16",
+      "type": "lobula columnar neuron LC16",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC16",
+      "cell_number": 370,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 175,
+        "male": 195
+      },
+      "cells_by_age": {
+        "10": 112,
+        "20": 146,
+        "30": 112
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC17",
+      "type": "lobula columnar neuron LC17",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC17",
+      "cell_number": 377,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 169,
+        "male": 208
+      },
+      "cells_by_age": {
+        "10": 134,
+        "20": 132,
+        "30": 111
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC4",
+      "type": "lobula columnar neuron LC4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC4",
+      "cell_number": 162,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 96,
+        "male": 66
+      },
+      "cells_by_age": {
+        "10": 42,
+        "20": 61,
+        "30": 59
+      }
+    },
+    {
+      "label": "head_lobula columnar neuron LC6",
+      "type": "lobula columnar neuron LC6",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula columnar neuron LC6",
+      "cell_number": 147,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 66,
+        "male": 81
+      },
+      "cells_by_age": {
+        "10": 40,
+        "20": 53,
+        "30": 54
+      }
+    },
+    {
+      "label": "head_lobula plate columnar LPC1",
+      "type": "lobula plate columnar LPC1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula plate columnar LPC1",
+      "cell_number": 122,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 53,
+        "male": 69
+      },
+      "cells_by_age": {
+        "10": 40,
+        "20": 48,
+        "30": 34
+      }
+    },
+    {
+      "label": "head_lobula plate-lobula columnar LPLC1",
+      "type": "lobula plate-lobula columnar LPLC1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula plate-lobula columnar LPLC1",
+      "cell_number": 307,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 168,
+        "male": 139
+      },
+      "cells_by_age": {
+        "10": 94,
+        "20": 105,
+        "30": 108
+      }
+    },
+    {
+      "label": "head_lobula plate-lobula columnar LPLC2",
+      "type": "lobula plate-lobula columnar LPLC2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula plate-lobula columnar LPLC2",
+      "cell_number": 375,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 200,
+        "male": 175
+      },
+      "cells_by_age": {
+        "10": 95,
+        "20": 119,
+        "30": 161
+      }
+    },
+    {
+      "label": "head_lobula-lobula plate columnar LLPC1",
+      "type": "lobula-lobula plate columnar LLPC1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "lobula-lobula plate columnar LLPC1",
+      "cell_number": 143,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 52,
+        "male": 91
+      },
+      "cells_by_age": {
+        "10": 76,
+        "20": 41,
+        "30": 26
+      }
+    },
+    {
+      "label": "head_mechanosensory neuron",
+      "type": "mechanosensory neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "mechanosensory neuron",
+      "cell_number": 1165,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 614,
+        "male": 551
+      },
+      "cells_by_age": {
+        "10": 341,
+        "20": 508,
+        "30": 316
+      }
+    },
+    {
+      "label": "head_medullary intrinsic neuron Mi1",
+      "type": "medullary intrinsic neuron Mi1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "medullary intrinsic neuron Mi1",
+      "cell_number": 1195,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 612,
+        "male": 583
+      },
+      "cells_by_age": {
+        "10": 351,
+        "20": 443,
+        "30": 401
+      }
+    },
+    {
+      "label": "head_medullary intrinsic neuron Mi15",
+      "type": "medullary intrinsic neuron Mi15",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "medullary intrinsic neuron Mi15",
+      "cell_number": 382,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 149,
+        "male": 233
+      },
+      "cells_by_age": {
+        "10": 187,
+        "20": 123,
+        "30": 72
+      }
+    },
+    {
+      "label": "head_medullary intrinsic neuron Mi4",
+      "type": "medullary intrinsic neuron Mi4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "medullary intrinsic neuron Mi4",
+      "cell_number": 937,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 410,
+        "male": 527
+      },
+      "cells_by_age": {
+        "10": 341,
+        "20": 310,
+        "30": 286
+      }
+    },
+    {
+      "label": "head_medullary intrinsic neuron Mi9",
+      "type": "medullary intrinsic neuron Mi9",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "medullary intrinsic neuron Mi9",
+      "cell_number": 392,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 153,
+        "male": 239
+      },
+      "cells_by_age": {
+        "10": 211,
+        "20": 115,
+        "30": 66
+      }
+    },
+    {
+      "label": "head_neuron 1",
+      "type": "neuron 1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 1",
+      "cell_number": 521,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 177,
+        "male": 344
+      },
+      "cells_by_age": {
+        "10": 246,
+        "20": 155,
+        "30": 120
+      }
+    },
+    {
+      "label": "head_neuron 10",
+      "type": "neuron 10",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 10",
+      "cell_number": 291,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 165,
+        "male": 126
+      },
+      "cells_by_age": {
+        "10": 95,
+        "20": 114,
+        "30": 82
+      }
+    },
+    {
+      "label": "head_neuron 11",
+      "type": "neuron 11",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 11",
+      "cell_number": 291,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 143,
+        "male": 148
+      },
+      "cells_by_age": {
+        "10": 99,
+        "20": 79,
+        "30": 113
+      }
+    },
+    {
+      "label": "head_neuron 12",
+      "type": "neuron 12",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 12",
+      "cell_number": 205,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 84,
+        "male": 121
+      },
+      "cells_by_age": {
+        "10": 78,
+        "20": 71,
+        "30": 56
+      }
+    },
+    {
+      "label": "head_neuron 13",
+      "type": "neuron 13",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 13",
+      "cell_number": 162,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 71,
+        "male": 91
+      },
+      "cells_by_age": {
+        "10": 43,
+        "20": 68,
+        "30": 51
+      }
+    },
+    {
+      "label": "head_neuron 14",
+      "type": "neuron 14",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 14",
+      "cell_number": 134,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 76,
+        "male": 58
+      },
+      "cells_by_age": {
+        "10": 47,
+        "20": 47,
+        "30": 40
+      }
+    },
+    {
+      "label": "head_neuron 15",
+      "type": "neuron 15",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 15",
+      "cell_number": 132,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 69,
+        "male": 63
+      },
+      "cells_by_age": {
+        "10": 45,
+        "20": 42,
+        "30": 45
+      }
+    },
+    {
+      "label": "head_neuron 16",
+      "type": "neuron 16",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 16",
+      "cell_number": 50,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 20,
+        "male": 30
+      },
+      "cells_by_age": {
+        "10": 13,
+        "20": 16,
+        "30": 21
+      }
+    },
+    {
+      "label": "head_neuron 17",
+      "type": "neuron 17",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 17",
+      "cell_number": 101,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 46,
+        "male": 55
+      },
+      "cells_by_age": {
+        "10": 39,
+        "20": 29,
+        "30": 33
+      }
+    },
+    {
+      "label": "head_neuron 2",
+      "type": "neuron 2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 2",
+      "cell_number": 448,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 206,
+        "male": 242
+      },
+      "cells_by_age": {
+        "10": 178,
+        "20": 161,
+        "30": 109
+      }
+    },
+    {
+      "label": "head_neuron 4",
+      "type": "neuron 4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 4",
+      "cell_number": 339,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 143,
+        "male": 196
+      },
+      "cells_by_age": {
+        "10": 116,
+        "20": 125,
+        "30": 98
+      }
+    },
+    {
+      "label": "head_neuron 5",
+      "type": "neuron 5",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 5",
+      "cell_number": 305,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 119,
+        "male": 186
+      },
+      "cells_by_age": {
+        "10": 159,
+        "20": 93,
+        "30": 53
+      }
+    },
+    {
+      "label": "head_neuron 6",
+      "type": "neuron 6",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 6",
+      "cell_number": 362,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 152,
+        "male": 210
+      },
+      "cells_by_age": {
+        "10": 203,
+        "20": 111,
+        "30": 48
+      }
+    },
+    {
+      "label": "head_neuron 8",
+      "type": "neuron 8",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 8",
+      "cell_number": 377,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 169,
+        "male": 208
+      },
+      "cells_by_age": {
+        "10": 163,
+        "20": 126,
+        "30": 88
+      }
+    },
+    {
+      "label": "head_neuron 9",
+      "type": "neuron 9",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "neuron 9",
+      "cell_number": 266,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 126,
+        "male": 140
+      },
+      "cells_by_age": {
+        "10": 82,
+        "20": 91,
+        "30": 93
+      }
+    },
+    {
+      "label": "head_ocellus retinula cell",
+      "type": "ocellus retinula cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "ocellus retinula cell",
+      "cell_number": 323,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 175,
+        "male": 148
+      },
+      "cells_by_age": {
+        "10": 91,
+        "20": 141,
+        "30": 91
+      }
+    },
+    {
+      "label": "head_octopaminergic/tyraminergic neuron",
+      "type": "octopaminergic/tyraminergic neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "octopaminergic/tyraminergic neuron",
+      "cell_number": 44,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 30,
+        "male": 14
+      },
+      "cells_by_age": {
+        "10": 20,
+        "20": 13,
+        "30": 11
+      }
+    },
+    {
+      "label": "head_olfactory projection neuron",
+      "type": "olfactory projection neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "olfactory projection neuron",
+      "cell_number": 366,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 191,
+        "male": 175
+      },
+      "cells_by_age": {
+        "10": 152,
+        "20": 133,
+        "30": 81
+      }
+    },
+    {
+      "label": "head_optic-lobe-associated cortex glial cell",
+      "type": "optic-lobe-associated cortex glial cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "optic-lobe-associated cortex glial cell",
+      "cell_number": 788,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 477,
+        "male": 311
+      },
+      "cells_by_age": {
+        "10": 191,
+        "20": 293,
+        "30": 304
+      }
+    },
+    {
+      "label": "head_outer photoreceptor cell",
+      "type": "outer photoreceptor cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "outer photoreceptor cell",
+      "cell_number": 13306,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 8087,
+        "male": 5219
+      },
+      "cells_by_age": {
+        "10": 3879,
+        "20": 5563,
+        "30": 3864
+      }
+    },
+    {
+      "label": "head_pericerebral adult fat mass",
+      "type": "pericerebral adult fat mass",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "pericerebral adult fat mass",
+      "cell_number": 3183,
+      "author_broad": "fat cell",
+      "cells_by_sex": {
+        "female": 1463,
+        "male": 1720
+      },
+      "cells_by_age": {
+        "10": 2101,
+        "20": 810,
+        "30": 272
+      }
+    },
+    {
+      "label": "head_photoreceptor cell R7",
+      "type": "photoreceptor cell R7",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "photoreceptor cell R7",
+      "cell_number": 1329,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 781,
+        "male": 548
+      },
+      "cells_by_age": {
+        "10": 406,
+        "20": 486,
+        "30": 437
+      }
+    },
+    {
+      "label": "head_photoreceptor cell R8",
+      "type": "photoreceptor cell R8",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "photoreceptor cell R8",
+      "cell_number": 1526,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 869,
+        "male": 657
+      },
+      "cells_by_age": {
+        "10": 337,
+        "20": 568,
+        "30": 621
+      }
+    },
+    {
+      "label": "head_pigment cell",
+      "type": "pigment cell",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "pigment cell",
+      "cell_number": 2044,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 1100,
+        "male": 944
+      },
+      "cells_by_age": {
+        "10": 611,
+        "20": 769,
+        "30": 664
+      }
+    },
+    {
+      "label": "head_proximal medullary amacrine neuron Pm1",
+      "type": "proximal medullary amacrine neuron Pm1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "proximal medullary amacrine neuron Pm1",
+      "cell_number": 90,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 53,
+        "male": 37
+      },
+      "cells_by_age": {
+        "10": 20,
+        "20": 38,
+        "30": 32
+      }
+    },
+    {
+      "label": "head_proximal medullary amacrine neuron Pm2",
+      "type": "proximal medullary amacrine neuron Pm2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "proximal medullary amacrine neuron Pm2",
+      "cell_number": 152,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 79,
+        "male": 73
+      },
+      "cells_by_age": {
+        "10": 63,
+        "20": 61,
+        "30": 28
+      }
+    },
+    {
+      "label": "head_proximal medullary amacrine neuron Pm3*",
+      "type": "proximal medullary amacrine neuron Pm3*",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "proximal medullary amacrine neuron Pm3*",
+      "cell_number": 85,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 48,
+        "male": 37
+      },
+      "cells_by_age": {
+        "10": 30,
+        "20": 25,
+        "30": 30
+      }
+    },
+    {
+      "label": "head_proximal medullary amacrine neuron Pm4",
+      "type": "proximal medullary amacrine neuron Pm4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "proximal medullary amacrine neuron Pm4",
+      "cell_number": 172,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 95,
+        "male": 77
+      },
+      "cells_by_age": {
+        "10": 56,
+        "20": 70,
+        "30": 46
+      }
+    },
+    {
+      "label": "head_sacculus/arista neuron",
+      "type": "sacculus/arista neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "sacculus/arista neuron",
+      "cell_number": 14,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 10,
+        "male": 4
+      },
+      "cells_by_age": {
+        "10": 2,
+        "20": 5,
+        "30": 7
+      }
+    },
+    {
+      "label": "head_sacculus/arista neuron Gr28b",
+      "type": "sacculus/arista neuron Gr28b",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "sacculus/arista neuron Gr28b",
+      "cell_number": 5,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 4,
+        "male": 1
+      },
+      "cells_by_age": {
+        "10": 3,
+        "20": 2
+      }
+    },
+    {
+      "label": "head_sacculus/arista neuron Ir21a",
+      "type": "sacculus/arista neuron Ir21a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "sacculus/arista neuron Ir21a",
+      "cell_number": 16,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 7,
+        "male": 9
+      },
+      "cells_by_age": {
+        "10": 3,
+        "20": 6,
+        "30": 7
+      }
+    },
+    {
+      "label": "head_sacculus/arista neuron Ir40a",
+      "type": "sacculus/arista neuron Ir40a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "sacculus/arista neuron Ir40a",
+      "cell_number": 29,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 18,
+        "male": 11
+      },
+      "cells_by_age": {
+        "10": 10,
+        "20": 11,
+        "30": 8
+      }
+    },
+    {
+      "label": "head_skeletal muscle of head",
+      "type": "skeletal muscle of head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "skeletal muscle of head",
+      "cell_number": 4239,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 2949,
+        "male": 1290
+      },
+      "cells_by_age": {
+        "10": 1282,
+        "20": 1578,
+        "30": 1379
+      }
+    },
+    {
+      "label": "head_subperineurial glial cell_head",
+      "type": "subperineurial glial cell_head",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "subperineurial glial cell_head",
+      "cell_number": 973,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 432,
+        "male": 541
+      },
+      "cells_by_age": {
+        "10": 336,
+        "20": 384,
+        "30": 253
+      }
+    },
+    {
+      "label": "head_transmedullary Y neuron TmY14",
+      "type": "transmedullary Y neuron TmY14",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary Y neuron TmY14",
+      "cell_number": 230,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 111,
+        "male": 119
+      },
+      "cells_by_age": {
+        "10": 74,
+        "20": 90,
+        "30": 66
+      }
+    },
+    {
+      "label": "head_transmedullary Y neuron TmY3",
+      "type": "transmedullary Y neuron TmY3",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary Y neuron TmY3",
+      "cell_number": 446,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 182,
+        "male": 264
+      },
+      "cells_by_age": {
+        "10": 180,
+        "20": 145,
+        "30": 121
+      }
+    },
+    {
+      "label": "head_transmedullary Y neuron TmY4",
+      "type": "transmedullary Y neuron TmY4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary Y neuron TmY4",
+      "cell_number": 154,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 67,
+        "male": 87
+      },
+      "cells_by_age": {
+        "10": 63,
+        "20": 65,
+        "30": 26
+      }
+    },
+    {
+      "label": "head_transmedullary Y neuron TmY5a",
+      "type": "transmedullary Y neuron TmY5a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary Y neuron TmY5a",
+      "cell_number": 805,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 359,
+        "male": 446
+      },
+      "cells_by_age": {
+        "10": 301,
+        "20": 275,
+        "30": 229
+      }
+    },
+    {
+      "label": "head_transmedullary Y neuron TmY8",
+      "type": "transmedullary Y neuron TmY8",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary Y neuron TmY8",
+      "cell_number": 363,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 141,
+        "male": 222
+      },
+      "cells_by_age": {
+        "10": 196,
+        "20": 107,
+        "30": 60
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm1",
+      "type": "transmedullary neuron Tm1",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm1",
+      "cell_number": 1128,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 508,
+        "male": 620
+      },
+      "cells_by_age": {
+        "10": 402,
+        "20": 377,
+        "30": 349
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm2",
+      "type": "transmedullary neuron Tm2",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm2",
+      "cell_number": 820,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 341,
+        "male": 479
+      },
+      "cells_by_age": {
+        "10": 328,
+        "20": 268,
+        "30": 224
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm20",
+      "type": "transmedullary neuron Tm20",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm20",
+      "cell_number": 463,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 185,
+        "male": 278
+      },
+      "cells_by_age": {
+        "10": 255,
+        "20": 127,
+        "30": 81
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm29",
+      "type": "transmedullary neuron Tm29",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm29",
+      "cell_number": 197,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 87,
+        "male": 110
+      },
+      "cells_by_age": {
+        "10": 76,
+        "20": 53,
+        "30": 68
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm3a",
+      "type": "transmedullary neuron Tm3a",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm3a",
+      "cell_number": 1050,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 441,
+        "male": 609
+      },
+      "cells_by_age": {
+        "10": 450,
+        "20": 324,
+        "30": 276
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm4",
+      "type": "transmedullary neuron Tm4",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm4",
+      "cell_number": 550,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 242,
+        "male": 308
+      },
+      "cells_by_age": {
+        "10": 271,
+        "20": 170,
+        "30": 109
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm5ab",
+      "type": "transmedullary neuron Tm5ab",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm5ab",
+      "cell_number": 166,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 70,
+        "male": 96
+      },
+      "cells_by_age": {
+        "10": 66,
+        "20": 52,
+        "30": 48
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm5c",
+      "type": "transmedullary neuron Tm5c",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm5c",
+      "cell_number": 169,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 65,
+        "male": 104
+      },
+      "cells_by_age": {
+        "10": 93,
+        "20": 51,
+        "30": 25
+      }
+    },
+    {
+      "label": "head_transmedullary neuron Tm9",
+      "type": "transmedullary neuron Tm9",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "transmedullary neuron Tm9",
+      "cell_number": 433,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 183,
+        "male": 250
+      },
+      "cells_by_age": {
+        "10": 237,
+        "20": 128,
+        "30": 68
+      }
+    },
+    {
+      "label": "head_unannotated",
+      "type": "unannotated",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "unannotated",
+      "cell_number": 12927,
+      "author_broad": "unannotated",
+      "cells_by_sex": {
+        "female": 7018,
+        "male": 5909
+      },
+      "cells_by_age": {
+        "10": 5212,
+        "20": 4731,
+        "30": 2984
+      },
+      "unannotated": true
+    },
+    {
+      "label": "head_uncharacterized CNS neuron",
+      "type": "uncharacterized CNS neuron",
+      "clustering": "head",
+      "clustering_name": "AD Fly Cell Atlas head (controls)",
+      "source_cluster_id": "uncharacterized CNS neuron",
+      "cell_number": 41995,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 21362,
+        "male": 20633
+      },
+      "cells_by_age": {
+        "10": 13540,
+        "20": 15102,
+        "30": 13353
+      }
+    },
+    {
+      "label": "body_16-cell germline cyst in germarium region 2a and 2b",
+      "type": "16-cell germline cyst in germarium region 2a and 2b",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "16-cell germline cyst in germarium region 2a and 2b",
+      "cell_number": 1040,
+      "author_broad": "female germline cell",
+      "cells_by_sex": {
+        "female": 1040
+      },
+      "cells_by_age": {
+        "10": 493,
+        "20": 359,
+        "30": 188
+      }
+    },
+    {
+      "label": "body_CNS surface associated glial cell",
+      "type": "CNS surface associated glial cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "CNS surface associated glial cell",
+      "cell_number": 26,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 10,
+        "male": 16
+      },
+      "cells_by_age": {
+        "10": 13,
+        "20": 5,
+        "30": 8
+      }
+    },
+    {
+      "label": "body_adult Malpighian tubule principal cell",
+      "type": "adult Malpighian tubule principal cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult Malpighian tubule principal cell",
+      "cell_number": 91,
+      "author_broad": "excretory system",
+      "cells_by_sex": {
+        "female": 61,
+        "male": 30
+      },
+      "cells_by_age": {
+        "10": 35,
+        "20": 43,
+        "30": 13
+      }
+    },
+    {
+      "label": "body_adult Malpighian tubule principal cell of initial segment",
+      "type": "adult Malpighian tubule principal cell of initial segment",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult Malpighian tubule principal cell of initial segment",
+      "cell_number": 72,
+      "author_broad": "excretory system",
+      "cells_by_sex": {
+        "female": 41,
+        "male": 31
+      },
+      "cells_by_age": {
+        "10": 25,
+        "20": 16,
+        "30": 31
+      }
+    },
+    {
+      "label": "body_adult Malpighian tubule principal cell of lower segment",
+      "type": "adult Malpighian tubule principal cell of lower segment",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult Malpighian tubule principal cell of lower segment",
+      "cell_number": 126,
+      "author_broad": "excretory system",
+      "cells_by_sex": {
+        "female": 84,
+        "male": 42
+      },
+      "cells_by_age": {
+        "10": 54,
+        "20": 43,
+        "30": 29
+      }
+    },
+    {
+      "label": "body_adult Malpighian tubule principal cell of lower ureter",
+      "type": "adult Malpighian tubule principal cell of lower ureter",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult Malpighian tubule principal cell of lower ureter",
+      "cell_number": 20,
+      "author_broad": "excretory system",
+      "cells_by_sex": {
+        "female": 6,
+        "male": 14
+      },
+      "cells_by_age": {
+        "10": 7,
+        "20": 12,
+        "30": 1
+      }
+    },
+    {
+      "label": "body_adult Malpighian tubule stellate cell of main segment",
+      "type": "adult Malpighian tubule stellate cell of main segment",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult Malpighian tubule stellate cell of main segment",
+      "cell_number": 29,
+      "author_broad": "excretory system",
+      "cells_by_sex": {
+        "female": 4,
+        "male": 25
+      },
+      "cells_by_age": {
+        "10": 16,
+        "20": 9,
+        "30": 4
+      }
+    },
+    {
+      "label": "body_adult alary muscle",
+      "type": "adult alary muscle",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult alary muscle",
+      "cell_number": 812,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 303,
+        "male": 509
+      },
+      "cells_by_age": {
+        "10": 377,
+        "20": 259,
+        "30": 176
+      }
+    },
+    {
+      "label": "body_adult differentiating enterocyte",
+      "type": "adult differentiating enterocyte",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult differentiating enterocyte",
+      "cell_number": 31,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 26,
+        "male": 5
+      },
+      "cells_by_age": {
+        "10": 3,
+        "20": 19,
+        "30": 9
+      }
+    },
+    {
+      "label": "body_adult fat body_body",
+      "type": "adult fat body_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult fat body_body",
+      "cell_number": 18285,
+      "author_broad": "fat cell",
+      "cells_by_sex": {
+        "female": 9355,
+        "male": 8930
+      },
+      "cells_by_age": {
+        "10": 8340,
+        "20": 7409,
+        "30": 2536
+      }
+    },
+    {
+      "label": "body_adult glial cell",
+      "type": "adult glial cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult glial cell",
+      "cell_number": 318,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 151,
+        "male": 167
+      },
+      "cells_by_age": {
+        "10": 95,
+        "20": 55,
+        "30": 168
+      }
+    },
+    {
+      "label": "body_adult heart ventral longitudinal muscle",
+      "type": "adult heart ventral longitudinal muscle",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult heart ventral longitudinal muscle",
+      "cell_number": 14,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 5,
+        "male": 9
+      },
+      "cells_by_age": {
+        "10": 10,
+        "20": 1,
+        "30": 3
+      }
+    },
+    {
+      "label": "body_adult hindgut",
+      "type": "adult hindgut",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult hindgut",
+      "cell_number": 590,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 351,
+        "male": 239
+      },
+      "cells_by_age": {
+        "10": 326,
+        "20": 196,
+        "30": 68
+      }
+    },
+    {
+      "label": "body_adult midgut enterocyte",
+      "type": "adult midgut enterocyte",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult midgut enterocyte",
+      "cell_number": 39,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 26,
+        "male": 13
+      },
+      "cells_by_age": {
+        "10": 4,
+        "20": 12,
+        "30": 23
+      }
+    },
+    {
+      "label": "body_adult midgut-hindgut hybrid zone",
+      "type": "adult midgut-hindgut hybrid zone",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult midgut-hindgut hybrid zone",
+      "cell_number": 259,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 119,
+        "male": 140
+      },
+      "cells_by_age": {
+        "10": 70,
+        "20": 90,
+        "30": 99
+      }
+    },
+    {
+      "label": "body_adult oenocyte",
+      "type": "adult oenocyte",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult oenocyte",
+      "cell_number": 7101,
+      "author_broad": "oenocyte",
+      "cells_by_sex": {
+        "female": 3628,
+        "male": 3473
+      },
+      "cells_by_age": {
+        "10": 3011,
+        "20": 2865,
+        "30": 1225
+      }
+    },
+    {
+      "label": "body_adult peripheral nervous system",
+      "type": "adult peripheral nervous system",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult peripheral nervous system",
+      "cell_number": 803,
+      "author_broad": "PNS neuron",
+      "cells_by_sex": {
+        "female": 380,
+        "male": 423
+      },
+      "cells_by_age": {
+        "10": 291,
+        "20": 154,
+        "30": 358
+      }
+    },
+    {
+      "label": "body_adult reticular neuropil associated glial cell_body",
+      "type": "adult reticular neuropil associated glial cell_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult reticular neuropil associated glial cell_body",
+      "cell_number": 83,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 42,
+        "male": 41
+      },
+      "cells_by_age": {
+        "10": 34,
+        "20": 17,
+        "30": 32
+      }
+    },
+    {
+      "label": "body_adult salivary gland",
+      "type": "adult salivary gland",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult salivary gland",
+      "cell_number": 926,
+      "author_broad": "gland",
+      "cells_by_sex": {
+        "female": 467,
+        "male": 459
+      },
+      "cells_by_age": {
+        "10": 474,
+        "20": 361,
+        "30": 91
+      }
+    },
+    {
+      "label": "body_adult tracheal cell_body",
+      "type": "adult tracheal cell_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult tracheal cell_body",
+      "cell_number": 3329,
+      "author_broad": "tracheal cell",
+      "cells_by_sex": {
+        "female": 1931,
+        "male": 1398
+      },
+      "cells_by_age": {
+        "10": 1278,
+        "20": 874,
+        "30": 1177
+      }
+    },
+    {
+      "label": "body_adult ventral nervous system",
+      "type": "adult ventral nervous system",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "adult ventral nervous system",
+      "cell_number": 3487,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 1608,
+        "male": 1879
+      },
+      "cells_by_age": {
+        "10": 898,
+        "20": 509,
+        "30": 2080
+      }
+    },
+    {
+      "label": "body_anterior ejaculatory duct",
+      "type": "anterior ejaculatory duct",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "anterior ejaculatory duct",
+      "cell_number": 637,
+      "author_broad": "male reproductive system",
+      "cells_by_sex": {
+        "male": 637
+      },
+      "cells_by_age": {
+        "10": 414,
+        "20": 153,
+        "30": 70
+      }
+    },
+    {
+      "label": "body_antimicrobial peptide-producing cell",
+      "type": "antimicrobial peptide-producing cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "antimicrobial peptide-producing cell",
+      "cell_number": 266,
+      "author_broad": "unannotated",
+      "cells_by_sex": {
+        "female": 133,
+        "male": 133
+      },
+      "cells_by_age": {
+        "10": 134,
+        "20": 97,
+        "30": 35
+      }
+    },
+    {
+      "label": "body_cardia (1)",
+      "type": "cardia (1)",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "cardia (1)",
+      "cell_number": 977,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 485,
+        "male": 492
+      },
+      "cells_by_age": {
+        "10": 474,
+        "20": 337,
+        "30": 166
+      }
+    },
+    {
+      "label": "body_cardia (2)",
+      "type": "cardia (2)",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "cardia (2)",
+      "cell_number": 169,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 78,
+        "male": 91
+      },
+      "cells_by_age": {
+        "10": 69,
+        "20": 64,
+        "30": 36
+      }
+    },
+    {
+      "label": "body_cardiomyocyte, working adult heart muscle (non-ostia)",
+      "type": "cardiomyocyte, working adult heart muscle (non-ostia)",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "cardiomyocyte, working adult heart muscle (non-ostia)",
+      "cell_number": 12,
+      "author_broad": "cardial cell",
+      "cells_by_sex": {
+        "female": 7,
+        "male": 5
+      },
+      "cells_by_age": {
+        "10": 5,
+        "20": 6,
+        "30": 1
+      }
+    },
+    {
+      "label": "body_cell body glial cell",
+      "type": "cell body glial cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "cell body glial cell",
+      "cell_number": 601,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 280,
+        "male": 321
+      },
+      "cells_by_age": {
+        "10": 187,
+        "20": 138,
+        "30": 276
+      }
+    },
+    {
+      "label": "body_choriogenic main body follicle cell and corpus luteum",
+      "type": "choriogenic main body follicle cell and corpus luteum",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "choriogenic main body follicle cell and corpus luteum",
+      "cell_number": 1247,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 1247
+      },
+      "cells_by_age": {
+        "10": 98,
+        "20": 1093,
+        "30": 56
+      }
+    },
+    {
+      "label": "body_copper cell",
+      "type": "copper cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "copper cell",
+      "cell_number": 141,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 76,
+        "male": 65
+      },
+      "cells_by_age": {
+        "10": 55,
+        "20": 60,
+        "30": 26
+      }
+    },
+    {
+      "label": "body_crop",
+      "type": "crop",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "crop",
+      "cell_number": 2225,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 1121,
+        "male": 1104
+      },
+      "cells_by_age": {
+        "10": 648,
+        "20": 601,
+        "30": 976
+      }
+    },
+    {
+      "label": "body_crystal cell_body",
+      "type": "crystal cell_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "crystal cell_body",
+      "cell_number": 93,
+      "author_broad": "hemocyte",
+      "cells_by_sex": {
+        "female": 50,
+        "male": 43
+      },
+      "cells_by_age": {
+        "10": 41,
+        "20": 35,
+        "30": 17
+      }
+    },
+    {
+      "label": "body_cyst cell",
+      "type": "cyst cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "cyst cell",
+      "cell_number": 27,
+      "author_broad": "male reproductive system",
+      "cells_by_sex": {
+        "male": 27
+      },
+      "cells_by_age": {
+        "10": 9,
+        "20": 9,
+        "30": 9
+      }
+    },
+    {
+      "label": "body_ejaculatory bulb",
+      "type": "ejaculatory bulb",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "ejaculatory bulb",
+      "cell_number": 1280,
+      "author_broad": "gland",
+      "cells_by_sex": {
+        "male": 1280
+      },
+      "cells_by_age": {
+        "10": 689,
+        "20": 410,
+        "30": 181
+      }
+    },
+    {
+      "label": "body_ejaculatory bulb epithelium",
+      "type": "ejaculatory bulb epithelium",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "ejaculatory bulb epithelium",
+      "cell_number": 646,
+      "author_broad": "male reproductive system",
+      "cells_by_sex": {
+        "male": 646
+      },
+      "cells_by_age": {
+        "10": 315,
+        "20": 220,
+        "30": 111
+      }
+    },
+    {
+      "label": "body_enteroblast",
+      "type": "enteroblast",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "enteroblast",
+      "cell_number": 1218,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 723,
+        "male": 495
+      },
+      "cells_by_age": {
+        "10": 193,
+        "20": 565,
+        "30": 460
+      }
+    },
+    {
+      "label": "body_enterocyte of anterior adult midgut epithelium",
+      "type": "enterocyte of anterior adult midgut epithelium",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "enterocyte of anterior adult midgut epithelium",
+      "cell_number": 562,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 293,
+        "male": 269
+      },
+      "cells_by_age": {
+        "10": 253,
+        "20": 238,
+        "30": 71
+      }
+    },
+    {
+      "label": "body_enterocyte of posterior adult midgut epithelium",
+      "type": "enterocyte of posterior adult midgut epithelium",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "enterocyte of posterior adult midgut epithelium",
+      "cell_number": 911,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 500,
+        "male": 411
+      },
+      "cells_by_age": {
+        "10": 384,
+        "20": 427,
+        "30": 100
+      }
+    },
+    {
+      "label": "body_enterocyte-like",
+      "type": "enterocyte-like",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "enterocyte-like",
+      "cell_number": 453,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 222,
+        "male": 231
+      },
+      "cells_by_age": {
+        "10": 208,
+        "20": 183,
+        "30": 62
+      }
+    },
+    {
+      "label": "body_enteroendocrine cell",
+      "type": "enteroendocrine cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "enteroendocrine cell",
+      "cell_number": 285,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 134,
+        "male": 151
+      },
+      "cells_by_age": {
+        "10": 43,
+        "20": 53,
+        "30": 189
+      }
+    },
+    {
+      "label": "body_eo support cell",
+      "type": "eo support cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "eo support cell",
+      "cell_number": 1325,
+      "author_broad": "epithelial cell",
+      "cells_by_sex": {
+        "female": 655,
+        "male": 670
+      },
+      "cells_by_age": {
+        "10": 535,
+        "20": 412,
+        "30": 378
+      }
+    },
+    {
+      "label": "body_epidermal cell that specialized in antimicrobial response",
+      "type": "epidermal cell that specialized in antimicrobial response",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "epidermal cell that specialized in antimicrobial response",
+      "cell_number": 109,
+      "author_broad": "epithelial cell",
+      "cells_by_sex": {
+        "female": 35,
+        "male": 74
+      },
+      "cells_by_age": {
+        "10": 42,
+        "20": 34,
+        "30": 33
+      }
+    },
+    {
+      "label": "body_epithelial cell_body",
+      "type": "epithelial cell_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "epithelial cell_body",
+      "cell_number": 8480,
+      "author_broad": "epithelial cell",
+      "cells_by_sex": {
+        "female": 4569,
+        "male": 3911
+      },
+      "cells_by_age": {
+        "10": 3087,
+        "20": 1743,
+        "30": 3650
+      }
+    },
+    {
+      "label": "body_escort cell",
+      "type": "escort cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "escort cell",
+      "cell_number": 397,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 334,
+        "male": 63
+      },
+      "cells_by_age": {
+        "10": 136,
+        "20": 122,
+        "30": 139
+      }
+    },
+    {
+      "label": "body_female reproductive system",
+      "type": "female reproductive system",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "female reproductive system",
+      "cell_number": 596,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 596
+      },
+      "cells_by_age": {
+        "10": 233,
+        "20": 164,
+        "30": 199
+      }
+    },
+    {
+      "label": "body_follicle cell",
+      "type": "follicle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "follicle cell",
+      "cell_number": 15677,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 15677
+      },
+      "cells_by_age": {
+        "10": 6925,
+        "20": 6241,
+        "30": 2511
+      }
+    },
+    {
+      "label": "body_follicle stem cell and prefollicle cell",
+      "type": "follicle stem cell and prefollicle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "follicle stem cell and prefollicle cell",
+      "cell_number": 138,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 138
+      },
+      "cells_by_age": {
+        "10": 56,
+        "20": 37,
+        "30": 45
+      }
+    },
+    {
+      "label": "body_germline cell",
+      "type": "germline cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "germline cell",
+      "cell_number": 3325,
+      "author_broad": "female germline cell",
+      "cells_by_sex": {
+        "female": 3325
+      },
+      "cells_by_age": {
+        "10": 1403,
+        "20": 1576,
+        "30": 346
+      }
+    },
+    {
+      "label": "body_gustatory receptor neuron",
+      "type": "gustatory receptor neuron",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "gustatory receptor neuron",
+      "cell_number": 78,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 35,
+        "male": 43
+      },
+      "cells_by_age": {
+        "10": 32,
+        "20": 8,
+        "30": 38
+      }
+    },
+    {
+      "label": "body_hemocyte_body",
+      "type": "hemocyte_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "hemocyte_body",
+      "cell_number": 1793,
+      "author_broad": "hemocyte",
+      "cells_by_sex": {
+        "female": 913,
+        "male": 880
+      },
+      "cells_by_age": {
+        "10": 584,
+        "20": 624,
+        "30": 585
+      }
+    },
+    {
+      "label": "body_indirect flight muscle",
+      "type": "indirect flight muscle",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "indirect flight muscle",
+      "cell_number": 8385,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 2694,
+        "male": 5691
+      },
+      "cells_by_age": {
+        "10": 3260,
+        "20": 2974,
+        "30": 2151
+      }
+    },
+    {
+      "label": "body_intestinal stem cell",
+      "type": "intestinal stem cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "intestinal stem cell",
+      "cell_number": 1083,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 534,
+        "male": 549
+      },
+      "cells_by_age": {
+        "10": 183,
+        "20": 444,
+        "30": 456
+      }
+    },
+    {
+      "label": "body_leg muscle motor neuron",
+      "type": "leg muscle motor neuron",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "leg muscle motor neuron",
+      "cell_number": 155,
+      "author_broad": "CNS neuron",
+      "cells_by_sex": {
+        "female": 72,
+        "male": 83
+      },
+      "cells_by_age": {
+        "10": 32,
+        "20": 44,
+        "30": 79
+      }
+    },
+    {
+      "label": "body_male accessory gland main cell_roX1+",
+      "type": "male accessory gland main cell_roX1+",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "male accessory gland main cell_roX1+",
+      "cell_number": 2341,
+      "author_broad": "gland",
+      "cells_by_sex": {
+        "male": 2341
+      },
+      "cells_by_age": {
+        "10": 1227,
+        "20": 663,
+        "30": 451
+      }
+    },
+    {
+      "label": "body_male accessory gland main cell_roX1-",
+      "type": "male accessory gland main cell_roX1-",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "male accessory gland main cell_roX1-",
+      "cell_number": 174,
+      "author_broad": "gland",
+      "cells_by_sex": {
+        "male": 174
+      },
+      "cells_by_age": {
+        "10": 18,
+        "20": 66,
+        "30": 90
+      }
+    },
+    {
+      "label": "body_male accessory gland secondary cell",
+      "type": "male accessory gland secondary cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "male accessory gland secondary cell",
+      "cell_number": 120,
+      "author_broad": "gland",
+      "cells_by_sex": {
+        "male": 120
+      },
+      "cells_by_age": {
+        "10": 63,
+        "20": 43,
+        "30": 14
+      }
+    },
+    {
+      "label": "body_mechanosensory neuron of haltere",
+      "type": "mechanosensory neuron of haltere",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "mechanosensory neuron of haltere",
+      "cell_number": 69,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 34,
+        "male": 35
+      },
+      "cells_by_age": {
+        "10": 21,
+        "20": 7,
+        "30": 41
+      }
+    },
+    {
+      "label": "body_midgut large flat cell",
+      "type": "midgut large flat cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "midgut large flat cell",
+      "cell_number": 159,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 89,
+        "male": 70
+      },
+      "cells_by_age": {
+        "10": 105,
+        "20": 36,
+        "30": 18
+      }
+    },
+    {
+      "label": "body_multidendritic neuron",
+      "type": "multidendritic neuron",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "multidendritic neuron",
+      "cell_number": 41,
+      "author_broad": "PNS neuron",
+      "cells_by_sex": {
+        "female": 22,
+        "male": 19
+      },
+      "cells_by_age": {
+        "10": 11,
+        "20": 11,
+        "30": 19
+      }
+    },
+    {
+      "label": "body_muscle cell",
+      "type": "muscle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "muscle cell",
+      "cell_number": 9658,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 4359,
+        "male": 5299
+      },
+      "cells_by_age": {
+        "10": 3942,
+        "20": 2554,
+        "30": 3162
+      }
+    },
+    {
+      "label": "body_oviduct",
+      "type": "oviduct",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "oviduct",
+      "cell_number": 972,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 972
+      },
+      "cells_by_age": {
+        "10": 346,
+        "20": 342,
+        "30": 284
+      }
+    },
+    {
+      "label": "body_perineurial glial sheath",
+      "type": "perineurial glial sheath",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "perineurial glial sheath",
+      "cell_number": 450,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 261,
+        "male": 189
+      },
+      "cells_by_age": {
+        "10": 151,
+        "20": 59,
+        "30": 240
+      }
+    },
+    {
+      "label": "body_pheromone-sensing neuron",
+      "type": "pheromone-sensing neuron",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "pheromone-sensing neuron",
+      "cell_number": 97,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 45,
+        "male": 52
+      },
+      "cells_by_age": {
+        "10": 25,
+        "20": 25,
+        "30": 47
+      }
+    },
+    {
+      "label": "body_polar follicle cell",
+      "type": "polar follicle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "polar follicle cell",
+      "cell_number": 164,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 164
+      },
+      "cells_by_age": {
+        "10": 62,
+        "20": 66,
+        "30": 36
+      }
+    },
+    {
+      "label": "body_prefollicle cell/stalk follicle cell",
+      "type": "prefollicle cell/stalk follicle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "prefollicle cell/stalk follicle cell",
+      "cell_number": 18,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 18
+      },
+      "cells_by_age": {
+        "10": 5,
+        "20": 8,
+        "30": 5
+      }
+    },
+    {
+      "label": "body_principal cell*",
+      "type": "principal cell*",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "principal cell*",
+      "cell_number": 94,
+      "author_broad": "gut cell",
+      "cells_by_sex": {
+        "female": 51,
+        "male": 43
+      },
+      "cells_by_age": {
+        "10": 30,
+        "20": 34,
+        "30": 30
+      }
+    },
+    {
+      "label": "body_scolopidial neuron",
+      "type": "scolopidial neuron",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "scolopidial neuron",
+      "cell_number": 214,
+      "author_broad": "sensory neuron",
+      "cells_by_sex": {
+        "female": 106,
+        "male": 108
+      },
+      "cells_by_age": {
+        "10": 72,
+        "20": 31,
+        "30": 111
+      }
+    },
+    {
+      "label": "body_seminal vesicle & testis epithelia",
+      "type": "seminal vesicle & testis epithelia",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "seminal vesicle & testis epithelia",
+      "cell_number": 676,
+      "author_broad": "male reproductive system",
+      "cells_by_sex": {
+        "male": 676
+      },
+      "cells_by_age": {
+        "10": 307,
+        "20": 207,
+        "30": 162
+      }
+    },
+    {
+      "label": "body_spermatid",
+      "type": "spermatid",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "spermatid",
+      "cell_number": 32,
+      "author_broad": "male germline cell",
+      "cells_by_sex": {
+        "male": 32
+      },
+      "cells_by_age": {
+        "10": 14,
+        "20": 5,
+        "30": 13
+      }
+    },
+    {
+      "label": "body_spermatocyte",
+      "type": "spermatocyte",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "spermatocyte",
+      "cell_number": 227,
+      "author_broad": "male germline cell",
+      "cells_by_sex": {
+        "male": 227
+      },
+      "cells_by_age": {
+        "10": 109,
+        "20": 71,
+        "30": 47
+      }
+    },
+    {
+      "label": "body_stalk follicle cell",
+      "type": "stalk follicle cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "stalk follicle cell",
+      "cell_number": 153,
+      "author_broad": "female reproductive system",
+      "cells_by_sex": {
+        "female": 153
+      },
+      "cells_by_age": {
+        "10": 49,
+        "20": 35,
+        "30": 69
+      }
+    },
+    {
+      "label": "body_subperineurial glial cell_body",
+      "type": "subperineurial glial cell_body",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "subperineurial glial cell_body",
+      "cell_number": 216,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 111,
+        "male": 105
+      },
+      "cells_by_age": {
+        "10": 63,
+        "20": 56,
+        "30": 97
+      }
+    },
+    {
+      "label": "body_unannotated",
+      "type": "unannotated",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "unannotated",
+      "cell_number": 3246,
+      "author_broad": "unannotated",
+      "cells_by_sex": {
+        "female": 1576,
+        "male": 1670
+      },
+      "cells_by_age": {
+        "10": 1676,
+        "20": 766,
+        "30": 804
+      },
+      "unannotated": true
+    },
+    {
+      "label": "body_uncharacterized glial cell",
+      "type": "uncharacterized glial cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "uncharacterized glial cell",
+      "cell_number": 134,
+      "author_broad": "glial cell",
+      "cells_by_sex": {
+        "female": 63,
+        "male": 71
+      },
+      "cells_by_age": {
+        "10": 64,
+        "20": 31,
+        "30": 39
+      }
+    },
+    {
+      "label": "body_visceral muscle of the crop",
+      "type": "visceral muscle of the crop",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "visceral muscle of the crop",
+      "cell_number": 83,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 27,
+        "male": 56
+      },
+      "cells_by_age": {
+        "10": 37,
+        "20": 10,
+        "30": 36
+      }
+    },
+    {
+      "label": "body_visceral muscle of the midgut",
+      "type": "visceral muscle of the midgut",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "visceral muscle of the midgut",
+      "cell_number": 241,
+      "author_broad": "muscle cell",
+      "cells_by_sex": {
+        "female": 101,
+        "male": 140
+      },
+      "cells_by_age": {
+        "10": 55,
+        "20": 93,
+        "30": 93
+      }
+    },
+    {
+      "label": "body_young germ cell",
+      "type": "young germ cell",
+      "clustering": "body",
+      "clustering_name": "AD Fly Cell Atlas body (controls)",
+      "source_cluster_id": "young germ cell",
+      "cell_number": 18,
+      "author_broad": "female germline cell",
+      "cells_by_sex": {
+        "female": 18
+      },
+      "cells_by_age": {
+        "10": 15,
+        "20": 3
+      }
+    }
+  ]
+}

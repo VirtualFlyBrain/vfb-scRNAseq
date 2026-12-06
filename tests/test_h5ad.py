@@ -114,6 +114,15 @@ def test_membership_is_recorded_except_on_held_entries():
     assert "membership" not in by["unknown"] and by["unknown"]["unannotated"]
 
 
+def test_cell_filter_keeps_only_listed_values():
+    mod = _builder()
+    obs = {"_index": ["a", "b", "c"], "annotation": ["neuron", "neuron", "glia"],
+           "genotype": ["control", "AB42", "control"], "age": [10, 20, 30]}
+    kept = mod._filter_cells(obs, {"genotype": ["control"], "age": [10, 30]})
+    assert kept["_index"] == ["a", "c"] and kept["annotation"] == ["neuron", "glia"]
+    assert mod._filter_cells(obs, {}) is obs
+
+
 # --- genes and matrix (expression) -------------------------------------------------
 
 # 3 cells x 4 genes; gene g3 unexpressed
