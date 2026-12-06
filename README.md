@@ -140,6 +140,13 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   authors' 8 subtype clusters (from their per-cell files on GEO): all 16 loaded, with
   Hörmann 2020's mappings (immature subtype terms at 24 h); samples linked to the GAL4
   insertion (FBti). Not in the old FlyBase/SCEA load.
+- `projects/palmateer_2023/` — Palmateer et al. 2023, fru P1 neurons at 48 h APF
+  (PMID 36724009; [GSE160370](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160370)):
+  FACS-sorted fru P1-expressing neurons from male and female pupal CNS, one Clustering
+  each for the authors' full, male and female analyses (from their Seurat objects on
+  GEO): all 276 clusters loaded, every one as a fruitless expressing neuron and the
+  named ones also as their type; samples linked to the fru P1 GAL4 and UAS-mCD8::GFP
+  alleles (FBal). Not in the old FlyBase/SCEA load.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -193,6 +200,7 @@ projects/mokashi_2021/                   # adult brain (GEO; authors' SCEA per-c
 projects/baker_2021/                     # adult brain (GEO; authors' SCEA per-cell table; sucrose controls only)
 projects/saavedra_2023/                  # adult thorax (GEO; authors' per-nucleus metadata; controls only)
 projects/kurmangaliyev_2019/             # pupal T4/T5 neurons (GEO matrices + authors' per-cell clusters; Hörmann's mappings)
+projects/palmateer_2023/                 # pupal fru P1 neurons (authors' Seurat objects on GEO, read with base R)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)

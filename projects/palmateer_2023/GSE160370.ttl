@@ -1,0 +1,3015 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix GENO: <http://purl.obolibrary.org/obo/GENO_> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00003799 a FBcv:0009003 ;
+    rdfs:label "cluster 0 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 1164 ;
+    neo_custom:filtered_gene_count 740 ;
+    neo_custom:total_gene_count 9530 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003800 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 1 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 909 ;
+    neo_custom:filtered_gene_count 1968 ;
+    neo_custom:total_gene_count 9336 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003801 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 2 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 820 ;
+    neo_custom:filtered_gene_count 2068 ;
+    neo_custom:total_gene_count 9922 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003802 a FBcv:0009003 ;
+    rdfs:label "cluster 3 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 806 ;
+    neo_custom:filtered_gene_count 2305 ;
+    neo_custom:total_gene_count 10306 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003803 a FBcv:0009003 ;
+    rdfs:label "cluster 4 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 783 ;
+    neo_custom:filtered_gene_count 4404 ;
+    neo_custom:total_gene_count 11969 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003804 a FBcv:0009003 ;
+    rdfs:label "cluster 5 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 769 ;
+    neo_custom:filtered_gene_count 2336 ;
+    neo_custom:total_gene_count 10064 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003805 a FBcv:0009003 ;
+    rdfs:label "cluster 6 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 746 ;
+    neo_custom:filtered_gene_count 1810 ;
+    neo_custom:total_gene_count 9559 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003806 a FBcv:0009003 ;
+    rdfs:label "cluster 7 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 694 ;
+    neo_custom:filtered_gene_count 2928 ;
+    neo_custom:total_gene_count 10408 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003807 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 8 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 694 ;
+    neo_custom:filtered_gene_count 3785 ;
+    neo_custom:total_gene_count 11360 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003808 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 9 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 637 ;
+    neo_custom:filtered_gene_count 2453 ;
+    neo_custom:total_gene_count 9992 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003809 a FBcv:0009003 ;
+    rdfs:label "cluster 10 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 621 ;
+    neo_custom:filtered_gene_count 1999 ;
+    neo_custom:total_gene_count 9430 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003810 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 11 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 582 ;
+    neo_custom:filtered_gene_count 4009 ;
+    neo_custom:total_gene_count 11138 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003811 a FBcv:0009003 ;
+    rdfs:label "cluster 12 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 579 ;
+    neo_custom:filtered_gene_count 2596 ;
+    neo_custom:total_gene_count 9734 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003812 a FBcv:0009003 ;
+    rdfs:label "cluster 13 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 529 ;
+    neo_custom:filtered_gene_count 1917 ;
+    neo_custom:total_gene_count 9216 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003813 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 14 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 528 ;
+    neo_custom:filtered_gene_count 2150 ;
+    neo_custom:total_gene_count 9289 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003814 a FBcv:0009003 ;
+    rdfs:label "cluster 15 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 478 ;
+    neo_custom:filtered_gene_count 1910 ;
+    neo_custom:total_gene_count 9100 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003815 a FBcv:0009003 ;
+    rdfs:label "cluster 16 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 455 ;
+    neo_custom:filtered_gene_count 2818 ;
+    neo_custom:total_gene_count 9545 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003816 a FBcv:0009003 ;
+    rdfs:label "cluster 17 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 453 ;
+    neo_custom:filtered_gene_count 2496 ;
+    neo_custom:total_gene_count 9470 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003817 a FBcv:0009003 ;
+    rdfs:label "cluster 18 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 431 ;
+    neo_custom:filtered_gene_count 1766 ;
+    neo_custom:total_gene_count 8862 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003818 a FBcv:0009003 ;
+    rdfs:label "cluster 19 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 397 ;
+    neo_custom:filtered_gene_count 2059 ;
+    neo_custom:total_gene_count 9191 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003819 a FBcv:0009003 ;
+    rdfs:label "cluster 20 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 383 ;
+    neo_custom:filtered_gene_count 3086 ;
+    neo_custom:total_gene_count 10006 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003820 a FBcv:0009003 ;
+    rdfs:label "VNC, dsx cluster 21 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 363 ;
+    neo_custom:filtered_gene_count 3938 ;
+    neo_custom:total_gene_count 10610 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047347,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003821 a FBcv:0009003 ;
+    rdfs:label "cluster 22 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 346 ;
+    neo_custom:filtered_gene_count 3329 ;
+    neo_custom:total_gene_count 10001 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003822 a FBcv:0009003 ;
+    rdfs:label "cluster 23 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 322 ;
+    neo_custom:filtered_gene_count 3287 ;
+    neo_custom:total_gene_count 10012 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003823 a FBcv:0009003 ;
+    rdfs:label "cluster 24 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 320 ;
+    neo_custom:filtered_gene_count 3389 ;
+    neo_custom:total_gene_count 9889 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003824 a FBcv:0009003 ;
+    rdfs:label "cluster 25 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 312 ;
+    neo_custom:filtered_gene_count 3562 ;
+    neo_custom:total_gene_count 9673 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003825 a FBcv:0009003 ;
+    rdfs:label "cluster 26 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 310 ;
+    neo_custom:filtered_gene_count 2936 ;
+    neo_custom:total_gene_count 9228 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003826 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 27 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 296 ;
+    neo_custom:filtered_gene_count 3515 ;
+    neo_custom:total_gene_count 10053 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003827 a FBcv:0009003 ;
+    rdfs:label "cluster 28 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 293 ;
+    neo_custom:filtered_gene_count 3780 ;
+    neo_custom:total_gene_count 10045 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003828 a FBcv:0009003 ;
+    rdfs:label "cluster 29 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 280 ;
+    neo_custom:filtered_gene_count 3613 ;
+    neo_custom:total_gene_count 10014 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003829 a FBcv:0009003 ;
+    rdfs:label "cluster 30 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 253 ;
+    neo_custom:filtered_gene_count 2290 ;
+    neo_custom:total_gene_count 8440 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003830 a FBcv:0009003 ;
+    rdfs:label "cluster 31 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 249 ;
+    neo_custom:filtered_gene_count 3785 ;
+    neo_custom:total_gene_count 9906 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003831 a FBcv:0009003 ;
+    rdfs:label "cluster 32 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 247 ;
+    neo_custom:filtered_gene_count 1395 ;
+    neo_custom:total_gene_count 7848 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003832 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 33 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 238 ;
+    neo_custom:filtered_gene_count 2820 ;
+    neo_custom:total_gene_count 9629 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003833 a FBcv:0009003 ;
+    rdfs:label "cluster 34 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 233 ;
+    neo_custom:filtered_gene_count 3835 ;
+    neo_custom:total_gene_count 9565 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003834 a FBcv:0009003 ;
+    rdfs:label "cluster 35 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 232 ;
+    neo_custom:filtered_gene_count 3988 ;
+    neo_custom:total_gene_count 9937 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003835 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 36 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 231 ;
+    neo_custom:filtered_gene_count 3476 ;
+    neo_custom:total_gene_count 9557 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003836 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 37 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 224 ;
+    neo_custom:filtered_gene_count 1901 ;
+    neo_custom:total_gene_count 7628 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003837 a FBcv:0009003 ;
+    rdfs:label "cluster 38 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 217 ;
+    neo_custom:filtered_gene_count 1469 ;
+    neo_custom:total_gene_count 7720 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003838 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 39 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 212 ;
+    neo_custom:filtered_gene_count 3678 ;
+    neo_custom:total_gene_count 9110 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003839 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 40 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 210 ;
+    neo_custom:filtered_gene_count 3636 ;
+    neo_custom:total_gene_count 9431 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003840 a FBcv:0009003 ;
+    rdfs:label "cluster 41 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 206 ;
+    neo_custom:filtered_gene_count 3954 ;
+    neo_custom:total_gene_count 9469 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003841 a FBcv:0009003 ;
+    rdfs:label "cluster 42 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 206 ;
+    neo_custom:filtered_gene_count 3287 ;
+    neo_custom:total_gene_count 9304 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003842 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 43 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 198 ;
+    neo_custom:filtered_gene_count 3835 ;
+    neo_custom:total_gene_count 9715 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003843 a FBcv:0009003 ;
+    rdfs:label "cluster 44 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 194 ;
+    neo_custom:filtered_gene_count 3574 ;
+    neo_custom:total_gene_count 9128 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003844 a FBcv:0009003 ;
+    rdfs:label "cluster 45 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 177 ;
+    neo_custom:filtered_gene_count 3760 ;
+    neo_custom:total_gene_count 9182 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003845 a FBcv:0009003 ;
+    rdfs:label "cluster 46 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 170 ;
+    neo_custom:filtered_gene_count 3471 ;
+    neo_custom:total_gene_count 9082 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003846 a FBcv:0009003 ;
+    rdfs:label "dsx cluster 47 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 161 ;
+    neo_custom:filtered_gene_count 3752 ;
+    neo_custom:total_gene_count 9173 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047347 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003847 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 48 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 161 ;
+    neo_custom:filtered_gene_count 2211 ;
+    neo_custom:total_gene_count 7721 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003848 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 49 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 156 ;
+    neo_custom:filtered_gene_count 3438 ;
+    neo_custom:total_gene_count 8987 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003849 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 50 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 155 ;
+    neo_custom:filtered_gene_count 3582 ;
+    neo_custom:total_gene_count 9223 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003850 a FBcv:0009003 ;
+    rdfs:label "Tyramine, mushroom body KCs cluster 51 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 154 ;
+    neo_custom:filtered_gene_count 3035 ;
+    neo_custom:total_gene_count 8447 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003851 a FBcv:0009003 ;
+    rdfs:label "cluster 52 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 150 ;
+    neo_custom:filtered_gene_count 2208 ;
+    neo_custom:total_gene_count 7854 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003852 a FBcv:0009003 ;
+    rdfs:label "cluster 53 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 144 ;
+    neo_custom:filtered_gene_count 2210 ;
+    neo_custom:total_gene_count 7772 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003853 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 54 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 142 ;
+    neo_custom:filtered_gene_count 4169 ;
+    neo_custom:total_gene_count 9011 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003854 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 55 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 138 ;
+    neo_custom:filtered_gene_count 3903 ;
+    neo_custom:total_gene_count 9089 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003855 a FBcv:0009003 ;
+    rdfs:label "cluster 56 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 138 ;
+    neo_custom:filtered_gene_count 4122 ;
+    neo_custom:total_gene_count 9186 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003856 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 57 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 137 ;
+    neo_custom:filtered_gene_count 3770 ;
+    neo_custom:total_gene_count 9070 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003857 a FBcv:0009003 ;
+    rdfs:label "Dopamine cluster 58 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 131 ;
+    neo_custom:filtered_gene_count 2760 ;
+    neo_custom:total_gene_count 8206 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058206 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003858 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 59 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 131 ;
+    neo_custom:filtered_gene_count 3482 ;
+    neo_custom:total_gene_count 8701 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003859 a FBcv:0009003 ;
+    rdfs:label "cluster 60 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 124 ;
+    neo_custom:filtered_gene_count 3595 ;
+    neo_custom:total_gene_count 8627 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003860 a FBcv:0009003 ;
+    rdfs:label "cluster 61 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 121 ;
+    neo_custom:filtered_gene_count 3860 ;
+    neo_custom:total_gene_count 8476 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003861 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 62 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 117 ;
+    neo_custom:filtered_gene_count 3810 ;
+    neo_custom:total_gene_count 8610 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003862 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 63 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 110 ;
+    neo_custom:filtered_gene_count 3995 ;
+    neo_custom:total_gene_count 8765 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003863 a FBcv:0009003 ;
+    rdfs:label "Camta cluster 64 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 104 ;
+    neo_custom:filtered_gene_count 3689 ;
+    neo_custom:total_gene_count 8313 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003864 a FBcv:0009003 ;
+    rdfs:label "cluster 65 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 103 ;
+    neo_custom:filtered_gene_count 2387 ;
+    neo_custom:total_gene_count 7560 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003865 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 66 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 100 ;
+    neo_custom:filtered_gene_count 3633 ;
+    neo_custom:total_gene_count 8599 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003866 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 67 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 98 ;
+    neo_custom:filtered_gene_count 3207 ;
+    neo_custom:total_gene_count 8323 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003867 a FBcv:0009003 ;
+    rdfs:label "dsx cluster 68 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 95 ;
+    neo_custom:filtered_gene_count 3580 ;
+    neo_custom:total_gene_count 8388 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047347 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003868 a FBcv:0009003 ;
+    rdfs:label "cluster 69 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 93 ;
+    neo_custom:filtered_gene_count 2515 ;
+    neo_custom:total_gene_count 7515 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003869 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 70 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 3561 ;
+    neo_custom:total_gene_count 8349 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003870 a FBcv:0009003 ;
+    rdfs:label "cluster 71 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 4109 ;
+    neo_custom:total_gene_count 8431 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003871 a FBcv:0009003 ;
+    rdfs:label "cluster 72 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 88 ;
+    neo_custom:filtered_gene_count 3187 ;
+    neo_custom:total_gene_count 8043 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003872 a FBcv:0009003 ;
+    rdfs:label "Serotonin and Octopamine, ab_KCs cluster 73 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 3937 ;
+    neo_custom:total_gene_count 8615 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003873 a FBcv:0009003 ;
+    rdfs:label "Dopamine cluster 74 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 2853 ;
+    neo_custom:total_gene_count 7911 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058206 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003874 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 75 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 86 ;
+    neo_custom:filtered_gene_count 3249 ;
+    neo_custom:total_gene_count 8036 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003875 a FBcv:0009003 ;
+    rdfs:label "cluster 76 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 84 ;
+    neo_custom:filtered_gene_count 3900 ;
+    neo_custom:total_gene_count 8227 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003876 a FBcv:0009003 ;
+    rdfs:label "cluster 77 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 3107 ;
+    neo_custom:total_gene_count 7963 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003877 a FBcv:0009003 ;
+    rdfs:label "cluster 78 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 961 ;
+    neo_custom:total_gene_count 6896 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003878 a FBcv:0009003 ;
+    rdfs:label "cluster 79 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 80 ;
+    neo_custom:filtered_gene_count 2607 ;
+    neo_custom:total_gene_count 7329 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003879 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 80 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 80 ;
+    neo_custom:filtered_gene_count 3304 ;
+    neo_custom:total_gene_count 8010 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003880 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 81 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 79 ;
+    neo_custom:filtered_gene_count 3344 ;
+    neo_custom:total_gene_count 7969 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003881 a FBcv:0009003 ;
+    rdfs:label "cluster 82 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 3775 ;
+    neo_custom:total_gene_count 8034 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003882 a FBcv:0009003 ;
+    rdfs:label "cluster 83 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 75 ;
+    neo_custom:filtered_gene_count 3562 ;
+    neo_custom:total_gene_count 8123 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003883 a FBcv:0009003 ;
+    rdfs:label "cluster 84 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 72 ;
+    neo_custom:filtered_gene_count 3630 ;
+    neo_custom:total_gene_count 8076 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003884 a FBcv:0009003 ;
+    rdfs:label "cluster 85 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 71 ;
+    neo_custom:filtered_gene_count 3380 ;
+    neo_custom:total_gene_count 7937 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003885 a FBcv:0009003 ;
+    rdfs:label "cluster 86 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 3300 ;
+    neo_custom:total_gene_count 7943 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003886 a FBcv:0009003 ;
+    rdfs:label "cluster 87 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 68 ;
+    neo_custom:filtered_gene_count 1407 ;
+    neo_custom:total_gene_count 6106 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003887 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 88 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 68 ;
+    neo_custom:filtered_gene_count 3291 ;
+    neo_custom:total_gene_count 7811 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003888 a FBcv:0009003 ;
+    rdfs:label "NPF cluster 89 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 61 ;
+    neo_custom:filtered_gene_count 3329 ;
+    neo_custom:total_gene_count 7650 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00048113 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003889 a FBcv:0009003 ;
+    rdfs:label "cluster 90 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 58 ;
+    neo_custom:filtered_gene_count 3773 ;
+    neo_custom:total_gene_count 7627 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003890 a FBcv:0009003 ;
+    rdfs:label "cluster 91 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 54 ;
+    neo_custom:filtered_gene_count 3848 ;
+    neo_custom:total_gene_count 8048 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003891 a FBcv:0009003 ;
+    rdfs:label "Lgr3 Median Bundle cluster 92 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 54 ;
+    neo_custom:filtered_gene_count 3876 ;
+    neo_custom:total_gene_count 7670 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003892 a FBcv:0009003 ;
+    rdfs:label "Serotonin and Octopamine cluster 93 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 54 ;
+    neo_custom:filtered_gene_count 3073 ;
+    neo_custom:total_gene_count 7423 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049526,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003893 a FBcv:0009003 ;
+    rdfs:label "Lgr3 Median Bundle cluster 94 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 53 ;
+    neo_custom:filtered_gene_count 3701 ;
+    neo_custom:total_gene_count 7704 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003894 a FBcv:0009003 ;
+    rdfs:label "cluster 95 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 51 ;
+    neo_custom:filtered_gene_count 3916 ;
+    neo_custom:total_gene_count 7814 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003895 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 96 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 51 ;
+    neo_custom:filtered_gene_count 3912 ;
+    neo_custom:total_gene_count 7804 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003896 a FBcv:0009003 ;
+    rdfs:label "cluster 97 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 49 ;
+    neo_custom:filtered_gene_count 3303 ;
+    neo_custom:total_gene_count 7219 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003897 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 98 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 49 ;
+    neo_custom:filtered_gene_count 3232 ;
+    neo_custom:total_gene_count 7188 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003898 a FBcv:0009003 ;
+    rdfs:label "Camta cluster 99 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 2734 ;
+    neo_custom:total_gene_count 6669 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003899 a FBcv:0009003 ;
+    rdfs:label "cluster 100 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 3271 ;
+    neo_custom:total_gene_count 7509 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003900 a FBcv:0009003 ;
+    rdfs:label "cluster 101 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 46 ;
+    neo_custom:filtered_gene_count 3582 ;
+    neo_custom:total_gene_count 7455 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003901 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 102 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 46 ;
+    neo_custom:filtered_gene_count 4381 ;
+    neo_custom:total_gene_count 8118 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003902 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 103 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 43 ;
+    neo_custom:filtered_gene_count 2972 ;
+    neo_custom:total_gene_count 6925 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003903 a FBcv:0009003 ;
+    rdfs:label "cluster 104 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 43 ;
+    neo_custom:filtered_gene_count 2140 ;
+    neo_custom:total_gene_count 6119 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003904 a FBcv:0009003 ;
+    rdfs:label "cluster 105 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 42 ;
+    neo_custom:filtered_gene_count 3909 ;
+    neo_custom:total_gene_count 7538 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003905 a FBcv:0009003 ;
+    rdfs:label "cluster 106 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 42 ;
+    neo_custom:filtered_gene_count 3481 ;
+    neo_custom:total_gene_count 7425 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003906 a FBcv:0009003 ;
+    rdfs:label "cluster 107 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 30 ;
+    neo_custom:filtered_gene_count 2958 ;
+    neo_custom:total_gene_count 6732 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003907 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 108 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 26 ;
+    neo_custom:filtered_gene_count 3665 ;
+    neo_custom:total_gene_count 7057 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003908 a FBcv:0009003 ;
+    rdfs:label "Circadian cluster 109 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 25 ;
+    neo_custom:filtered_gene_count 3543 ;
+    neo_custom:total_gene_count 6773 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100163 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003909 a FBcv:0009003 ;
+    rdfs:label "Circadian cluster 110 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 23 ;
+    neo_custom:filtered_gene_count 4207 ;
+    neo_custom:total_gene_count 7187 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100163 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003910 a FBcv:0009003 ;
+    rdfs:label "Octopamine, ab_KCs cluster 111 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 22 ;
+    neo_custom:filtered_gene_count 4129 ;
+    neo_custom:total_gene_count 6915 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003911 a FBcv:0009003 ;
+    rdfs:label "cluster 112 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)" ;
+    neo_custom:cell_count 19 ;
+    neo_custom:filtered_gene_count 3790 ;
+    neo_custom:total_gene_count 6566 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003769 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003912 a FBcv:0009003 ;
+    rdfs:label "cluster 0 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 409 ;
+    neo_custom:filtered_gene_count 651 ;
+    neo_custom:total_gene_count 7921 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003913 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 1 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 314 ;
+    neo_custom:filtered_gene_count 4144 ;
+    neo_custom:total_gene_count 10245 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003914 a FBcv:0009003 ;
+    rdfs:label "cluster 2 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 311 ;
+    neo_custom:filtered_gene_count 2664 ;
+    neo_custom:total_gene_count 9074 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003915 a FBcv:0009003 ;
+    rdfs:label "cluster 3 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 250 ;
+    neo_custom:filtered_gene_count 917 ;
+    neo_custom:total_gene_count 7120 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003916 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 4 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 224 ;
+    neo_custom:filtered_gene_count 2268 ;
+    neo_custom:total_gene_count 8309 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003917 a FBcv:0009003 ;
+    rdfs:label "cluster 5 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 221 ;
+    neo_custom:filtered_gene_count 2240 ;
+    neo_custom:total_gene_count 8826 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003918 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 6 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 214 ;
+    neo_custom:filtered_gene_count 2484 ;
+    neo_custom:total_gene_count 8598 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003919 a FBcv:0009003 ;
+    rdfs:label "cluster 7 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 203 ;
+    neo_custom:filtered_gene_count 2776 ;
+    neo_custom:total_gene_count 8659 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003920 a FBcv:0009003 ;
+    rdfs:label "cluster 8 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 202 ;
+    neo_custom:filtered_gene_count 1776 ;
+    neo_custom:total_gene_count 8080 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003921 a FBcv:0009003 ;
+    rdfs:label "cluster 9 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 196 ;
+    neo_custom:filtered_gene_count 2346 ;
+    neo_custom:total_gene_count 7761 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003922 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 10 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 196 ;
+    neo_custom:filtered_gene_count 3984 ;
+    neo_custom:total_gene_count 9686 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003923 a FBcv:0009003 ;
+    rdfs:label "cluster 11 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 190 ;
+    neo_custom:filtered_gene_count 1641 ;
+    neo_custom:total_gene_count 7738 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003924 a FBcv:0009003 ;
+    rdfs:label "cluster 12 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 187 ;
+    neo_custom:filtered_gene_count 2383 ;
+    neo_custom:total_gene_count 8316 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003925 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 13 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 172 ;
+    neo_custom:filtered_gene_count 1939 ;
+    neo_custom:total_gene_count 7339 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003926 a FBcv:0009003 ;
+    rdfs:label "Ellipsoid_Body cluster 14 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 168 ;
+    neo_custom:filtered_gene_count 3556 ;
+    neo_custom:total_gene_count 8946 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00003649,
+        FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003927 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 15 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 153 ;
+    neo_custom:filtered_gene_count 3613 ;
+    neo_custom:total_gene_count 8986 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003928 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 16 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 150 ;
+    neo_custom:filtered_gene_count 1988 ;
+    neo_custom:total_gene_count 7906 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003929 a FBcv:0009003 ;
+    rdfs:label "cluster 17 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 143 ;
+    neo_custom:filtered_gene_count 3999 ;
+    neo_custom:total_gene_count 8993 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003930 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 18 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 143 ;
+    neo_custom:filtered_gene_count 3865 ;
+    neo_custom:total_gene_count 9141 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003931 a FBcv:0009003 ;
+    rdfs:label "cluster 19 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 138 ;
+    neo_custom:filtered_gene_count 3900 ;
+    neo_custom:total_gene_count 8997 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003932 a FBcv:0009003 ;
+    rdfs:label "cluster 20 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 133 ;
+    neo_custom:filtered_gene_count 3366 ;
+    neo_custom:total_gene_count 8705 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003933 a FBcv:0009003 ;
+    rdfs:label "cluster 21 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 128 ;
+    neo_custom:filtered_gene_count 1951 ;
+    neo_custom:total_gene_count 7582 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003934 a FBcv:0009003 ;
+    rdfs:label "cluster 22 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 121 ;
+    neo_custom:filtered_gene_count 816 ;
+    neo_custom:total_gene_count 6640 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003935 a FBcv:0009003 ;
+    rdfs:label "cluster 23 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 120 ;
+    neo_custom:filtered_gene_count 2515 ;
+    neo_custom:total_gene_count 8158 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003936 a FBcv:0009003 ;
+    rdfs:label "cluster 24 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 115 ;
+    neo_custom:filtered_gene_count 3597 ;
+    neo_custom:total_gene_count 8686 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003937 a FBcv:0009003 ;
+    rdfs:label "cluster 25 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 115 ;
+    neo_custom:filtered_gene_count 1525 ;
+    neo_custom:total_gene_count 7112 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003938 a FBcv:0009003 ;
+    rdfs:label "cluster 26 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 1317 ;
+    neo_custom:total_gene_count 6752 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003939 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 27 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 1802 ;
+    neo_custom:total_gene_count 6731 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003940 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 28 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 111 ;
+    neo_custom:filtered_gene_count 3744 ;
+    neo_custom:total_gene_count 8820 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003941 a FBcv:0009003 ;
+    rdfs:label "cluster 29 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 110 ;
+    neo_custom:filtered_gene_count 1995 ;
+    neo_custom:total_gene_count 7244 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003942 a FBcv:0009003 ;
+    rdfs:label "cluster 30 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 106 ;
+    neo_custom:filtered_gene_count 3640 ;
+    neo_custom:total_gene_count 8526 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003943 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 31 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 105 ;
+    neo_custom:filtered_gene_count 1853 ;
+    neo_custom:total_gene_count 6765 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003944 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 32 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 100 ;
+    neo_custom:filtered_gene_count 3513 ;
+    neo_custom:total_gene_count 8544 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003945 a FBcv:0009003 ;
+    rdfs:label "cluster 33 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 98 ;
+    neo_custom:filtered_gene_count 3419 ;
+    neo_custom:total_gene_count 7948 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003946 a FBcv:0009003 ;
+    rdfs:label "cluster 34 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 98 ;
+    neo_custom:filtered_gene_count 3629 ;
+    neo_custom:total_gene_count 8412 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003947 a FBcv:0009003 ;
+    rdfs:label "cluster 35 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 93 ;
+    neo_custom:filtered_gene_count 3835 ;
+    neo_custom:total_gene_count 8367 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003948 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 36 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 89 ;
+    neo_custom:filtered_gene_count 3924 ;
+    neo_custom:total_gene_count 8491 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003949 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 37 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 88 ;
+    neo_custom:filtered_gene_count 3503 ;
+    neo_custom:total_gene_count 8171 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003950 a FBcv:0009003 ;
+    rdfs:label "cluster 38 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 3588 ;
+    neo_custom:total_gene_count 8302 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003951 a FBcv:0009003 ;
+    rdfs:label "cluster 39 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 85 ;
+    neo_custom:filtered_gene_count 3232 ;
+    neo_custom:total_gene_count 8040 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003952 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 40 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 80 ;
+    neo_custom:filtered_gene_count 3536 ;
+    neo_custom:total_gene_count 8346 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003953 a FBcv:0009003 ;
+    rdfs:label "cluster 41 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 2838 ;
+    neo_custom:total_gene_count 7627 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003954 a FBcv:0009003 ;
+    rdfs:label "cluster 42 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 4266 ;
+    neo_custom:total_gene_count 8688 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003955 a FBcv:0009003 ;
+    rdfs:label "cluster 43 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 74 ;
+    neo_custom:filtered_gene_count 3647 ;
+    neo_custom:total_gene_count 8142 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003956 a FBcv:0009003 ;
+    rdfs:label "cluster 44 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 73 ;
+    neo_custom:filtered_gene_count 2088 ;
+    neo_custom:total_gene_count 6489 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003957 a FBcv:0009003 ;
+    rdfs:label "cluster 45 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 72 ;
+    neo_custom:filtered_gene_count 3799 ;
+    neo_custom:total_gene_count 8150 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003958 a FBcv:0009003 ;
+    rdfs:label "cluster 46 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 72 ;
+    neo_custom:filtered_gene_count 2810 ;
+    neo_custom:total_gene_count 7440 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003959 a FBcv:0009003 ;
+    rdfs:label "NPF cluster 47 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 70 ;
+    neo_custom:filtered_gene_count 3593 ;
+    neo_custom:total_gene_count 7988 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00048113 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003960 a FBcv:0009003 ;
+    rdfs:label "cluster 48 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 68 ;
+    neo_custom:filtered_gene_count 1838 ;
+    neo_custom:total_gene_count 6603 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003961 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 49 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 67 ;
+    neo_custom:filtered_gene_count 3409 ;
+    neo_custom:total_gene_count 7960 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003962 a FBcv:0009003 ;
+    rdfs:label "cluster 50 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 62 ;
+    neo_custom:filtered_gene_count 3374 ;
+    neo_custom:total_gene_count 7812 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003963 a FBcv:0009003 ;
+    rdfs:label "cluster 51 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 60 ;
+    neo_custom:filtered_gene_count 2463 ;
+    neo_custom:total_gene_count 7614 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003964 a FBcv:0009003 ;
+    rdfs:label "cluster 52 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 59 ;
+    neo_custom:filtered_gene_count 3700 ;
+    neo_custom:total_gene_count 7802 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003965 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 53 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 58 ;
+    neo_custom:filtered_gene_count 3804 ;
+    neo_custom:total_gene_count 7858 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003966 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 54 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 54 ;
+    neo_custom:filtered_gene_count 3133 ;
+    neo_custom:total_gene_count 7485 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003967 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 55 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 53 ;
+    neo_custom:filtered_gene_count 3984 ;
+    neo_custom:total_gene_count 7905 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003968 a FBcv:0009003 ;
+    rdfs:label "Dopamine cluster 56 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 52 ;
+    neo_custom:filtered_gene_count 3480 ;
+    neo_custom:total_gene_count 7591 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058206 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003969 a FBcv:0009003 ;
+    rdfs:label "cluster 57 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 51 ;
+    neo_custom:filtered_gene_count 3929 ;
+    neo_custom:total_gene_count 7875 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003970 a FBcv:0009003 ;
+    rdfs:label "NPF cluster 58 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 50 ;
+    neo_custom:filtered_gene_count 3438 ;
+    neo_custom:total_gene_count 7471 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00048113 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003971 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 59 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 3316 ;
+    neo_custom:total_gene_count 7304 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003972 a FBcv:0009003 ;
+    rdfs:label "cluster 60 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 39 ;
+    neo_custom:filtered_gene_count 1388 ;
+    neo_custom:total_gene_count 5362 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003973 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 61 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 38 ;
+    neo_custom:filtered_gene_count 4248 ;
+    neo_custom:total_gene_count 7532 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003974 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 62 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 3711 ;
+    neo_custom:total_gene_count 6911 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003975 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 63 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 3325 ;
+    neo_custom:total_gene_count 6903 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003976 a FBcv:0009003 ;
+    rdfs:label "cluster 64 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 2157 ;
+    neo_custom:total_gene_count 5821 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003977 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 65 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 27 ;
+    neo_custom:filtered_gene_count 3834 ;
+    neo_custom:total_gene_count 6951 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003978 a FBcv:0009003 ;
+    rdfs:label "Serotonin and Octopamine cluster 66 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 27 ;
+    neo_custom:filtered_gene_count 2749 ;
+    neo_custom:total_gene_count 6544 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049526,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003979 a FBcv:0009003 ;
+    rdfs:label "y_KCs, Dopamine cluster 67 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 3726 ;
+    neo_custom:total_gene_count 6816 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003980 a FBcv:0009003 ;
+    rdfs:label "cluster 68 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 4254 ;
+    neo_custom:total_gene_count 7154 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003981 a FBcv:0009003 ;
+    rdfs:label "Circadian cluster 69 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 23 ;
+    neo_custom:filtered_gene_count 3615 ;
+    neo_custom:total_gene_count 6572 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100163 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003982 a FBcv:0009003 ;
+    rdfs:label "cluster 70 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 22 ;
+    neo_custom:filtered_gene_count 3548 ;
+    neo_custom:total_gene_count 6397 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003983 a FBcv:0009003 ;
+    rdfs:label "cluster 71 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 20 ;
+    neo_custom:filtered_gene_count 2728 ;
+    neo_custom:total_gene_count 6141 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003984 a FBcv:0009003 ;
+    rdfs:label "cluster 72 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 3018 ;
+    neo_custom:total_gene_count 6058 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003985 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 73 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 16 ;
+    neo_custom:filtered_gene_count 3773 ;
+    neo_custom:total_gene_count 6390 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003986 a FBcv:0009003 ;
+    rdfs:label "cluster 74 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 508 ;
+    neo_custom:total_gene_count 3111 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003987 a FBcv:0009003 ;
+    rdfs:label "cluster 75 (Palmateer 2023 male data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 11 ;
+    neo_custom:filtered_gene_count 2433 ;
+    neo_custom:total_gene_count 5226 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003770 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003988 a FBcv:0009003 ;
+    rdfs:label "cluster 0 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 1064 ;
+    neo_custom:filtered_gene_count 4393 ;
+    neo_custom:total_gene_count 12390 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003989 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 1 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 803 ;
+    neo_custom:filtered_gene_count 2084 ;
+    neo_custom:total_gene_count 9902 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003990 a FBcv:0009003 ;
+    rdfs:label "cluster 2 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 752 ;
+    neo_custom:filtered_gene_count 2349 ;
+    neo_custom:total_gene_count 10028 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003991 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 3 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 746 ;
+    neo_custom:filtered_gene_count 1910 ;
+    neo_custom:total_gene_count 9688 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003992 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 4 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 687 ;
+    neo_custom:filtered_gene_count 1983 ;
+    neo_custom:total_gene_count 8983 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003993 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 5 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 557 ;
+    neo_custom:filtered_gene_count 3672 ;
+    neo_custom:total_gene_count 11079 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003994 a FBcv:0009003 ;
+    rdfs:label "cluster 6 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 553 ;
+    neo_custom:filtered_gene_count 2031 ;
+    neo_custom:total_gene_count 9279 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003995 a FBcv:0009003 ;
+    rdfs:label "cluster 7 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 498 ;
+    neo_custom:filtered_gene_count 814 ;
+    neo_custom:total_gene_count 9050 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003996 a FBcv:0009003 ;
+    rdfs:label "cluster 8 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 486 ;
+    neo_custom:filtered_gene_count 2318 ;
+    neo_custom:total_gene_count 9508 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003997 a FBcv:0009003 ;
+    rdfs:label "cluster 9 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 484 ;
+    neo_custom:filtered_gene_count 3009 ;
+    neo_custom:total_gene_count 9964 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003998 a FBcv:0009003 ;
+    rdfs:label "cluster 10 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 450 ;
+    neo_custom:filtered_gene_count 1835 ;
+    neo_custom:total_gene_count 8877 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003999 a FBcv:0009003 ;
+    rdfs:label "cluster 11 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 439 ;
+    neo_custom:filtered_gene_count 2844 ;
+    neo_custom:total_gene_count 9467 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004000 a FBcv:0009003 ;
+    rdfs:label "cluster 12 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 438 ;
+    neo_custom:filtered_gene_count 1915 ;
+    neo_custom:total_gene_count 8982 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004001 a FBcv:0009003 ;
+    rdfs:label "cluster 13 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 421 ;
+    neo_custom:filtered_gene_count 2416 ;
+    neo_custom:total_gene_count 9388 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004002 a FBcv:0009003 ;
+    rdfs:label "cluster 14 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 413 ;
+    neo_custom:filtered_gene_count 3697 ;
+    neo_custom:total_gene_count 10705 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004003 a FBcv:0009003 ;
+    rdfs:label "cluster 15 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 350 ;
+    neo_custom:filtered_gene_count 3891 ;
+    neo_custom:total_gene_count 10613 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004004 a FBcv:0009003 ;
+    rdfs:label "cluster 16 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 348 ;
+    neo_custom:filtered_gene_count 2640 ;
+    neo_custom:total_gene_count 9386 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004005 a FBcv:0009003 ;
+    rdfs:label "cluster 17 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 335 ;
+    neo_custom:filtered_gene_count 2937 ;
+    neo_custom:total_gene_count 9840 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004006 a FBcv:0009003 ;
+    rdfs:label "cluster 18 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 260 ;
+    neo_custom:filtered_gene_count 2538 ;
+    neo_custom:total_gene_count 8659 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004007 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 19 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 256 ;
+    neo_custom:filtered_gene_count 3645 ;
+    neo_custom:total_gene_count 9729 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004008 a FBcv:0009003 ;
+    rdfs:label "cluster 20 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 236 ;
+    neo_custom:filtered_gene_count 2968 ;
+    neo_custom:total_gene_count 8876 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004009 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 21 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 235 ;
+    neo_custom:filtered_gene_count 3572 ;
+    neo_custom:total_gene_count 9639 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004010 a FBcv:0009003 ;
+    rdfs:label "Ellipsoid_Body cluster 22 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 227 ;
+    neo_custom:filtered_gene_count 3282 ;
+    neo_custom:total_gene_count 9354 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00003649,
+        FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004011 a FBcv:0009003 ;
+    rdfs:label "cluster 23 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 224 ;
+    neo_custom:filtered_gene_count 3763 ;
+    neo_custom:total_gene_count 9568 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004012 a FBcv:0009003 ;
+    rdfs:label "cluster 24 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 221 ;
+    neo_custom:filtered_gene_count 2303 ;
+    neo_custom:total_gene_count 8299 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004013 a FBcv:0009003 ;
+    rdfs:label "cluster 25 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 214 ;
+    neo_custom:filtered_gene_count 3630 ;
+    neo_custom:total_gene_count 9267 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004014 a FBcv:0009003 ;
+    rdfs:label "Dopamine cluster 26 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 205 ;
+    neo_custom:filtered_gene_count 2805 ;
+    neo_custom:total_gene_count 8894 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058206 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004015 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 27 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 190 ;
+    neo_custom:filtered_gene_count 1850 ;
+    neo_custom:total_gene_count 7423 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004016 a FBcv:0009003 ;
+    rdfs:label "cluster 28 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 184 ;
+    neo_custom:filtered_gene_count 3684 ;
+    neo_custom:total_gene_count 9393 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004017 a FBcv:0009003 ;
+    rdfs:label "y_KCs cluster 29 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 178 ;
+    neo_custom:filtered_gene_count 2865 ;
+    neo_custom:total_gene_count 9245 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049828 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004018 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 30 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 177 ;
+    neo_custom:filtered_gene_count 3729 ;
+    neo_custom:total_gene_count 8937 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004019 a FBcv:0009003 ;
+    rdfs:label "Octopamine, ab_KCs cluster 31 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 174 ;
+    neo_custom:filtered_gene_count 3188 ;
+    neo_custom:total_gene_count 8940 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004020 a FBcv:0009003 ;
+    rdfs:label "cluster 32 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 173 ;
+    neo_custom:filtered_gene_count 3215 ;
+    neo_custom:total_gene_count 8825 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004021 a FBcv:0009003 ;
+    rdfs:label "cluster 33 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 165 ;
+    neo_custom:filtered_gene_count 3481 ;
+    neo_custom:total_gene_count 9112 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004022 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 34 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 164 ;
+    neo_custom:filtered_gene_count 3269 ;
+    neo_custom:total_gene_count 9008 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004023 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 35 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 163 ;
+    neo_custom:filtered_gene_count 3957 ;
+    neo_custom:total_gene_count 9182 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004024 a FBcv:0009003 ;
+    rdfs:label "cluster 36 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 163 ;
+    neo_custom:filtered_gene_count 3861 ;
+    neo_custom:total_gene_count 9098 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004025 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 37 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 156 ;
+    neo_custom:filtered_gene_count 2221 ;
+    neo_custom:total_gene_count 7694 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004026 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 38 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 154 ;
+    neo_custom:filtered_gene_count 3232 ;
+    neo_custom:total_gene_count 8891 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004027 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 39 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 144 ;
+    neo_custom:filtered_gene_count 3731 ;
+    neo_custom:total_gene_count 8917 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004028 a FBcv:0009003 ;
+    rdfs:label "cluster 40 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 143 ;
+    neo_custom:filtered_gene_count 2207 ;
+    neo_custom:total_gene_count 7801 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004029 a FBcv:0009003 ;
+    rdfs:label "cluster 41 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 133 ;
+    neo_custom:filtered_gene_count 1494 ;
+    neo_custom:total_gene_count 7102 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004030 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 42 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 126 ;
+    neo_custom:filtered_gene_count 3509 ;
+    neo_custom:total_gene_count 8671 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004031 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 43 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 126 ;
+    neo_custom:filtered_gene_count 3215 ;
+    neo_custom:total_gene_count 8516 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004032 a FBcv:0009003 ;
+    rdfs:label "cluster 44 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 125 ;
+    neo_custom:filtered_gene_count 4093 ;
+    neo_custom:total_gene_count 9039 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004033 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 45 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 124 ;
+    neo_custom:filtered_gene_count 3529 ;
+    neo_custom:total_gene_count 8634 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004034 a FBcv:0009003 ;
+    rdfs:label "cluster 46 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 121 ;
+    neo_custom:filtered_gene_count 2269 ;
+    neo_custom:total_gene_count 7656 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004035 a FBcv:0009003 ;
+    rdfs:label "Ilp7 cluster 47 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 119 ;
+    neo_custom:filtered_gene_count 2817 ;
+    neo_custom:total_gene_count 8366 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00047231 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004036 a FBcv:0009003 ;
+    rdfs:label "cluster 48 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 108 ;
+    neo_custom:filtered_gene_count 1317 ;
+    neo_custom:total_gene_count 6662 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004037 a FBcv:0009003 ;
+    rdfs:label "cluster 49 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 103 ;
+    neo_custom:filtered_gene_count 3380 ;
+    neo_custom:total_gene_count 8397 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004038 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 50 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 101 ;
+    neo_custom:filtered_gene_count 3851 ;
+    neo_custom:total_gene_count 8760 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004039 a FBcv:0009003 ;
+    rdfs:label "cluster 51 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 99 ;
+    neo_custom:filtered_gene_count 3586 ;
+    neo_custom:total_gene_count 8397 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004040 a FBcv:0009003 ;
+    rdfs:label "cluster 52 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 94 ;
+    neo_custom:filtered_gene_count 3576 ;
+    neo_custom:total_gene_count 8274 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004041 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 53 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 93 ;
+    neo_custom:filtered_gene_count 4011 ;
+    neo_custom:total_gene_count 8455 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004042 a FBcv:0009003 ;
+    rdfs:label "cluster 54 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 2480 ;
+    neo_custom:total_gene_count 7498 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004043 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 55 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 3244 ;
+    neo_custom:total_gene_count 8123 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004044 a FBcv:0009003 ;
+    rdfs:label "cluster 56 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 86 ;
+    neo_custom:filtered_gene_count 3751 ;
+    neo_custom:total_gene_count 8303 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004045 a FBcv:0009003 ;
+    rdfs:label "cluster 57 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 79 ;
+    neo_custom:filtered_gene_count 3534 ;
+    neo_custom:total_gene_count 7998 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004046 a FBcv:0009003 ;
+    rdfs:label "cluster 58 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 78 ;
+    neo_custom:filtered_gene_count 4137 ;
+    neo_custom:total_gene_count 8302 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004047 a FBcv:0009003 ;
+    rdfs:label "cluster 59 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 2215 ;
+    neo_custom:total_gene_count 7131 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004048 a FBcv:0009003 ;
+    rdfs:label "cluster 60 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 2670 ;
+    neo_custom:total_gene_count 7302 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004049 a FBcv:0009003 ;
+    rdfs:label "cluster 61 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 73 ;
+    neo_custom:filtered_gene_count 1698 ;
+    neo_custom:total_gene_count 7141 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004050 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 62 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 67 ;
+    neo_custom:filtered_gene_count 3417 ;
+    neo_custom:total_gene_count 7824 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004051 a FBcv:0009003 ;
+    rdfs:label "Tachykinin cluster 63 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 66 ;
+    neo_custom:filtered_gene_count 3241 ;
+    neo_custom:total_gene_count 7774 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00110061 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004052 a FBcv:0009003 ;
+    rdfs:label "Dopamine cluster 64 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 60 ;
+    neo_custom:filtered_gene_count 3309 ;
+    neo_custom:total_gene_count 7622 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058206 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004053 a FBcv:0009003 ;
+    rdfs:label "cluster 65 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 59 ;
+    neo_custom:filtered_gene_count 1476 ;
+    neo_custom:total_gene_count 5931 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004054 a FBcv:0009003 ;
+    rdfs:label "cluster 66 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 56 ;
+    neo_custom:filtered_gene_count 3684 ;
+    neo_custom:total_gene_count 8052 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004055 a FBcv:0009003 ;
+    rdfs:label "cluster 67 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 56 ;
+    neo_custom:filtered_gene_count 3683 ;
+    neo_custom:total_gene_count 7512 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004056 a FBcv:0009003 ;
+    rdfs:label "cluster 68 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 55 ;
+    neo_custom:filtered_gene_count 3602 ;
+    neo_custom:total_gene_count 7862 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004057 a FBcv:0009003 ;
+    rdfs:label "cluster 69 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 52 ;
+    neo_custom:filtered_gene_count 4145 ;
+    neo_custom:total_gene_count 7526 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004058 a FBcv:0009003 ;
+    rdfs:label "Serotonin and Octopamine cluster 70 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 51 ;
+    neo_custom:filtered_gene_count 3788 ;
+    neo_custom:total_gene_count 7632 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00049526,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004059 a FBcv:0009003 ;
+    rdfs:label "cluster 71 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 50 ;
+    neo_custom:filtered_gene_count 3529 ;
+    neo_custom:total_gene_count 7625 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004060 a FBcv:0009003 ;
+    rdfs:label "cluster 72 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 50 ;
+    neo_custom:filtered_gene_count 3856 ;
+    neo_custom:total_gene_count 7786 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004061 a FBcv:0009003 ;
+    rdfs:label "Ellipsoid_Body cluster 73 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 49 ;
+    neo_custom:filtered_gene_count 3303 ;
+    neo_custom:total_gene_count 7219 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00003649,
+        FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004062 a FBcv:0009003 ;
+    rdfs:label "cluster 74 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 49 ;
+    neo_custom:filtered_gene_count 2741 ;
+    neo_custom:total_gene_count 6674 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004063 a FBcv:0009003 ;
+    rdfs:label "cluster 75 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 47 ;
+    neo_custom:filtered_gene_count 3351 ;
+    neo_custom:total_gene_count 7318 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004064 a FBcv:0009003 ;
+    rdfs:label "cluster 76 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 46 ;
+    neo_custom:filtered_gene_count 3645 ;
+    neo_custom:total_gene_count 7585 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004065 a FBcv:0009003 ;
+    rdfs:label "Octopamine cluster 77 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 45 ;
+    neo_custom:filtered_gene_count 3369 ;
+    neo_custom:total_gene_count 7503 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004066 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 78 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 43 ;
+    neo_custom:filtered_gene_count 4004 ;
+    neo_custom:total_gene_count 7673 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004067 a FBcv:0009003 ;
+    rdfs:label "cluster 79 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 42 ;
+    neo_custom:filtered_gene_count 2101 ;
+    neo_custom:total_gene_count 6101 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004068 a FBcv:0009003 ;
+    rdfs:label "cluster 80 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 42 ;
+    neo_custom:filtered_gene_count 3183 ;
+    neo_custom:total_gene_count 7129 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004069 a FBcv:0009003 ;
+    rdfs:label "Lgr3 Median Bundle cluster 81 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 36 ;
+    neo_custom:filtered_gene_count 4179 ;
+    neo_custom:total_gene_count 7411 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004070 a FBcv:0009003 ;
+    rdfs:label "cluster 82 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 3135 ;
+    neo_custom:total_gene_count 6670 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004071 a FBcv:0009003 ;
+    rdfs:label "Tyramine and Octopamine cluster 83 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 3340 ;
+    neo_custom:total_gene_count 7008 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00058203,
+        FBbt:00058204 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004072 a FBcv:0009003 ;
+    rdfs:label "ab_KCs cluster 84 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 2046 ;
+    neo_custom:total_gene_count 5536 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00100248 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004073 a FBcv:0009003 ;
+    rdfs:label "Lgr3 Median Bundle, ab_KCs cluster 85 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 3766 ;
+    neo_custom:total_gene_count 7399 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00004074 a FBcv:0009003 ;
+    rdfs:label "VNC cluster 86 (Palmateer 2023 female data set clusters) (Palmateer 2023)" ;
+    neo_custom:cell_count 30 ;
+    neo_custom:filtered_gene_count 2958 ;
+    neo_custom:total_gene_count 6732 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003771 ;
+    RO:0002473 FBbt:00016687,
+        FBbt:00059289 ;
+    dcterms:source VFBseq:00003760 .
+
+FlyBase:FBrf0255651 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00003762 a FBcv:0003025 ;
+    rdfs:label "adult central nervous system, 48 h APF, Female rep 1, 10x library (Palmateer 2023)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003761 ;
+    dcterms:source VFBseq:00003760 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM4872335",
+        "SAMN16591375",
+        "SRX9395207" .
+
+VFBseq:00003764 a FBcv:0003025 ;
+    rdfs:label "adult central nervous system, 48 h APF, Female rep 2, 10x library (Palmateer 2023)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003763 ;
+    dcterms:source VFBseq:00003760 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM4872336",
+        "SAMN16591374",
+        "SRX9395208" .
+
+VFBseq:00003766 a FBcv:0003025 ;
+    rdfs:label "adult central nervous system, 48 h APF, Male rep 1, 10x library (Palmateer 2023)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003765 ;
+    dcterms:source VFBseq:00003760 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM4872333",
+        "SAMN16591377",
+        "SRX9395205" .
+
+VFBseq:00003768 a FBcv:0003025 ;
+    rdfs:label "adult central nervous system, 48 h APF, Male rep 2, 10x library (Palmateer 2023)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003767 ;
+    dcterms:source VFBseq:00003760 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM4872334",
+        "SAMN16591376",
+        "SRX9395206" .
+
+VFBseq:00003761 a FBcv:0003024 ;
+    rdfs:label "adult central nervous system, 48 h APF, Female rep 1 (Palmateer 2023)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0181610,
+        FlyBase:FBal0248274 ;
+    RO:0002131 FBbt:00003623 ;
+    RO:0002352 VFBseq:00003762 ;
+    RO:0002490 FBdv:00005355 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003763 a FBcv:0003024 ;
+    rdfs:label "adult central nervous system, 48 h APF, Female rep 2 (Palmateer 2023)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0181610,
+        FlyBase:FBal0248274 ;
+    RO:0002131 FBbt:00003623 ;
+    RO:0002352 VFBseq:00003764 ;
+    RO:0002490 FBdv:00005355 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003765 a FBcv:0003024 ;
+    rdfs:label "adult central nervous system, 48 h APF, Male rep 1 (Palmateer 2023)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0181610,
+        FlyBase:FBal0248274 ;
+    RO:0002131 FBbt:00003623 ;
+    RO:0002352 VFBseq:00003766 ;
+    RO:0002490 FBdv:00005355 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003767 a FBcv:0003024 ;
+    rdfs:label "adult central nervous system, 48 h APF, Male rep 2 (Palmateer 2023)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0181610,
+        FlyBase:FBal0248274 ;
+    RO:0002131 FBbt:00003623 ;
+    RO:0002352 VFBseq:00003768 ;
+    RO:0002490 FBdv:00005355 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003770 a FBcv:0009002 ;
+    rdfs:label "Palmateer 2023 male data set clusters" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00003765,
+        VFBseq:00003767 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003771 a FBcv:0009002 ;
+    rdfs:label "Palmateer 2023 female data set clusters" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00003761,
+        VFBseq:00003763 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003769 a FBcv:0009002 ;
+    rdfs:label "Palmateer 2023 full data set clusters (male and female)" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00003761,
+        VFBseq:00003763,
+        VFBseq:00003765,
+        VFBseq:00003767 ;
+    dcterms:source VFBseq:00003760 .
+
+VFBseq:00003760 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Palmateer (2023)" ;
+    neo_custom:accession "GSE160370" ;
+    neo_custom:filtered_gene_count 6411 ;
+    neo_custom:total_gene_count 13925 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Single-cell transcriptome profiles of Drosophila fruitless-expressing neurons from both sexes" ;
+    OBI:0000312 FBcv:0009000 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0255651 ;
+    oboInOwl:hasDbXref vfb:GEO .
+

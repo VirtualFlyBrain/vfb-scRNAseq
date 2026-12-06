@@ -76,3 +76,25 @@ unidentified:
       fbbt_id: FBbt:00016687
       label: fruitless expressing neuron
       definition: Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).
+
+# Summary expression (scripts/build_expression.py) from the full analysis's raw UMI counts
+# (Seurat RNA counts, exported by export_seurat.R; 13,933 genes x 25,518 cells). The male
+# and female analyses hold the same cells, so one matrix serves all three Clusterings:
+# memberships.tsv.gz (build_clusters.py) assigns each cell to its full-set cluster and
+# to its male or female cluster.
+expression:
+  matrix_file: palmateer/full/matrix.mtx.gz
+  features_file: palmateer/full/features.tsv.gz
+  barcodes_file: palmateer/full/barcodes.tsv.gz
+  membership_file: palmateer/memberships.tsv.gz
+  # features are gene symbols (CellRanger, BDGP6 Ensembl 92 + mCD8-GFP); mapped to current
+  # FlyBase genes by scripts/update_gene_ids.py
+  features_keyed_by: symbol
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  gene_id_map: gene_id_map.tsv
+  # FBgn for a symbol from the source files of other projects (same-era references),
+  # else by symbol in Chado
+  gene_ids_from: [kurmangaliyev_2019, kurmangaliyev_2020, davie_2018, li_2022_fca_10x]
