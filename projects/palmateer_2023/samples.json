@@ -1,0 +1,213 @@
+{
+  "dataset": {
+    "vfbseq_id": "VFBseq_00003760",
+    "accession": "GSE160370",
+    "site": "GEO"
+  },
+  "samples": [
+    {
+      "vfbseq_id": "VFBseq_00003761",
+      "sample_id": "Female_48hrAPF_1",
+      "set": "Female",
+      "timepoint": "48hrAPF",
+      "biorep": "1",
+      "tissue_raw": null,
+      "age_raw": "48 h APF",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0181610",
+        "FBal0248274"
+      ],
+      "sex": "female",
+      "stage": {
+        "fbdv_id": "FBdv:00005355",
+        "label": "pharate adult stage P8"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00003623",
+        "label": "adult central nervous system"
+      },
+      "associated_dataset": "VFBseq_00003760",
+      "assay_vfbseq_ids": [
+        "VFBseq_00003762"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00003763",
+      "sample_id": "Female_48hrAPF_2",
+      "set": "Female",
+      "timepoint": "48hrAPF",
+      "biorep": "2",
+      "tissue_raw": null,
+      "age_raw": "48 h APF",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0181610",
+        "FBal0248274"
+      ],
+      "sex": "female",
+      "stage": {
+        "fbdv_id": "FBdv:00005355",
+        "label": "pharate adult stage P8"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00003623",
+        "label": "adult central nervous system"
+      },
+      "associated_dataset": "VFBseq_00003760",
+      "assay_vfbseq_ids": [
+        "VFBseq_00003764"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00003765",
+      "sample_id": "Male_48hrAPF_1",
+      "set": "Male",
+      "timepoint": "48hrAPF",
+      "biorep": "1",
+      "tissue_raw": null,
+      "age_raw": "48 h APF",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0181610",
+        "FBal0248274"
+      ],
+      "sex": "male",
+      "stage": {
+        "fbdv_id": "FBdv:00005355",
+        "label": "pharate adult stage P8"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00003623",
+        "label": "adult central nervous system"
+      },
+      "associated_dataset": "VFBseq_00003760",
+      "assay_vfbseq_ids": [
+        "VFBseq_00003766"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00003767",
+      "sample_id": "Male_48hrAPF_2",
+      "set": "Male",
+      "timepoint": "48hrAPF",
+      "biorep": "2",
+      "tissue_raw": null,
+      "age_raw": "48 h APF",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0181610",
+        "FBal0248274"
+      ],
+      "sex": "male",
+      "stage": {
+        "fbdv_id": "FBdv:00005355",
+        "label": "pharate adult stage P8"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00003623",
+        "label": "adult central nervous system"
+      },
+      "associated_dataset": "VFBseq_00003760",
+      "assay_vfbseq_ids": [
+        "VFBseq_00003768"
+      ],
+      "n_assays": 1
+    }
+  ],
+  "assays": [
+    {
+      "vfbseq_id": "VFBseq_00003762",
+      "library_id": "48hrAPF_Female_rep 1",
+      "accession": "GSM4872335",
+      "sra": "SRX9395207",
+      "biosample": "SAMN16591375",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00003761",
+      "associated_dataset": "VFBseq_00003760"
+    },
+    {
+      "vfbseq_id": "VFBseq_00003764",
+      "library_id": "48hrAPF_Female_rep 2",
+      "accession": "GSM4872336",
+      "sra": "SRX9395208",
+      "biosample": "SAMN16591374",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00003763",
+      "associated_dataset": "VFBseq_00003760"
+    },
+    {
+      "vfbseq_id": "VFBseq_00003766",
+      "library_id": "48hrAPF_Male_rep 1",
+      "accession": "GSM4872333",
+      "sra": "SRX9395205",
+      "biosample": "SAMN16591377",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00003765",
+      "associated_dataset": "VFBseq_00003760"
+    },
+    {
+      "vfbseq_id": "VFBseq_00003768",
+      "library_id": "48hrAPF_Male_rep 2",
+      "accession": "GSM4872334",
+      "sra": "SRX9395206",
+      "biosample": "SAMN16591376",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00003767",
+      "associated_dataset": "VFBseq_00003760"
+    }
+  ],
+  "clusterings": [
+    {
+      "vfbseq_id": "VFBseq_00003769",
+      "subset": "full",
+      "associated_dataset": "VFBseq_00003760",
+      "name": "Palmateer 2023 full data set clusters (male and female)",
+      "samples": [
+        "VFBseq_00003761",
+        "VFBseq_00003763",
+        "VFBseq_00003765",
+        "VFBseq_00003767"
+      ]
+    },
+    {
+      "vfbseq_id": "VFBseq_00003770",
+      "subset": "male",
+      "associated_dataset": "VFBseq_00003760",
+      "name": "Palmateer 2023 male data set clusters",
+      "samples": [
+        "VFBseq_00003765",
+        "VFBseq_00003767"
+      ]
+    },
+    {
+      "vfbseq_id": "VFBseq_00003771",
+      "subset": "female",
+      "associated_dataset": "VFBseq_00003760",
+      "name": "Palmateer 2023 female data set clusters",
+      "samples": [
+        "VFBseq_00003761",
+        "VFBseq_00003763"
+      ]
+    }
+  ]
+}
