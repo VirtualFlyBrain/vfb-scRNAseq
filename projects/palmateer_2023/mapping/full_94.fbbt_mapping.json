@@ -1,0 +1,30 @@
+{
+  "cluster_label": "full_94",
+  "working_definition": "fru P1-expressing neurons at 48 h APF with Lgr3 as a marker gene; the authors show Lgr3 ∩ fru P1 neurons at 48 h APF project in the median bundle (Palmateer et al. 2023, Figure 8—figure supplement 1K–L).",
+  "searches_performed": [
+    "Lgr3 Median Bundle",
+    "Lgr3 neuron",
+    "median bundle neuron",
+    "fruitless expressing neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "fruitless expressing neuron",
+    "fbbt_id": "FBbt:00016687",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "FBbt's only Lgr3 term is larval (larval Lgr3 neuron of pars intercerebralis) and its median bundle neurons are unrelated types (antennal lobe, fan-shaped body tangential). The cluster is a group of the sorted fru P1 neurons, so it broad-matches the dataset's class term (curator 2026-12-06).",
+  "other_candidates": [
+    {
+      "fbbt_term": "larval Lgr3 neuron of pars intercerebralis",
+      "fbbt_id": "FBbt:00053589",
+      "fbbt_definition": "Larval neuron of the pars intercerebralis that expresses Lgr3.",
+      "reason_rejected": "Larval; these are pupal (48 h APF) cells."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00016687 fruitless expressing neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

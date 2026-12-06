@@ -9,7 +9,9 @@ cluster from its marker genes, e.g. ab_KCs_1, Octopamine_2, VNC_3, else the numb
 One entry per cluster per analysis.
 
   label              <set>_<cluster number>
-  type               the authors' name, or the cluster number for an unnamed cluster
+  type               the authors' type (author_type: the name without its numbering), or
+                     the cluster number for an unnamed cluster
+  author_name        the authors' cluster name as given (FullAnnotation)
   clustering         full / male / female
   source_cluster_id  the cluster number
   class              "fru P1 neuron": every cell is a FACS-sorted fru P1-expressing neuron
@@ -33,6 +35,7 @@ from __future__ import annotations
 import csv
 import gzip
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -47,6 +50,15 @@ SETS = {"full": ("RNA_snn_res.1.2", ""), "male": ("RNA_snn_res.3", "MaleMerge_")
 LIBRARIES = {"MR1": "48hrAPF_Male_rep 1", "MR2": "48hrAPF_Male_rep 2",
              "FR1": "48hrAPF_Female_rep 1", "FR2": "48hrAPF_Female_rep 2"}
 CLASS = "fru P1 neuron"
+
+
+def author_type(name: str) -> str:
+    """The authors' type for a cluster name, for mapping once per type: the name without
+    its per-type numbering ("Octopamine_3" -> "Octopamine", "ab_KCs_1" -> "ab_KCs"), per
+    part of a joint name ("Octopamine_6, ab_KCs_7" -> "Octopamine, ab_KCs"); "IIp7" (male
+    analysis) is the authors' Ilp7 (their other Ilp7 clusters)."""
+    parts = [re.sub(r"_\d+\*?$", "", p.strip()) for p in name.split(",")]
+    return ", ".join("Ilp7" if p == "IIp7" else p for p in parts)
 
 
 def main() -> None:
@@ -67,7 +79,8 @@ def main() -> None:
             label = f"{set_id}_{cluster}"
             entry = {
                 "label": label,
-                "type": name,
+                "type": author_type(name),
+                "author_name": name,
                 "clustering": set_id,
                 "clustering_name": names[set_id],
                 "source_cluster_id": cluster,

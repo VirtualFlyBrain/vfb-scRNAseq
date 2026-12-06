@@ -64,7 +64,7 @@ sample_build:
 # .cache/palmateer/): one entry per cluster per analysis, named from the objects'
 # `FullAnnotation` (the authors' marker-based names; numbered where they gave none).
 annotations:
-  review_columns: [clustering, source_cluster_id, type, author_confidence]
+  review_columns: [clustering, source_cluster_id, author_name, type, author_confidence]
 
 # Numbered clusters: every cell is a FACS-sorted fru P1-expressing neuron, so the class
 # (build_clusters.py) is the sorted population and a numbered cluster broad-matches its

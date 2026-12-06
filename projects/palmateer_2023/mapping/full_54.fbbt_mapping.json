@@ -1,0 +1,40 @@
+{
+  "cluster_label": "full_54",
+  "working_definition": "fru P1-expressing octopaminergic neurons at 48 h APF, identified by Tdc2 expression (Palmateer et al. 2023: 'Tyraminergic and octopaminergic were defined by marker gene expression of Tyrosine decarboxylase 2 (Tdc2)'); the authors name these clusters Octopamine.",
+  "searches_performed": [
+    "Octopamine",
+    "octopaminergic neuron",
+    "adult octopaminergic neuron",
+    "tyraminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult octopaminergic neuron",
+    "fbbt_id": "FBbt:00058203",
+    "fbbt_definition": "Any octopaminergic neuron of the adult.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "justification": "Mapped as the authors name the clusters (Octopamine); adult term from the pharate adult stage (48 h APF), as for other P8 data in the repo. Tdc2 marks tyraminergic as well as octopaminergic neurons, but the authors' name is taken at face value (their joint Tyramine and Octopamine clusters are mapped to both classes). Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult tyraminergic neuron",
+      "fbbt_id": "FBbt:00058204",
+      "fbbt_definition": "Any tyraminergic neuron of the adult.",
+      "reason_rejected": "The authors name these clusters Octopamine only."
+    }
+  ],
+  "recommendation": "Map to FBbt:00058203 adult octopaminergic neuron, plus FBbt:00016687 fruitless expressing neuron.",
+  "new_term_needed": false,
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
+}

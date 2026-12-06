@@ -1,0 +1,35 @@
+{
+  "cluster_label": "Tyramine, mushroom body KCs",
+  "working_definition": "fru P1-expressing cluster at 48 h APF (full analysis, cluster 51) that the authors identify as tyraminergic/octopaminergic (Tdc2) and also as a mushroom body Kenyon cell cluster ('one of the tyraminergic/octopaminergic clusters, cluster 51, is also identified as a mushroom body KC cluster'; Palmateer et al. 2023).",
+  "searches_performed": [
+    "Tyramine, mushroom body KCs",
+    "adult tyraminergic neuron",
+    "adult Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "fruitless expressing neuron",
+    "fbbt_id": "FBbt:00016687",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors give the cluster both a Kenyon cell name and another (Tyramine, mushroom body KCs). These dual typings are not used (curator 2026-12-06), so the cluster is mapped only to the class of all the sorted cells, fruitless expressing neuron (broad).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult tyraminergic neuron",
+      "fbbt_id": "FBbt:00058204",
+      "fbbt_definition": "Any tyraminergic neuron of the adult.",
+      "reason_rejected": "One of the authors' two names; the dual typing (Kenyon cell plus another class) is not used (curator 2026-12-06)."
+    },
+    {
+      "fbbt_term": "adult Kenyon cell",
+      "fbbt_id": "FBbt:00049825",
+      "fbbt_definition": "Kenyon cell of the adult mushroom body.",
+      "reason_rejected": "One of the authors' two names; the dual typing (Kenyon cell plus another class) is not used (curator 2026-12-06)."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00016687 fruitless expressing neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

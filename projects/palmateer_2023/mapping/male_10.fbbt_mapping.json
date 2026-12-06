@@ -1,0 +1,40 @@
+{
+  "cluster_label": "male_10",
+  "working_definition": "fru P1-expressing alpha/beta Kenyon cells of the mushroom body at 48 h APF: clusters with ey and/or Dop1R2 plus sNPF and/or Fas2 as marker genes (Palmateer et al. 2023, Source data 3; potential alpha/beta KC clusters marked * by the authors).",
+  "searches_performed": [
+    "ab_KCs",
+    "alpha/beta Kenyon cell",
+    "adult alpha/beta Kenyon cell",
+    "Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "alpha/beta Kenyon cell",
+    "fbbt_id": "FBbt:00100248",
+    "fbbt_definition": "Mushroom body neuron that bifurcates at the anterior end of the pedunculus and projects into the alpha and beta lobes of the adult mushroom body (Lee et al., 1999). The alpha/beta neurons are the last born of the Kenyon cells, generated during the pupal stage (Lee et al., 1999).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name these clusters alpha/beta Kenyon cells (ab_KCs). FBbt's alpha/beta Kenyon cell is the adult-lobe type (born in the pupa; no separate adult term), so it is the term for 48 h APF (pharate adult) data. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult Kenyon cell",
+      "fbbt_id": "FBbt:00049825",
+      "fbbt_definition": "Kenyon cell of the adult mushroom body.",
+      "reason_rejected": "Parent; the authors name the subtype."
+    }
+  ],
+  "recommendation": "Map to FBbt:00100248 alpha/beta Kenyon cell, plus FBbt:00016687 fruitless expressing neuron.",
+  "new_term_needed": false,
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
+}

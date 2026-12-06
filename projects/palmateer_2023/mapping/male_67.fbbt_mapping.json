@@ -1,0 +1,35 @@
+{
+  "cluster_label": "male_67",
+  "working_definition": "fru P1-expressing cluster at 48 h APF (male analysis) that meets both the authors' gamma Kenyon cell and dopaminergic (DAT and/or ple) marker criteria, so given both names (Palmateer et al. 2023, Source data 3).",
+  "searches_performed": [
+    "y_KCs, Dopamine",
+    "adult gamma Kenyon cell",
+    "adult dopaminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "fruitless expressing neuron",
+    "fbbt_id": "FBbt:00016687",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors give the cluster both a Kenyon cell name and another (y_KCs, Dopamine). These dual typings are not used (curator 2026-12-06), so the cluster is mapped only to the class of all the sorted cells, fruitless expressing neuron (broad).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult gamma Kenyon cell",
+      "fbbt_id": "FBbt:00049828",
+      "fbbt_definition": "Gamma Kenyon cell of the adult mushroom body. It develops from a larval gamma Kenyon cell that is remodeled during the pupal stage (Lee et al., 1999; Kunz et al., 2012).",
+      "reason_rejected": "One of the authors' two names; the dual typing (Kenyon cell plus another class) is not used (curator 2026-12-06)."
+    },
+    {
+      "fbbt_term": "adult dopaminergic neuron",
+      "fbbt_id": "FBbt:00058206",
+      "fbbt_definition": "Any dopaminergic neuron of the adult.",
+      "reason_rejected": "One of the authors' two names; the dual typing (Kenyon cell plus another class) is not used (curator 2026-12-06)."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00016687 fruitless expressing neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
