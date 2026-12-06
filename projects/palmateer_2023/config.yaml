@@ -1,0 +1,78 @@
+# Palmateer et al. 2023 (eLife 12:e78511; FBrf0255651): single-cell 10x (v3) of fru
+# P1-expressing neurons, FACS-sorted (fru P1 > mCD8::GFP) from the CNS (brain and VNC) of
+# male and female pupae at 48 h APF (GEO GSE160370; 2 libraries per sex). Not in the old
+# FlyBase/SCEA load. Curator decisions 2026-12-06: the authors' full (male + female, 113
+# clusters), male (76) and female (87) analyses, one Clustering each; not the integrated
+# analysis added at review (the paper's results use the merged data). Numbered clusters
+# are typed from the sorted population (every cell a fru P1 neuron) as fruitless expressing
+# neurons; clusters the authors name are typed from the name.
+project: palmateer_2023
+
+source:
+  doi: 10.7554/eLife.78511
+  pmid: "36724009"
+  pmcid: PMC9891730
+  fbrf: FBrf0255651
+  title: Single-cell transcriptome profiles of Drosophila fruitless-expressing neurons from both sexes
+  journal: eLife
+  year: 2023
+  first_author: Palmateer
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE160370
+  bioproject: PRJNA673127
+  sra_study: SRP289710
+  platform: GPL25244            # Illumina NovaSeq 6000
+  licence: CC-BY-4.0
+  assay_type: FBcv:0009000      # single-cell RNA-seq
+
+sample_build:
+  # GSM titles are "48hrAPF_<Sex>_rep <n>": one 10x library per replicate ("The CNS (brain
+  # and VNC) from 20 freshly dissected male or female pupae were used per replicate (n = 2
+  # replicates per sex)"), so Sample:Assay 1:1. Sex from GEO (Sex: Male / Female).
+  title_pattern: 'regex:(?P<timepoint>48hrAPF)_(?P<set>Male|Female)_rep (?P<biorep>\d)'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  # GEO records no age; methods: "The pupae were aged to 48 hr APF".
+  age: 48 h APF
+  # Genotype (methods): w[*]; P[y[+t7.7] w[+mC]=10XUAS-IVS-mCD8::GFP]attP40/UAS-Gal4;
+  # fru P1-Gal4/+, a cross, so the Samples link the genetic entities: fru P1-Gal4 (Baker
+  # lab; Manoli et al. 2005) = Scer\GAL4[fru.P1.B] (FBal0181610; insertion
+  # TI{GAL4}fru[GAL4.P1.B] FBti0168324) and 10XUAS-IVS-mCD8::GFP attP40 =
+  # Mmus\Cd8a[IVS.10xUAS.GFP] (FBal0248274; insertion FBti0131963), at allele level. The
+  # UAS-Gal4 "was determined to be non-functional" (methods), so it is not linked. FlyBase
+  # has curated no genetic entities for this paper (checked 2026-12-06).
+  genotype_includes: [FBal0181610, FBal0248274]
+  # 48 h APF -> FBdv by Bainbridge & Bownes at 25 °C ("aged in a humidified incubator at
+  # 25°C"), as for Kurmangaliyev 2019; dissected CNS (brain and VNC), adult CNS from the
+  # pharate adult stage.
+  age_map:
+    "48 h APF":
+      stage:  { fbdv_id: FBdv:00005355, label: pharate adult stage P8 }  # 44.3-56.6 h APF
+      tissue: { fbbt_id: FBbt:00003623, label: adult central nervous system }
+  # One Clustering per author analysis, linked to the Samples its cells came from (the
+  # objects' per-cell `replicate`: MR1, MR2, FR1, FR2).
+  clusterings:
+    - { id: full, name: "Palmateer 2023 full data set clusters (male and female)", all_samples: true }
+    - { id: male, name: "Palmateer 2023 male data set clusters", sample_ids: [Male_48hrAPF_1, Male_48hrAPF_2] }
+    - { id: female, name: "Palmateer 2023 female data set clusters", sample_ids: [Female_48hrAPF_1, Female_48hrAPF_2] }
+
+# Clusters (projects/palmateer_2023/build_clusters.py, from the R exports in
+# .cache/palmateer/): one entry per cluster per analysis, named from the objects'
+# `FullAnnotation` (the authors' marker-based names; numbered where they gave none).
+annotations:
+  review_columns: [clustering, source_cluster_id, type, author_confidence]
+
+# Numbered clusters: every cell is a FACS-sorted fru P1-expressing neuron, so the class
+# (build_clusters.py) is the sorted population and a numbered cluster broad-matches its
+# anchor (curator 2026-12-06). FBbt has no pupal- or adult-specific fru neuron term.
+unidentified:
+  rule: none
+  class_anchors:
+    fru P1 neuron:
+      fbbt_id: FBbt:00016687
+      label: fruitless expressing neuron
+      definition: Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).
