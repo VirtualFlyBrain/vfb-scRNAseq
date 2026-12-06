@@ -1,0 +1,43 @@
+{
+  "cluster_label": "adult olfactory receptor neuron acid-sensing, Ir75a/b/c",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron acid-sensing, Ir75a/b/c' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron acid-sensing, Ir75a/b/c",
+    "antennal olfactory receptor neuron of coeloconic sensillum",
+    "adult olfactory receptor neuron Ir75a",
+    "adult olfactory receptor neuron Ir75b",
+    "adult olfactory receptor neuron Ir75c"
+  ],
+  "best_match": {
+    "fbbt_term": "antennal olfactory receptor neuron of coeloconic sensillum",
+    "fbbt_id": "FBbt:00049980",
+    "fbbt_definition": "Odorant receptor neuron (ORN) whose dendrite transduces signals from a coeloconic antennal sensillum.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A grouped call of the Ir75a, Ir75b and Ir75c ORN types, so their most specific common parent, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Ir75a",
+      "fbbt_id": "FBbt:00110013",
+      "fbbt_definition": "Adult olfactory receptor neuron that expresses the Ionotropic receptor (Ir) 75a and the co-receptor Ir8a (Benton et al., 2025). It innervates antennal glomerulus DP1l bilaterally (Silbering et al., 2011; Kaur et al., 2019). Its dendrite transduces signals from antennal coeloconic sensillum ac2 (Benton et al., 2009). It responds to carboxylic acids (Benton et al., 2025). It develops from an Nab precursor (Benton et al., 2025). There are around 12 of these cells on each side (Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Ir75b",
+      "fbbt_id": "FBbt:00110016",
+      "fbbt_definition": "Adult olfactory receptor neuron that expresses the Ionotropic receptor (Ir) 75b and the co-receptor Ir8a (Silbering et al., 2011; Prieto-Godino et al., 2017; Benton et al., 2025). It innervates antennal glomerulus DL2d bilaterally (Prieto-Godino et al., 2017; Benton et al., 2025). Its dendrite transduces signals from antennal coeloconic sensillum ac3 type I (Prieto-Godino et al., 2017). It responds to carboxylic acids and aldehydes (Prieto-Godino et al., 2017; Benton et al., 2025). It develops from an Nab precursor (Benton et al., 2025). There are around 8 of these cells on each side (Schlegel et al., 2021; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Ir75c",
+      "fbbt_id": "FBbt:00051495",
+      "fbbt_definition": "Olfactory receptor neuron that expresses the Ionotropic receptor (Ir) 75c and the co-receptor Ir8a (Prieto-Godino et al., 2017; Benton et al., 2025). Its dendrite transduces signals from antennal coeloconic sensillum ac3 type II and its axonal terminals are found in glomerulus DL2v (Prieto-Godino et al., 2017), bilaterally (Schlegel et al., 2021). It has a stronger response to propionic acid and a weaker response to butyric acid, compared to Ir75b neurons (Prieto-Godino et al., 2017). It develops from an Nab precursor (Benton et al., 2025). There are approximately 12 of these cells per antenna (Schlegel et al., 2021).",
+      "reason_rejected": "Member of the authors' grouped call."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049980 antennal olfactory receptor neuron of coeloconic sensillum.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

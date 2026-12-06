@@ -1,0 +1,36 @@
+{
+  "cluster_label": "head_adult olfactory receptor neuron Or43a, Or2a",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron Or43a, Or2a' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron Or43a, Or2a",
+    "antennal olfactory receptor neuron of intermediate sensillum",
+    "adult olfactory receptor neuron Or43a",
+    "adult olfactory receptor neuron Or2a"
+  ],
+  "best_match": {
+    "fbbt_term": "antennal olfactory receptor neuron of intermediate sensillum",
+    "fbbt_id": "FBbt:00049979",
+    "fbbt_definition": "Odorant receptor neuron (ORN) whose dendrite transduces signals from an intermediate antennal sensillum.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A grouped call of two intermediate-sensillum ORN types, so their most specific common parent, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or43a",
+      "fbbt_id": "FBbt:00067048",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or43a (Benton et al., 2025). Its dendrite transduces signals from antennal intermediate sensillum ai3 and it responds to indoles and alcohols (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It innervates the antennal lobe glomerulus DA4l bilaterally, fasciculating with the antennal lobe commissure (Kaur et al., 2019). It develops from an Naa precursor (Benton et al., 2025). There are approximately 20 of these on each side (Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or2a",
+      "fbbt_id": "FBbt:00067001",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or2a (Benton et al., 2025). Its dendrite transduces signals from intermediate sensillum ai3 (Benton et al., 2025). Its axon innervates antennal lobe glomerulus DA4, bilaterally (Benton et al., 2025). It develops from an Nab precursor (Benton et al., 2025). There are around 20 of these cells on each side (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049979 antennal olfactory receptor neuron of intermediate sensillum.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

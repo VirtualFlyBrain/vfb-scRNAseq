@@ -1,0 +1,13 @@
+{
+  "cluster_label": "ABeta42-specific cluster",
+  "working_definition": "Author cell type 'ABeta42-specific cluster' of the AD Fly Cell Atlas head (Park et al. 2025; `adfca_annotation_subcluster`; 'LDH-high cluster' in `adfca_annotation`), counted over the control nuclei. The authors describe it as neurons with high Ldh expression that 'originate from many different types of neurons' (e.g. L2, Mi1).",
+  "searches_performed": ["ABeta42-specific cluster", "LDH-high cluster", "Ldh neuron", "adult CNS neuron"],
+  "best_match": null,
+  "justification": "A state-defined group of neurons of many types, not a cell type; FBbt has no term for it, and the only common class (neuron / CNS neuron) is too generic to load (held, no term).",
+  "other_candidates": [
+    {"fbbt_term": "adult CNS neuron", "fbbt_id": "FBbt:00059274", "fbbt_definition": "Any neuron that has its soma in the adult central nervous system.", "reason_rejected": "Typeable only as a CNS neuron: held, as for 'uncharacterized CNS neuron'."}
+  ],
+  "recommendation": "Hold (no term).",
+  "new_term_needed": false,
+  "verification_needed": false
+}

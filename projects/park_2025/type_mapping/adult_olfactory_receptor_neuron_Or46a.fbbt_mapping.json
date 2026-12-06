@@ -1,0 +1,29 @@
+{
+  "cluster_label": "adult olfactory receptor neuron Or46a",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron Or46a' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron Or46a",
+    "adult olfactory receptor neuron Or46aA",
+    "adult olfactory receptor neuron Or46aB"
+  ],
+  "best_match": {
+    "fbbt_term": "adult olfactory receptor neuron Or46aA",
+    "fbbt_id": "FBbt:00067052",
+    "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or46aA and has its sensory dendrite in maxillary palp basiconic sensillum pb2 (Benton et al., 2025). It responds to phenol and methylphenols (Benton et al., 2025). Its axon innervates antennal lobe glomerulus VA7l, bilaterally (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It develops from an Nab precursor (Benton et al., 2025). There are approximately 8-12 of these cells on each side (Grabe et al., 2016; Benton et al., 2025).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "FBbt's Or46aA ORN has the synonym 'adult ORN Or46a' (the gene name the authors use).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or46aB",
+      "fbbt_id": "FBbt:00048139",
+      "fbbt_definition": "Adult olfactory receptor neuron that expresses Or46aB (Benton et al., 2025). It has its sensory dendrite in an antennal ab6 sensillum and responds to methylphenols (Benton et al., 2025). It sends output to antennal lobe glomerulus VA7m, bilaterally (Benton et al., 2025). It develops from an Nab precursor (Benton et al., 2025). There are approximately 8-11 of these cells on each side (Benton et al., 2025).",
+      "reason_rejected": "Expresses the Or46aB isoform; the authors' name follows FBbt's Or46a synonym of Or46aA."
+    }
+  ],
+  "recommendation": "Map to FBbt:00067052 adult olfactory receptor neuron Or46aA.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
