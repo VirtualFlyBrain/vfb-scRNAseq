@@ -9,7 +9,7 @@ cluster from its marker genes, e.g. ab_KCs_1, Octopamine_2, VNC_3, else the numb
 One entry per cluster per analysis.
 
   label              <set>_<cluster number>
-  type               the authors' name, or the number for an unnamed cluster
+  type               the authors' name, or the cluster number for an unnamed cluster
   clustering         full / male / female
   source_cluster_id  the cluster number
   class              "fru P1 neuron": every cell is a FACS-sorted fru P1-expressing neuron
@@ -75,7 +75,13 @@ def main() -> None:
                 "cell_number": len(cells),
                 "cells_by_library": {LIBRARIES[k]: n for k, n in sorted(Counter(r["replicate"] for r in cells).items())},
             }
-            if name == cluster:
+            if name.isdigit():
+                # numbered: the authors gave no name. In the full analysis some numbered
+                # clusters carry another number in FullAnnotation (e.g. clusters 90 and 91
+                # are "87"); the cluster column is the paper's numbering (cluster 57: 91
+                # male and 46 female cells, 68 male-only, 107 female-only, as in the paper),
+                # so these are unnamed too, typed by their own number
+                entry["type"] = cluster
                 entry["unannotated"] = True
             kc = Counter(r["Mushroombody_KCs"] for r in cells).most_common(1)[0][0]
             if kc.endswith("*"):
