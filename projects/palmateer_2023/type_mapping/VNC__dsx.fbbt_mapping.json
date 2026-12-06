@@ -1,7 +1,12 @@
 {
   "cluster_label": "VNC, dsx",
   "working_definition": "fru P1-expressing cluster at 48 h APF that the authors place in the VNC (Hox markers) and that expresses doublesex, so given both names (Palmateer et al. 2023, Source data 3).",
-  "searches_performed": ["VNC, dsx", "adult doublesex neuron", "adult VNC neuron", "adult abdominal doublesex neuron"],
+  "searches_performed": [
+    "VNC, dsx",
+    "adult doublesex neuron",
+    "adult VNC neuron",
+    "adult abdominal doublesex neuron"
+  ],
   "best_match": {
     "fbbt_term": "adult doublesex neuron",
     "fbbt_id": "FBbt:00047347",
@@ -18,13 +23,26 @@
       "match_type": "exact match",
       "skos_mapping": "skos:exactMatch",
       "confidence": "medium"
+    },
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
     }
   ],
-  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), as for its single-name clusters (dsx, VNC). Not narrowed to the abdominal dsx neurons: the authors name no segment.",
+  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), as for its single-name clusters (dsx, VNC). Not narrowed to the abdominal dsx neurons: the authors name no segment. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
-    {"fbbt_term": "adult abdominal doublesex neuron", "fbbt_id": "FBbt:00053219", "fbbt_definition": "Doublesex neuron of the adult abdominal ganglion.", "reason_rejected": "The authors name no segment."}
+    {
+      "fbbt_term": "adult abdominal doublesex neuron",
+      "fbbt_id": "FBbt:00053219",
+      "fbbt_definition": "Doublesex neuron of the adult abdominal ganglion.",
+      "reason_rejected": "The authors name no segment."
+    }
   ],
-  "recommendation": "Map to FBbt:00047347 adult doublesex neuron and FBbt:00059289 adult VNC neuron.",
+  "recommendation": "Map to FBbt:00047347 adult doublesex neuron and FBbt:00059289 adult VNC neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
   "verification_needed": false
 }

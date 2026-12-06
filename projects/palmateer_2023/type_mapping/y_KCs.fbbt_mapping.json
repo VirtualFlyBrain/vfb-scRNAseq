@@ -1,7 +1,12 @@
 {
   "cluster_label": "y_KCs",
   "working_definition": "fru P1-expressing gamma Kenyon cells of the mushroom body at 48 h APF: clusters with ey and/or Dop1R2, sNPF and/or Fas2, and trio as marker genes (Palmateer et al. 2023, Source data 3).",
-  "searches_performed": ["y_KCs", "gamma Kenyon cell", "adult gamma Kenyon cell", "Kenyon cell"],
+  "searches_performed": [
+    "y_KCs",
+    "gamma Kenyon cell",
+    "adult gamma Kenyon cell",
+    "Kenyon cell"
+  ],
   "best_match": {
     "fbbt_term": "adult gamma Kenyon cell",
     "fbbt_id": "FBbt:00049828",
@@ -10,12 +15,32 @@
     "skos_mapping": "skos:exactMatch",
     "confidence": "high"
   },
-  "justification": "The authors name these clusters gamma Kenyon cells (y_KCs). At 48 h APF (pharate adult stage P8) the repo uses adult terms (as Kurmangaliyev 2019), so the adult gamma Kenyon cell.",
+  "justification": "The authors name these clusters gamma Kenyon cells (y_KCs). At 48 h APF (pharate adult stage P8) the repo uses adult terms (as Kurmangaliyev 2019), so the adult gamma Kenyon cell. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
-    {"fbbt_term": "gamma Kenyon cell", "fbbt_id": "FBbt:00100247", "fbbt_definition": "Kenyon cell whose axon projects to the gamma lobe.", "reason_rejected": "Stage-independent parent; the adult term applies from the pharate adult stage."},
-    {"fbbt_term": "larval gamma Kenyon cell", "fbbt_id": "FBbt:00049827", "fbbt_definition": "Gamma Kenyon cell of the larval mushroom body.", "reason_rejected": "Larval; these are pupal (48 h APF) cells."}
+    {
+      "fbbt_term": "gamma Kenyon cell",
+      "fbbt_id": "FBbt:00100247",
+      "fbbt_definition": "Kenyon cell whose axon projects to the gamma lobe.",
+      "reason_rejected": "Stage-independent parent; the adult term applies from the pharate adult stage."
+    },
+    {
+      "fbbt_term": "larval gamma Kenyon cell",
+      "fbbt_id": "FBbt:00049827",
+      "fbbt_definition": "Gamma Kenyon cell of the larval mushroom body.",
+      "reason_rejected": "Larval; these are pupal (48 h APF) cells."
+    }
   ],
-  "recommendation": "Map to FBbt:00049828 adult gamma Kenyon cell.",
+  "recommendation": "Map to FBbt:00049828 adult gamma Kenyon cell, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
-  "verification_needed": false
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
 }

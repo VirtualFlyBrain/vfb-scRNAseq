@@ -15,7 +15,7 @@
     "skos_mapping": "skos:exactMatch",
     "confidence": "high"
   },
-  "justification": "The authors name these clusters for dsx expression; adult term from the pharate adult stage. They discuss candidate dsx ∩ fru P1 populations (e.g. TN1/TN2, pC1/pC2) for subclusters only.",
+  "justification": "The authors name these clusters for dsx expression; adult term from the pharate adult stage. They discuss candidate dsx ∩ fru P1 populations (e.g. TN1/TN2, pC1/pC2) for subclusters only. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
     {
       "fbbt_term": "adult brain doublesex neuron",
@@ -24,7 +24,17 @@
       "reason_rejected": "The CNS sample includes the VNC; the clusters are not placed in the brain."
     }
   ],
-  "recommendation": "Map to FBbt:00047347 adult doublesex neuron.",
+  "recommendation": "Map to FBbt:00047347 adult doublesex neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
-  "verification_needed": false
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
 }

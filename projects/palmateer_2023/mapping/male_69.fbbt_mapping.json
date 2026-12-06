@@ -15,7 +15,7 @@
     "skos_mapping": "skos:exactMatch",
     "confidence": "high"
   },
-  "justification": "FBbt's pacemaker neuron has the exact synonym 'clock neuron' (adult pacemaker neuron: 'adult clock neuron'); the authors call these circadian clock neurons. Adult term from the pharate adult stage. Their subclustering suggests DN1p for one subcluster, but the clusters themselves are named only as clock neurons.",
+  "justification": "FBbt's pacemaker neuron has the exact synonym 'clock neuron' (adult pacemaker neuron: 'adult clock neuron'); the authors call these circadian clock neurons. Adult term from the pharate adult stage. Their subclustering suggests DN1p for one subcluster, but the clusters themselves are named only as clock neurons. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
     {
       "fbbt_term": "DN1 neuron",
@@ -24,7 +24,17 @@
       "reason_rejected": "Suggested for one subcluster only, not for the clusters."
     }
   ],
-  "recommendation": "Map to FBbt:00100163 adult pacemaker neuron.",
+  "recommendation": "Map to FBbt:00100163 adult pacemaker neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
-  "verification_needed": false
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
 }

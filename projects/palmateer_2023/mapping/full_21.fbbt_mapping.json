@@ -23,9 +23,17 @@
       "match_type": "exact match",
       "skos_mapping": "skos:exactMatch",
       "confidence": "medium"
+    },
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
     }
   ],
-  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), as for its single-name clusters (dsx, VNC). Not narrowed to the abdominal dsx neurons: the authors name no segment.",
+  "justification": "The authors give the cluster both names, so it is mapped to both classes (rule 3), as for its single-name clusters (dsx, VNC). Not narrowed to the abdominal dsx neurons: the authors name no segment. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
     {
       "fbbt_term": "adult abdominal doublesex neuron",
@@ -34,7 +42,7 @@
       "reason_rejected": "The authors name no segment."
     }
   ],
-  "recommendation": "Map to FBbt:00047347 adult doublesex neuron and FBbt:00059289 adult VNC neuron.",
+  "recommendation": "Map to FBbt:00047347 adult doublesex neuron and FBbt:00059289 adult VNC neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
   "verification_needed": false
 }

@@ -15,7 +15,7 @@
     "skos_mapping": "skos:exactMatch",
     "confidence": "medium"
   },
-  "justification": "Mapped as the authors name the clusters (Octopamine); adult term from the pharate adult stage (48 h APF), as for other P8 data in the repo. Tdc2 marks tyraminergic as well as octopaminergic neurons, but the authors' name is taken at face value (their joint Tyramine and Octopamine clusters are mapped to both classes).",
+  "justification": "Mapped as the authors name the clusters (Octopamine); adult term from the pharate adult stage (48 h APF), as for other P8 data in the repo. Tdc2 marks tyraminergic as well as octopaminergic neurons, but the authors' name is taken at face value (their joint Tyramine and Octopamine clusters are mapped to both classes). Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
     {
       "fbbt_term": "adult tyraminergic neuron",
@@ -24,7 +24,17 @@
       "reason_rejected": "The authors name these clusters Octopamine only."
     }
   ],
-  "recommendation": "Map to FBbt:00058203 adult octopaminergic neuron.",
+  "recommendation": "Map to FBbt:00058203 adult octopaminergic neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
-  "verification_needed": false
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
 }

@@ -1,7 +1,11 @@
 {
   "cluster_label": "Ellipsoid_Body",
   "working_definition": "fru P1-expressing ellipsoid body neurons at 48 h APF: GABAergic (Gad1, VGAT) clusters with Fas2 and Poxn as marker genes, matching Croset et al.'s Ellipsoid_Body cluster (Palmateer et al. 2023, Source data 3, citing work on GABAergic ellipsoid body neurons).",
-  "searches_performed": ["Ellipsoid_Body", "ellipsoid body neuron", "adult ellipsoid body ring neuron"],
+  "searches_performed": [
+    "Ellipsoid_Body",
+    "ellipsoid body neuron",
+    "adult ellipsoid body ring neuron"
+  ],
   "best_match": {
     "fbbt_term": "adult ellipsoid body ring neuron",
     "fbbt_id": "FBbt:00003649",
@@ -10,11 +14,26 @@
     "skos_mapping": "skos:exactMatch",
     "confidence": "medium"
   },
-  "justification": "The authors name these clusters ellipsoid body neurons from GABAergic ring-neuron markers (Gad1, VGAT, Fas2, Poxn) and the match to Croset et al.'s Ellipsoid_Body cluster, which is the ring neurons; adult term from the pharate adult stage.",
+  "justification": "The authors name these clusters ellipsoid body neurons from GABAergic ring-neuron markers (Gad1, VGAT, Fas2, Poxn) and the match to Croset et al.'s Ellipsoid_Body cluster, which is the ring neurons; adult term from the pharate adult stage. Every cell was sorted with the fru P1 driver, and no other mapped term implies fru, so the cluster is also mapped to fruitless expressing neuron.",
   "other_candidates": [
-    {"fbbt_term": "immature ellipsoid body R1 neuron", "fbbt_id": "FBbt:00053537", "fbbt_definition": "Immature ellipsoid body ring neuron R1.", "reason_rejected": "Subtype-specific immature terms; the authors name no subtype, and adult terms apply from P8."}
+    {
+      "fbbt_term": "immature ellipsoid body R1 neuron",
+      "fbbt_id": "FBbt:00053537",
+      "fbbt_definition": "Immature ellipsoid body ring neuron R1.",
+      "reason_rejected": "Subtype-specific immature terms; the authors name no subtype, and adult terms apply from P8."
+    }
   ],
-  "recommendation": "Map to FBbt:00003649 adult ellipsoid body ring neuron.",
+  "recommendation": "Map to FBbt:00003649 adult ellipsoid body ring neuron, plus FBbt:00016687 fruitless expressing neuron.",
   "new_term_needed": false,
-  "verification_needed": false
+  "verification_needed": false,
+  "additional_matches": [
+    {
+      "fbbt_term": "fruitless expressing neuron",
+      "fbbt_id": "FBbt:00016687",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that expresses fru (FBgn0004652).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "high"
+    }
+  ]
 }
