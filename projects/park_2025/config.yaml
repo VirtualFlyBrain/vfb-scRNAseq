@@ -106,3 +106,19 @@ type_mapping:
     adult tracheal cell_body: adult tracheal cell
     crystal cell_head: crystal cell
     crystal cell_body: crystal cell
+
+# Expression (scripts/build_expression.py) from the GEO h5ads' X: log1p CP10k over all
+# 16,219 genes (every cell's CPM sums to 1e6). Only the control nuclei counted in the
+# clusters (annotation_build.cell_filter) are summarised.
+expression:
+  source: h5ad
+  values: log1p_cp10k
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  # gene symbol -> current FlyBase gene (scripts/update_gene_ids.py): the FBgn the h5ad
+  # `gene_ids` column gives (15,007 of 16,219 genes), then the FCA 10x files' ids for the
+  # same symbol, else by symbol in Chado.
+  gene_id_map: gene_id_map.tsv
+  gene_ids_from: [li_2022_fca_10x]

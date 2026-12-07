@@ -2289,3 +2289,47 @@ old FlyBase/SCEA load; licence CC-BY-4.0. Curator decisions 2026-12-06.
 - **Build (stage 5):** `build_rdf.py`: 1 Dataset, 4 Samples, 4 Assays, 3 Clusterings,
   276 Clusters; publication FBrf0255651 from `source.fbrf`; `verify_mappings.py` OK (15
   FBbt terms). Recorded in `provenance.json`.
+
+## Park 2025 (Alzheimer's Disease Fly Cell Atlas, controls)
+
+Neuron 2025, PMID 40381615, FBrf0262893; GEO GSE261656 (`park_2025`). Whole-organism
+10x snRNA-seq of heads and bodies, female and male, at 10, 20 and 30 days at 29 C, of
+flies expressing human Abeta42 or Tau 0N4R pan-neuronally (tub-GAL80ts; nSyb-GAL4 >
+UAS-X) and of controls (> UAS-empty); co-clustered by the authors with the FCA and
+AFCA. Not in the old FlyBase/SCEA load; no licence stated (CC-BY-4.0 used). Curator
+decisions 2026-12-06/07.
+
+- **Scope.** Controls only: the disease-model nuclei express neurotoxic human proteins.
+  Only the control GSMs are Samples, and `annotation_build.cell_filter` ({genotype:
+  [control]}) restricts the Clusters' counts and the expression to control nuclei
+  (`stats.py` applies the same filter to h5ad sources).
+- **Samples (stage 1):** `build_samples_from_geo.py`: 12 Samples / 12 Assays (titles
+  `control_<age>_<sex>_<tissue>`, one library each); all ages *mature adult stage*;
+  tissue *adult head* or *adult postcephalic region*. Genotype (a cross):
+  `genotype_includes` Scer\GAL4[nSyb.PS] (FBal0147425) and Scer\GAL80[ts.alphaTub84B]
+  (FBal0230185); UAS-empty is not in FlyBase.
+- **Clusters (stage 2):** `build_annotations_from_h5ad.py` over the authors' head and
+  body AnnData, one Cluster per `adfca_annotation_subcluster` type over all ages: 221
+  (head 145 from 161,960 control nuclei, body 76 from 110,369). The subcluster column
+  differs from `adfca_annotation` only in the head: 37 ORN subtypes by receptor, and
+  'LDH-high cluster' named 'ABeta42-specific cluster' (644 control nuclei; held, no term).
+- **FBbt mapping (stage 3):** `type_mapping.from: [lu_2023_afca, li_2022_fca_10x]` (the
+  AD-FCA labels follow theirs), with `_head`/`_body` aliases; types neither has are mapped
+  in `type_mapping/`: ORN subtypes to their receptor's ORN term (grouped calls to the
+  common sensillum-class parent, broad), optic-lobe subtypes, olfactory projection
+  neuron, male accessory gland main cells. Held as untyped: 'unannotated', 'neuron N',
+  'uncharacterized CNS neuron' (spread over most leiden clusters), 'uncharacterized glial
+  cell'. 'choriogenic main body follicle cell and corpus luteum' maps to main body
+  follicle cell alone (the two terms are mutually exclusive; 80% of its nuclei express
+  chorion genes), as in the FCA. 199 loaded (167 exact, 31 broad, 1 narrow), 22 held;
+  all reviewed.
+- **Expression (stage 4):** each h5ad's X (log1p CP10k, all 16,219 genes; per-cell CPM
+  totals check at 1e6), control nuclei only. Gene symbols with the h5ad's `gene_ids`
+  FBgn (`read_genes` reads `ID` or `gene_ids`): 16,132 current, 80 secondary, 4 synonyms,
+  1 split, 2 merges; transgenes ABeta42 and hTau0N4Rfull unmatched, dropped. CPM, extent
+  > 0.2: 16,214 genes; 199 clusters, 194,596 rows; Dataset gene counts total 16,008,
+  filtered 6,913. Markers: own receptor in 18 of 21 single-receptor ORN subtypes,
+  *Pka-C1* and *ey* in all three Kenyon cell types, *Cyp4g1* in all oenocyte nuclei.
+- **Build (stage 5):** `build_rdf.py`: 1 Dataset, 12 Samples, 12 Assays, 2 Clusterings,
+  199 Clusters; publication FBrf0262893 from `source.fbrf`; `verify_mappings.py` OK (180
+  FBbt terms). Recorded in `provenance.json`.

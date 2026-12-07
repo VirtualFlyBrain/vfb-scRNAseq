@@ -1,0 +1,247 @@
+{
+  "project": "park_2025",
+  "created_at": "2026-12-06",
+  "updated_at": "2026-12-07",
+  "summary": "Park et al. 2025 (Neuron), the Alzheimer's Disease Fly Cell Atlas: whole-organism 10x snRNA-seq of heads and bodies, female and male, at 10, 20 and 30 days, from GEO GSE261656 and the authors' head and body AnnData files. Controls only (nSyb-GAL4 > UAS-empty, with tub-GAL80ts): 12 Samples / Assays. Two Clusterings (head, body), one Cluster per author adfca_annotation_subcluster type over all ages, counting control nuclei only: 221 types (head 145, body 76), 199 mapped to FBbt and loaded, 22 held. Summary expression for the loaded Clusters as CPM (16,214 genes x 272,329 control nuclei; 194,596 cluster x gene rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Controls only: the Abeta42 and hTau nuclei express neurotoxic human proteins pan-neuronally, so only the control GSMs are Samples and only control nuclei are counted in the Clusters and the expression."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Clusters from adfca_annotation_subcluster (ORN subtypes by receptor in the head) rather than adfca_annotation, for the more specific mappings."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Licence CC-BY-4.0: none is stated with the data or paper; the standard licence is used."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Ages (days at 29 C after 1-4 days adult at 18 C) all map to mature adult stage; Sample tissue adult head or adult postcephalic region (whole fly minus head). Samples link the nSyb-GAL4 and tub-GAL80ts alleles (GENO has_genotype); UAS-empty is not in FlyBase."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Types take the AFCA's or the FCA's type-level mapping (the AD-FCA labels follow them); types neither has (ORN subtypes, optic-lobe and other head subclusters) are mapped in type_mapping/. 'unannotated', numbered 'neuron N', 'uncharacterized CNS neuron', 'uncharacterized glial cell' and 'ABeta42-specific cluster' are held."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "'choriogenic main body follicle cell and corpus luteum' maps to main body follicle cell alone (broad): the two terms are mutually exclusive; 80% of the cluster's control nuclei express chorion genes and the corpus luteum share is unknown (same change in the FCA, vfb-scRNAseq #151)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "All 221 rows reviewed by the curator (mapping.tsv `reviewed`)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "pipeline",
+      "decision": "Samples from GEO: GSM titles control_<age>_<sex>_<tissue>, each one 10x library (Sample:Assay 1:1); sex from GEO."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "pipeline",
+      "decision": "Clusters: build_annotations_from_h5ad.py over each h5ad's adfca_annotation_subcluster, restricted by annotation_build.cell_filter (genotype control); per-sex and per-age counts recorded."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "pipeline",
+      "decision": "Expression from each h5ad's X (log1p CP10k over all 16,219 genes; per-cell CPM totals checked at 1e6) for the control nuclei only (the same cell_filter, now applied by stats.py too); level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2. Gene symbols mapped to current FlyBase genes from the h5ad gene_ids column (FBgn), the FCA 10x ids, else by symbol (16,132 current, 80 secondary, 4 synonyms, 1 split dropped, 2 merges summed; transgenes ABeta42 and hTau0N4Rfull unmatched, dropped)."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-07",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "180 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "Subcluster vs adfca_annotation columns.",
+      "result": "Differ only in the head: 37 ORN subtypes and 'LDH-high cluster' named 'ABeta42-specific cluster' (644 control nuclei)."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "h5ad X normalisation.",
+      "result": "log1p CP10k: every cell's values convert back to CPM summing to 1e6; umi_counts layer is the raw counts."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Cluster sizes in the expression build against cell_type_annotations.json.",
+      "result": "All 221 match (272,329 control nuclei: head 161,960, body 110,369)."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "check_merged_genes.py.",
+      "result": "2 FlyBase merges (CG12688 + lncRNA:CR45484; Or67c + lncRNA:CR44541), inputs differ, summed."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Chorion vs corpus luteum markers in 'choriogenic main body follicle cell and corpus luteum' (1,247 control nuclei).",
+      "result": "Chorion genes 80% (8% in 'follicle cell'); ecdysone biosynthesis genes 19% (80% in 'follicle cell'), so not corpus-luteum specific here; Oamb 84%, Mmp2 56%."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "Own receptor in 18/21 single-receptor ORN subtypes (not Or42b, Or7a, Or98a: 39-78 nuclei); Pka-C1 and ey in all three Kenyon cell types (0.63-0.92); Cyp4g1 in 1.00 of adult oenocyte; ninaE in R7 and R8."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "0c4b710",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS MCP (OLS4); local FBbt checkout (fbbt-simple.obo)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-07"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache (stage definitions)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-06"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-07"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1016/j.neuron.2025.04.017",
+      "type": "publication",
+      "label": "Whole organism snRNA-seq reveals systemic peripheral changes in Alzheimer's Disease fly models",
+      "xrefs": [
+        "PMID:40381615",
+        "PMCID:PMC12245608",
+        "FlyBase:FBrf0262893"
+      ],
+      "description": "Park et al. 2025, Neuron. Full text read for the genotypes, ages, conditions and annotation (the AD-FCA labels follow the AFCA/FCA).",
+      "url": "https://doi.org/10.1016/j.neuron.2025.04.017",
+      "accessed_at": "2026-12-06",
+      "files": []
+    },
+    {
+      "id": "GSE261656",
+      "type": "dataset",
+      "label": "Alzheimer's Disease Fly Cell Atlas (AD-FCA)",
+      "xrefs": [
+        "BioProject:PRJNA1084814",
+        "SRA:SRP493721"
+      ],
+      "description": "GEO series: 28 10x snRNA-seq libraries (control, Abeta42, hTau; head and body; both sexes; 10/20/30 days). Sample metadata read live (SOFT); the authors' head and body AnnData files are the source of the clusters and expression.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261656",
+      "accessed_at": "2026-12-06",
+      "files": [
+        {
+          "path": "h5ad/GSE261656/head.h5ad",
+          "description": "Authors' head AnnData (fetch_h5ad.py; losslessly recompressed in .cache).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261656/suppl/GSE261656_adata_adfca_head_v1.0.h5ad",
+          "sha256": "c56932692f0291ab0bd50fa322d437e66841f0973fcf7146037a07f1e7861de5"
+        },
+        {
+          "path": "h5ad/GSE261656/body.h5ad",
+          "description": "Authors' body AnnData (fetch_h5ad.py; decompressed and losslessly recompressed in .cache).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261656/suppl/GSE261656_adata_adfca_body_v1.0.h5ad.gz",
+          "sha256": "8ef6f7d3ca317e50be79e221f820dc02b1133c45f0703881998d4ad4ab6d100d"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-5."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-07",
+      "description": "FBbt / FBdv / FBcv lookup during mapping (OLS MCP) and term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-07",
+      "description": "Gene symbols mapped to current FlyBase genes (update_gene_ids.py); the genotype alleles looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-07",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py); AnnData files downloaded (fetch_h5ad.py)."
+    },
+    {
+      "id": "pmc-bioc",
+      "type": "service",
+      "label": "PMC Open Access (BioC API)",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/APIs/BioC-PMC/",
+      "accessed_at": "2026-12-07",
+      "description": "Paper full text (BioC JSON / JATS)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, FlyBase), sample and cluster builds, FBbt type mappings for the types the AFCA/FCA lack, checks, expression and builds. No subagents."
+    }
+  ]
+}
