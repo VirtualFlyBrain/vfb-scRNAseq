@@ -1,0 +1,74 @@
+# Cachero et al. 2026 (Nature; FBrf0266327): developmental scRNA-seq atlas of the ventral
+# nerve cord (DevSeqVNC) at 6, 24, 36 and 48 h APF, both sexes (GEO GSE304221). Each 10x
+# library pools animals of 2-3 stages, both sexes and several crosses (a DGRP line x a
+# driver/reporter stock), separated per cell by SNP demultiplexing. The authors integrated
+# all stages and annotated cells once across stages: an object of all cells (CellType),
+# one of neurons (hemilineage, birth time, neurotransmitter, amines, precursors) and one of
+# glia (GliaCellType). Per-cell labels: the metadata RDS files in
+# github.com/FlyNeuroAtlas/DevSeqVNC (metadata/), exported by export_metadata.R.
+project: cachero_2026
+
+source:
+  doi: 10.1038/s41586-026-10797-w
+  pmid: "42486976"
+  pmcid: PMC13538039
+  fbrf: FBrf0266327             # in FlyBase from the release after FB2026_03 (not yet public)
+  title: "A global molecular code for birth order and neuronal identity in Drosophila"
+  journal: Nature
+  year: 2026
+  first_author: Cachero
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE304221
+  bioproject: PRJNA1297747
+  sra_study: SRP604045
+  platform: GPL25244            # Illumina NovaSeq 6000
+  licence: CC-BY-4.0            # paper (Nature, open access)
+  assay_type: FBcv:0009000      # single-cell RNA-Seq
+
+sample_build:
+  # Titles "VNC, multiple pupal stages and genotypes, sample_<date>_<n>_<letter>"; each GSM
+  # is one 10x library (Sample:Assay 1:1). GSM9145415 (library SITTD8) has no cells in the
+  # authors' analysis (not in their metadata); its Sample is kept, as a GEO library of the
+  # series, but no Cluster counts it.
+  title_pattern: 'regex:(?P<timepoint>VNC), multiple pupal stages and genotypes, sample_(?P<biorep>\d+_\d_[A-Z])'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  # Every library pools both sexes (the authors' per-cell Sex): left unset.
+  sex: mixed
+  # GEO records no age. Every library pools 2-3 of 6, 24, 36 and 48 h APF (25 C): 6 h is
+  # prepupal, 24/36 h pupal, 48 h pharate adult (P8), so the narrowest common stage of
+  # every library is P-stage, as for Kurmangaliyev 2020's pooled samples. Tissue: the VNC.
+  age: "6-48h APF"
+  age_map:
+    "6-48h APF":
+      stage:  { fbdv_id: FBdv:00007001, label: P-stage }
+      tissue: { fbbt_id: FBbt:00005097, label: ventral nerve cord }
+  # Genotypes not linked: each animal is the F1 of a DGRP line (chromosome 2, used for
+  # demultiplexing) and one of several driver / reporter stocks, varying within a library.
+  clusterings:
+    - { id: hemilineage, name: "Cachero 2026 VNC neurons by hemilineage and birth time", sample_age: "6-48h APF" }
+    - { id: neurotransmitter, name: "Cachero 2026 VNC neurons by fast neurotransmitter", sample_age: "6-48h APF" }
+    - { id: amines, name: "Cachero 2026 VNC aminergic neurons", sample_age: "6-48h APF" }
+    - { id: precursors, name: "Cachero 2026 VNC neuronal precursors", sample_age: "6-48h APF" }
+    - { id: glia, name: "Cachero 2026 VNC glia", sample_age: "6-48h APF" }
+
+# Clusters (projects/cachero_2026/build_clusters.py), one Clustering per author annotation
+# set, each over all stages:
+#   hemilineage       neurons: `hemilineage` x `birthtime` (primary / early secondary /
+#                     secondary), e.g. "06A secondary"
+#   neurotransmitter  neurons: `neurotransmitter` (acetylcholine / GABA / glutamate)
+#   amines            neurons: `amines` (dopamine, serotonin, octopamine, tyramine, histamine)
+#   precursors        neurons: `precursorsAnnotation` NB / GMC / earlyNeuron (stem region)
+#   glia              glia: `GliaCellType`
+# Curator 2026-12-07: hemilineage "Unclassified" (no annotation beyond primary/secondary
+# neuron) and 27X (SEZ, no FBbt term) held, not loaded; GliaCellType "unassigned" held.
+annotations:
+  review_columns: [clustering, source_cluster_id, type, author_class]
+
+unidentified:
+  rule: none
+  hold_unidentified: true
