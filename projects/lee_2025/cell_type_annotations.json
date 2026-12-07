@@ -1,0 +1,2285 @@
+{
+  "source": {
+    "doi": "10.1371/journal.pbio.3003120",
+    "title": "Comparative single-cell transcriptomic atlases of drosophilid brains suggest glial evolution during ecological adaptation"
+  },
+  "dataset": {
+    "accession": "GSE247965",
+    "label_source": "the identities of the authors' Seurat object (Zenodo 15016454, TrioBrain.integrated_slim_labeled_final.rds); D. melanogaster nuclei only",
+    "label_level": "author cell type (iterative subclustering of the three-species integration)",
+    "validate_against": "the authors' cell_type_freq.tsv (Zenodo Processed_Data): per-type D. melanogaster frequencies over 49,839 nuclei"
+  },
+  "annotations": [
+    {
+      "label": "AST",
+      "type": "AST",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "AST",
+      "cell_number": 920,
+      "cells_by_sample": {
+        "central brain_1": 135,
+        "central brain_2": 144,
+        "central brain_3": 175,
+        "central brain_4": 128,
+        "central brain_5": 171,
+        "central brain_6": 167
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "Ach_1",
+      "type": "Ach_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_1",
+      "cell_number": 2278,
+      "cells_by_sample": {
+        "central brain_1": 377,
+        "central brain_2": 397,
+        "central brain_3": 326,
+        "central brain_4": 255,
+        "central brain_5": 566,
+        "central brain_6": 357
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_10",
+      "type": "Ach_10",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_10",
+      "cell_number": 79,
+      "cells_by_sample": {
+        "central brain_1": 12,
+        "central brain_2": 4,
+        "central brain_3": 6,
+        "central brain_4": 15,
+        "central brain_5": 33,
+        "central brain_6": 9
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_11",
+      "type": "Ach_11",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_11",
+      "cell_number": 106,
+      "cells_by_sample": {
+        "central brain_1": 16,
+        "central brain_2": 16,
+        "central brain_3": 22,
+        "central brain_4": 14,
+        "central brain_5": 26,
+        "central brain_6": 12
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_12",
+      "type": "Ach_12",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_12",
+      "cell_number": 106,
+      "cells_by_sample": {
+        "central brain_1": 16,
+        "central brain_2": 11,
+        "central brain_3": 17,
+        "central brain_4": 14,
+        "central brain_5": 20,
+        "central brain_6": 28
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_13",
+      "type": "Ach_13",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_13",
+      "cell_number": 82,
+      "cells_by_sample": {
+        "central brain_1": 13,
+        "central brain_2": 8,
+        "central brain_3": 17,
+        "central brain_4": 10,
+        "central brain_5": 17,
+        "central brain_6": 17
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_14",
+      "type": "Ach_14",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_14",
+      "cell_number": 120,
+      "cells_by_sample": {
+        "central brain_1": 28,
+        "central brain_2": 27,
+        "central brain_3": 8,
+        "central brain_4": 15,
+        "central brain_5": 23,
+        "central brain_6": 19
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_15",
+      "type": "Ach_15",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_15",
+      "cell_number": 79,
+      "cells_by_sample": {
+        "central brain_1": 14,
+        "central brain_2": 17,
+        "central brain_3": 10,
+        "central brain_4": 12,
+        "central brain_5": 12,
+        "central brain_6": 14
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_16",
+      "type": "Ach_16",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_16",
+      "cell_number": 72,
+      "cells_by_sample": {
+        "central brain_1": 9,
+        "central brain_2": 12,
+        "central brain_3": 13,
+        "central brain_4": 8,
+        "central brain_5": 22,
+        "central brain_6": 8
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_17",
+      "type": "Ach_17",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_17",
+      "cell_number": 31,
+      "cells_by_sample": {
+        "central brain_1": 8,
+        "central brain_2": 10,
+        "central brain_3": 2,
+        "central brain_4": 2,
+        "central brain_5": 9
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_2",
+      "type": "Ach_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_2",
+      "cell_number": 2564,
+      "cells_by_sample": {
+        "central brain_1": 435,
+        "central brain_2": 383,
+        "central brain_3": 367,
+        "central brain_4": 316,
+        "central brain_5": 611,
+        "central brain_6": 452
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_3",
+      "type": "Ach_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_3",
+      "cell_number": 1533,
+      "cells_by_sample": {
+        "central brain_1": 305,
+        "central brain_2": 236,
+        "central brain_3": 232,
+        "central brain_4": 179,
+        "central brain_5": 315,
+        "central brain_6": 266
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_4",
+      "type": "Ach_4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_4",
+      "cell_number": 1114,
+      "cells_by_sample": {
+        "central brain_1": 168,
+        "central brain_2": 165,
+        "central brain_3": 172,
+        "central brain_4": 148,
+        "central brain_5": 294,
+        "central brain_6": 167
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_5",
+      "type": "Ach_5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_5",
+      "cell_number": 344,
+      "cells_by_sample": {
+        "central brain_1": 53,
+        "central brain_2": 44,
+        "central brain_3": 61,
+        "central brain_4": 43,
+        "central brain_5": 87,
+        "central brain_6": 56
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_6",
+      "type": "Ach_6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_6",
+      "cell_number": 252,
+      "cells_by_sample": {
+        "central brain_1": 53,
+        "central brain_2": 38,
+        "central brain_3": 38,
+        "central brain_4": 32,
+        "central brain_5": 65,
+        "central brain_6": 26
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_7",
+      "type": "Ach_7",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_7",
+      "cell_number": 178,
+      "cells_by_sample": {
+        "central brain_1": 31,
+        "central brain_2": 36,
+        "central brain_3": 17,
+        "central brain_4": 21,
+        "central brain_5": 40,
+        "central brain_6": 33
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_8",
+      "type": "Ach_8",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_8",
+      "cell_number": 128,
+      "cells_by_sample": {
+        "central brain_1": 15,
+        "central brain_2": 11,
+        "central brain_3": 14,
+        "central brain_4": 10,
+        "central brain_5": 37,
+        "central brain_6": 41
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Ach_9",
+      "type": "Ach_9",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Ach_9",
+      "cell_number": 134,
+      "cells_by_sample": {
+        "central brain_1": 21,
+        "central brain_2": 13,
+        "central brain_3": 24,
+        "central brain_4": 19,
+        "central brain_5": 38,
+        "central brain_6": 19
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "AstC_FMRFa",
+      "type": "AstC_FMRFa",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "AstC_FMRFa",
+      "cell_number": 65,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 10,
+        "central brain_3": 12,
+        "central brain_4": 5,
+        "central brain_5": 15,
+        "central brain_6": 12
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "CCHa2",
+      "type": "CCHa2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "CCHa2",
+      "cell_number": 320,
+      "cells_by_sample": {
+        "central brain_1": 43,
+        "central brain_2": 59,
+        "central brain_3": 50,
+        "central brain_4": 39,
+        "central brain_5": 80,
+        "central brain_6": 49
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "CTX",
+      "type": "CTX",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "CTX",
+      "cell_number": 279,
+      "cells_by_sample": {
+        "central brain_1": 74,
+        "central brain_2": 58,
+        "central brain_3": 32,
+        "central brain_4": 30,
+        "central brain_5": 55,
+        "central brain_6": 30
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "Clock_1",
+      "type": "Clock_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Clock_1",
+      "cell_number": 133,
+      "cells_by_sample": {
+        "central brain_1": 20,
+        "central brain_2": 14,
+        "central brain_3": 26,
+        "central brain_4": 13,
+        "central brain_5": 31,
+        "central brain_6": 29
+      },
+      "author_class": "Clock"
+    },
+    {
+      "label": "Clock_2",
+      "type": "Clock_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Clock_2",
+      "cell_number": 103,
+      "cells_by_sample": {
+        "central brain_1": 26,
+        "central brain_2": 23,
+        "central brain_3": 12,
+        "central brain_4": 11,
+        "central brain_5": 13,
+        "central brain_6": 18
+      },
+      "author_class": "Clock"
+    },
+    {
+      "label": "Clock_3",
+      "type": "Clock_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Clock_3",
+      "cell_number": 65,
+      "cells_by_sample": {
+        "central brain_1": 9,
+        "central brain_2": 14,
+        "central brain_3": 13,
+        "central brain_4": 6,
+        "central brain_5": 13,
+        "central brain_6": 10
+      },
+      "author_class": "Clock"
+    },
+    {
+      "label": "DOP/SER",
+      "type": "DOP/SER",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "DOP/SER",
+      "cell_number": 185,
+      "cells_by_sample": {
+        "central brain_1": 44,
+        "central brain_2": 33,
+        "central brain_3": 20,
+        "central brain_4": 25,
+        "central brain_5": 41,
+        "central brain_6": 22
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "DOP_1",
+      "type": "DOP_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "DOP_1",
+      "cell_number": 310,
+      "cells_by_sample": {
+        "central brain_1": 53,
+        "central brain_2": 53,
+        "central brain_3": 39,
+        "central brain_4": 29,
+        "central brain_5": 88,
+        "central brain_6": 48
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "DOP_2",
+      "type": "DOP_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "DOP_2",
+      "cell_number": 85,
+      "cells_by_sample": {
+        "central brain_1": 7,
+        "central brain_2": 19,
+        "central brain_3": 20,
+        "central brain_4": 14,
+        "central brain_5": 15,
+        "central brain_6": 10
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "Dh31",
+      "type": "Dh31",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Dh31",
+      "cell_number": 102,
+      "cells_by_sample": {
+        "central brain_1": 15,
+        "central brain_2": 19,
+        "central brain_3": 14,
+        "central brain_4": 12,
+        "central brain_5": 19,
+        "central brain_6": 23
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "ENS",
+      "type": "ENS",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "ENS",
+      "cell_number": 1841,
+      "cells_by_sample": {
+        "central brain_1": 275,
+        "central brain_2": 227,
+        "central brain_3": 340,
+        "central brain_4": 279,
+        "central brain_5": 390,
+        "central brain_6": 330
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "FMRFa",
+      "type": "FMRFa",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "FMRFa",
+      "cell_number": 16,
+      "cells_by_sample": {
+        "central brain_1": 2,
+        "central brain_2": 3,
+        "central brain_3": 2,
+        "central brain_4": 1,
+        "central brain_5": 5,
+        "central brain_6": 3
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "FMRFa_Dh44",
+      "type": "FMRFa_Dh44",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "FMRFa_Dh44",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "central brain_1": 4,
+        "central brain_2": 2,
+        "central brain_3": 6,
+        "central brain_4": 4,
+        "central brain_5": 5,
+        "central brain_6": 3
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "GABA_1",
+      "type": "GABA_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_1",
+      "cell_number": 813,
+      "cells_by_sample": {
+        "central brain_1": 163,
+        "central brain_2": 164,
+        "central brain_3": 110,
+        "central brain_4": 107,
+        "central brain_5": 164,
+        "central brain_6": 105
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_10",
+      "type": "GABA_10",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_10",
+      "cell_number": 50,
+      "cells_by_sample": {
+        "central brain_1": 9,
+        "central brain_2": 14,
+        "central brain_3": 6,
+        "central brain_4": 4,
+        "central brain_5": 7,
+        "central brain_6": 10
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_11",
+      "type": "GABA_11",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_11",
+      "cell_number": 59,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 14,
+        "central brain_3": 11,
+        "central brain_4": 8,
+        "central brain_5": 9,
+        "central brain_6": 6
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_12",
+      "type": "GABA_12",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_12",
+      "cell_number": 58,
+      "cells_by_sample": {
+        "central brain_1": 10,
+        "central brain_2": 12,
+        "central brain_3": 6,
+        "central brain_4": 8,
+        "central brain_5": 11,
+        "central brain_6": 11
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_13",
+      "type": "GABA_13",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_13",
+      "cell_number": 50,
+      "cells_by_sample": {
+        "central brain_1": 9,
+        "central brain_2": 6,
+        "central brain_3": 9,
+        "central brain_4": 10,
+        "central brain_5": 10,
+        "central brain_6": 6
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_14",
+      "type": "GABA_14",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_14",
+      "cell_number": 65,
+      "cells_by_sample": {
+        "central brain_1": 15,
+        "central brain_2": 7,
+        "central brain_3": 9,
+        "central brain_4": 9,
+        "central brain_5": 20,
+        "central brain_6": 5
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_2",
+      "type": "GABA_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_2",
+      "cell_number": 269,
+      "cells_by_sample": {
+        "central brain_1": 56,
+        "central brain_2": 39,
+        "central brain_3": 45,
+        "central brain_4": 34,
+        "central brain_5": 56,
+        "central brain_6": 39
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_3",
+      "type": "GABA_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_3",
+      "cell_number": 122,
+      "cells_by_sample": {
+        "central brain_1": 25,
+        "central brain_2": 34,
+        "central brain_3": 16,
+        "central brain_4": 7,
+        "central brain_5": 25,
+        "central brain_6": 15
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_4",
+      "type": "GABA_4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_4",
+      "cell_number": 306,
+      "cells_by_sample": {
+        "central brain_1": 42,
+        "central brain_2": 63,
+        "central brain_3": 48,
+        "central brain_4": 30,
+        "central brain_5": 63,
+        "central brain_6": 60
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_5",
+      "type": "GABA_5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_5",
+      "cell_number": 94,
+      "cells_by_sample": {
+        "central brain_1": 15,
+        "central brain_2": 16,
+        "central brain_3": 16,
+        "central brain_4": 16,
+        "central brain_5": 25,
+        "central brain_6": 6
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_6",
+      "type": "GABA_6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_6",
+      "cell_number": 91,
+      "cells_by_sample": {
+        "central brain_1": 18,
+        "central brain_2": 17,
+        "central brain_3": 15,
+        "central brain_4": 11,
+        "central brain_5": 13,
+        "central brain_6": 17
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_7",
+      "type": "GABA_7",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_7",
+      "cell_number": 83,
+      "cells_by_sample": {
+        "central brain_1": 16,
+        "central brain_2": 20,
+        "central brain_3": 9,
+        "central brain_4": 12,
+        "central brain_5": 14,
+        "central brain_6": 12
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_8",
+      "type": "GABA_8",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_8",
+      "cell_number": 84,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 12,
+        "central brain_3": 13,
+        "central brain_4": 9,
+        "central brain_5": 19,
+        "central brain_6": 14
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "GABA_9",
+      "type": "GABA_9",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "GABA_9",
+      "cell_number": 80,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 18,
+        "central brain_3": 9,
+        "central brain_4": 8,
+        "central brain_5": 22,
+        "central brain_6": 6
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "Glu_1",
+      "type": "Glu_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_1",
+      "cell_number": 1730,
+      "cells_by_sample": {
+        "central brain_1": 287,
+        "central brain_2": 286,
+        "central brain_3": 233,
+        "central brain_4": 220,
+        "central brain_5": 404,
+        "central brain_6": 300
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_10",
+      "type": "Glu_10",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_10",
+      "cell_number": 78,
+      "cells_by_sample": {
+        "central brain_1": 19,
+        "central brain_2": 17,
+        "central brain_3": 11,
+        "central brain_4": 9,
+        "central brain_5": 11,
+        "central brain_6": 11
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_11",
+      "type": "Glu_11",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_11",
+      "cell_number": 78,
+      "cells_by_sample": {
+        "central brain_1": 21,
+        "central brain_2": 10,
+        "central brain_3": 10,
+        "central brain_4": 5,
+        "central brain_5": 12,
+        "central brain_6": 20
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_12",
+      "type": "Glu_12",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_12",
+      "cell_number": 65,
+      "cells_by_sample": {
+        "central brain_1": 16,
+        "central brain_2": 6,
+        "central brain_3": 14,
+        "central brain_4": 10,
+        "central brain_5": 8,
+        "central brain_6": 11
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_13",
+      "type": "Glu_13",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_13",
+      "cell_number": 93,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 11,
+        "central brain_3": 13,
+        "central brain_4": 6,
+        "central brain_5": 25,
+        "central brain_6": 21
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_14",
+      "type": "Glu_14",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_14",
+      "cell_number": 53,
+      "cells_by_sample": {
+        "central brain_1": 7,
+        "central brain_2": 8,
+        "central brain_3": 9,
+        "central brain_4": 8,
+        "central brain_5": 19,
+        "central brain_6": 2
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_15",
+      "type": "Glu_15",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_15",
+      "cell_number": 41,
+      "cells_by_sample": {
+        "central brain_1": 7,
+        "central brain_2": 2,
+        "central brain_3": 11,
+        "central brain_4": 2,
+        "central brain_5": 15,
+        "central brain_6": 4
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_2",
+      "type": "Glu_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_2",
+      "cell_number": 1100,
+      "cells_by_sample": {
+        "central brain_1": 125,
+        "central brain_2": 162,
+        "central brain_3": 172,
+        "central brain_4": 118,
+        "central brain_5": 301,
+        "central brain_6": 222
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_3",
+      "type": "Glu_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_3",
+      "cell_number": 1037,
+      "cells_by_sample": {
+        "central brain_1": 170,
+        "central brain_2": 186,
+        "central brain_3": 150,
+        "central brain_4": 138,
+        "central brain_5": 229,
+        "central brain_6": 164
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_4",
+      "type": "Glu_4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_4",
+      "cell_number": 296,
+      "cells_by_sample": {
+        "central brain_1": 46,
+        "central brain_2": 56,
+        "central brain_3": 52,
+        "central brain_4": 41,
+        "central brain_5": 56,
+        "central brain_6": 45
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_5",
+      "type": "Glu_5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_5",
+      "cell_number": 175,
+      "cells_by_sample": {
+        "central brain_1": 24,
+        "central brain_2": 34,
+        "central brain_3": 19,
+        "central brain_4": 26,
+        "central brain_5": 35,
+        "central brain_6": 37
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_6",
+      "type": "Glu_6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_6",
+      "cell_number": 333,
+      "cells_by_sample": {
+        "central brain_1": 59,
+        "central brain_2": 52,
+        "central brain_3": 48,
+        "central brain_4": 39,
+        "central brain_5": 70,
+        "central brain_6": 65
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_7",
+      "type": "Glu_7",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_7",
+      "cell_number": 118,
+      "cells_by_sample": {
+        "central brain_1": 21,
+        "central brain_2": 19,
+        "central brain_3": 13,
+        "central brain_4": 18,
+        "central brain_5": 24,
+        "central brain_6": 23
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_8",
+      "type": "Glu_8",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_8",
+      "cell_number": 109,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 19,
+        "central brain_3": 17,
+        "central brain_4": 13,
+        "central brain_5": 25,
+        "central brain_6": 18
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Glu_9",
+      "type": "Glu_9",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Glu_9",
+      "cell_number": 80,
+      "cells_by_sample": {
+        "central brain_1": 13,
+        "central brain_2": 18,
+        "central brain_3": 13,
+        "central brain_4": 9,
+        "central brain_5": 17,
+        "central brain_6": 10
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "MS",
+      "type": "MS",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "MS",
+      "cell_number": 25,
+      "cells_by_sample": {
+        "central brain_1": 3,
+        "central brain_2": 6,
+        "central brain_3": 7,
+        "central brain_4": 2,
+        "central brain_5": 2,
+        "central brain_6": 5
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Mip",
+      "type": "Mip",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Mip",
+      "cell_number": 179,
+      "cells_by_sample": {
+        "central brain_1": 32,
+        "central brain_2": 24,
+        "central brain_3": 33,
+        "central brain_4": 20,
+        "central brain_5": 45,
+        "central brain_6": 25
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "NPF_AstA",
+      "type": "NPF_AstA",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "NPF_AstA",
+      "cell_number": 67,
+      "cells_by_sample": {
+        "central brain_1": 10,
+        "central brain_2": 11,
+        "central brain_3": 15,
+        "central brain_4": 7,
+        "central brain_5": 14,
+        "central brain_6": 10
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "NPF_Dh31",
+      "type": "NPF_Dh31",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "NPF_Dh31",
+      "cell_number": 129,
+      "cells_by_sample": {
+        "central brain_1": 23,
+        "central brain_2": 19,
+        "central brain_3": 21,
+        "central brain_4": 15,
+        "central brain_5": 37,
+        "central brain_6": 14
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "OCTY",
+      "type": "OCTY",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "OCTY",
+      "cell_number": 39,
+      "cells_by_sample": {
+        "central brain_1": 8,
+        "central brain_2": 6,
+        "central brain_3": 6,
+        "central brain_4": 6,
+        "central brain_5": 8,
+        "central brain_6": 5
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "OPN",
+      "type": "OPN",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "OPN",
+      "cell_number": 324,
+      "cells_by_sample": {
+        "central brain_1": 62,
+        "central brain_2": 53,
+        "central brain_3": 50,
+        "central brain_4": 42,
+        "central brain_5": 71,
+        "central brain_6": 46
+      },
+      "author_class": "OPN"
+    },
+    {
+      "label": "PRN",
+      "type": "PRN",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "PRN",
+      "cell_number": 561,
+      "cells_by_sample": {
+        "central brain_1": 60,
+        "central brain_2": 84,
+        "central brain_3": 86,
+        "central brain_4": 85,
+        "central brain_5": 147,
+        "central brain_6": 99
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "Poxn_1",
+      "type": "Poxn_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_1",
+      "cell_number": 146,
+      "cells_by_sample": {
+        "central brain_1": 31,
+        "central brain_2": 27,
+        "central brain_3": 26,
+        "central brain_4": 15,
+        "central brain_5": 19,
+        "central brain_6": 28
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Poxn_2",
+      "type": "Poxn_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_2",
+      "cell_number": 195,
+      "cells_by_sample": {
+        "central brain_1": 47,
+        "central brain_2": 29,
+        "central brain_3": 22,
+        "central brain_4": 26,
+        "central brain_5": 38,
+        "central brain_6": 33
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Poxn_3",
+      "type": "Poxn_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_3",
+      "cell_number": 87,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 25,
+        "central brain_3": 11,
+        "central brain_4": 11,
+        "central brain_5": 15,
+        "central brain_6": 8
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Poxn_4",
+      "type": "Poxn_4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_4",
+      "cell_number": 77,
+      "cells_by_sample": {
+        "central brain_1": 10,
+        "central brain_2": 9,
+        "central brain_3": 10,
+        "central brain_4": 11,
+        "central brain_5": 19,
+        "central brain_6": 18
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Poxn_5",
+      "type": "Poxn_5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_5",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "central brain_1": 7,
+        "central brain_2": 1,
+        "central brain_3": 3,
+        "central brain_4": 3,
+        "central brain_5": 3,
+        "central brain_6": 7
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Poxn_6",
+      "type": "Poxn_6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Poxn_6",
+      "cell_number": 11,
+      "cells_by_sample": {
+        "central brain_1": 1,
+        "central brain_2": 1,
+        "central brain_3": 3,
+        "central brain_4": 2,
+        "central brain_5": 2,
+        "central brain_6": 2
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "RYa",
+      "type": "RYa",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "RYa",
+      "cell_number": 68,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 11,
+        "central brain_3": 7,
+        "central brain_4": 8,
+        "central brain_5": 14,
+        "central brain_6": 17
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "SER",
+      "type": "SER",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "SER",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "central brain_1": 4,
+        "central brain_2": 2,
+        "central brain_3": 2,
+        "central brain_4": 3,
+        "central brain_5": 5,
+        "central brain_6": 8
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "SUB",
+      "type": "SUB",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "SUB",
+      "cell_number": 60,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 13,
+        "central brain_3": 7,
+        "central brain_4": 14,
+        "central brain_5": 7,
+        "central brain_6": 8
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "TY_1",
+      "type": "TY_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "TY_1",
+      "cell_number": 37,
+      "cells_by_sample": {
+        "central brain_1": 6,
+        "central brain_2": 4,
+        "central brain_3": 2,
+        "central brain_4": 3,
+        "central brain_5": 18,
+        "central brain_6": 4
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "TY_2",
+      "type": "TY_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "TY_2",
+      "cell_number": 43,
+      "cells_by_sample": {
+        "central brain_1": 5,
+        "central brain_2": 7,
+        "central brain_3": 7,
+        "central brain_4": 8,
+        "central brain_5": 8,
+        "central brain_6": 8
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "TY_3",
+      "type": "TY_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "TY_3",
+      "cell_number": 34,
+      "cells_by_sample": {
+        "central brain_1": 7,
+        "central brain_2": 9,
+        "central brain_3": 5,
+        "central brain_4": 5,
+        "central brain_5": 5,
+        "central brain_6": 3
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "Tbh",
+      "type": "Tbh",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tbh",
+      "cell_number": 30,
+      "cells_by_sample": {
+        "central brain_1": 8,
+        "central brain_2": 7,
+        "central brain_3": 2,
+        "central brain_4": 2,
+        "central brain_5": 6,
+        "central brain_6": 5
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "Tk_1",
+      "type": "Tk_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tk_1",
+      "cell_number": 205,
+      "cells_by_sample": {
+        "central brain_1": 41,
+        "central brain_2": 36,
+        "central brain_3": 25,
+        "central brain_4": 27,
+        "central brain_5": 37,
+        "central brain_6": 39
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Tk_2",
+      "type": "Tk_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tk_2",
+      "cell_number": 114,
+      "cells_by_sample": {
+        "central brain_1": 19,
+        "central brain_2": 23,
+        "central brain_3": 17,
+        "central brain_4": 12,
+        "central brain_5": 28,
+        "central brain_6": 15
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Tk_3",
+      "type": "Tk_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tk_3",
+      "cell_number": 55,
+      "cells_by_sample": {
+        "central brain_1": 8,
+        "central brain_2": 11,
+        "central brain_3": 7,
+        "central brain_4": 9,
+        "central brain_5": 7,
+        "central brain_6": 13
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Tk_Mip_RYa",
+      "type": "Tk_Mip_RYa",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tk_Mip_RYa",
+      "cell_number": 48,
+      "cells_by_sample": {
+        "central brain_1": 10,
+        "central brain_2": 8,
+        "central brain_3": 8,
+        "central brain_4": 4,
+        "central brain_5": 9,
+        "central brain_6": 9
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Tk_sNPF",
+      "type": "Tk_sNPF",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Tk_sNPF",
+      "cell_number": 52,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 7,
+        "central brain_3": 11,
+        "central brain_4": 4,
+        "central brain_5": 13,
+        "central brain_6": 6
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "fru_1",
+      "type": "fru_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_1",
+      "cell_number": 478,
+      "cells_by_sample": {
+        "central brain_1": 78,
+        "central brain_2": 87,
+        "central brain_3": 66,
+        "central brain_4": 65,
+        "central brain_5": 106,
+        "central brain_6": 76
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_10",
+      "type": "fru_10",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_10",
+      "cell_number": 47,
+      "cells_by_sample": {
+        "central brain_1": 11,
+        "central brain_2": 8,
+        "central brain_3": 4,
+        "central brain_4": 6,
+        "central brain_5": 15,
+        "central brain_6": 3
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_11",
+      "type": "fru_11",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_11",
+      "cell_number": 46,
+      "cells_by_sample": {
+        "central brain_1": 6,
+        "central brain_2": 6,
+        "central brain_3": 6,
+        "central brain_4": 9,
+        "central brain_5": 8,
+        "central brain_6": 11
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_12",
+      "type": "fru_12",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_12",
+      "cell_number": 33,
+      "cells_by_sample": {
+        "central brain_1": 4,
+        "central brain_2": 3,
+        "central brain_3": 5,
+        "central brain_4": 4,
+        "central brain_5": 8,
+        "central brain_6": 9
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_13",
+      "type": "fru_13",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_13",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "central brain_1": 4,
+        "central brain_2": 11,
+        "central brain_3": 4,
+        "central brain_4": 1,
+        "central brain_5": 5,
+        "central brain_6": 3
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_14",
+      "type": "fru_14",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_14",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "central brain_1": 2,
+        "central brain_2": 3,
+        "central brain_3": 2,
+        "central brain_4": 3,
+        "central brain_5": 3,
+        "central brain_6": 4
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_15",
+      "type": "fru_15",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_15",
+      "cell_number": 16,
+      "cells_by_sample": {
+        "central brain_1": 3,
+        "central brain_2": 3,
+        "central brain_3": 4,
+        "central brain_4": 1,
+        "central brain_5": 4,
+        "central brain_6": 1
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_2",
+      "type": "fru_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_2",
+      "cell_number": 421,
+      "cells_by_sample": {
+        "central brain_1": 78,
+        "central brain_2": 70,
+        "central brain_3": 59,
+        "central brain_4": 55,
+        "central brain_5": 97,
+        "central brain_6": 62
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_3",
+      "type": "fru_3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_3",
+      "cell_number": 313,
+      "cells_by_sample": {
+        "central brain_1": 57,
+        "central brain_2": 56,
+        "central brain_3": 65,
+        "central brain_4": 36,
+        "central brain_5": 54,
+        "central brain_6": 45
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_4",
+      "type": "fru_4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_4",
+      "cell_number": 229,
+      "cells_by_sample": {
+        "central brain_1": 41,
+        "central brain_2": 31,
+        "central brain_3": 34,
+        "central brain_4": 28,
+        "central brain_5": 56,
+        "central brain_6": 39
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_5",
+      "type": "fru_5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_5",
+      "cell_number": 124,
+      "cells_by_sample": {
+        "central brain_1": 33,
+        "central brain_2": 19,
+        "central brain_3": 12,
+        "central brain_4": 15,
+        "central brain_5": 20,
+        "central brain_6": 25
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_6",
+      "type": "fru_6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_6",
+      "cell_number": 95,
+      "cells_by_sample": {
+        "central brain_1": 15,
+        "central brain_2": 22,
+        "central brain_3": 17,
+        "central brain_4": 5,
+        "central brain_5": 20,
+        "central brain_6": 16
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_7",
+      "type": "fru_7",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_7",
+      "cell_number": 63,
+      "cells_by_sample": {
+        "central brain_1": 12,
+        "central brain_2": 12,
+        "central brain_3": 15,
+        "central brain_4": 7,
+        "central brain_5": 6,
+        "central brain_6": 11
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_8",
+      "type": "fru_8",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_8",
+      "cell_number": 78,
+      "cells_by_sample": {
+        "central brain_1": 10,
+        "central brain_2": 10,
+        "central brain_3": 10,
+        "central brain_4": 10,
+        "central brain_5": 21,
+        "central brain_6": 17
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "fru_9",
+      "type": "fru_9",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "fru_9",
+      "cell_number": 76,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 9,
+        "central brain_3": 19,
+        "central brain_4": 9,
+        "central brain_5": 14,
+        "central brain_6": 8
+      },
+      "author_class": "fru"
+    },
+    {
+      "label": "sNPF",
+      "type": "sNPF",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "sNPF",
+      "cell_number": 280,
+      "cells_by_sample": {
+        "central brain_1": 53,
+        "central brain_2": 52,
+        "central brain_3": 47,
+        "central brain_4": 25,
+        "central brain_5": 57,
+        "central brain_6": 46
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "sNPF_CCHa2_AstC",
+      "type": "sNPF_CCHa2_AstC",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "sNPF_CCHa2_AstC",
+      "cell_number": 105,
+      "cells_by_sample": {
+        "central brain_1": 22,
+        "central brain_2": 11,
+        "central brain_3": 14,
+        "central brain_4": 17,
+        "central brain_5": 30,
+        "central brain_6": 11
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "sNPF_Dh44",
+      "type": "sNPF_Dh44",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "sNPF_Dh44",
+      "cell_number": 23,
+      "cells_by_sample": {
+        "central brain_1": 1,
+        "central brain_2": 2,
+        "central brain_3": 8,
+        "central brain_4": 6,
+        "central brain_5": 4,
+        "central brain_6": 2
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "α'β'-KC",
+      "type": "α'β'-KC",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "α'β'-KC",
+      "cell_number": 693,
+      "cells_by_sample": {
+        "central brain_1": 93,
+        "central brain_2": 128,
+        "central brain_3": 115,
+        "central brain_4": 84,
+        "central brain_5": 184,
+        "central brain_6": 89
+      },
+      "author_class": "Kenyon cell"
+    },
+    {
+      "label": "αβ-KC_1",
+      "type": "αβ-KC_1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "αβ-KC_1",
+      "cell_number": 1769,
+      "cells_by_sample": {
+        "central brain_1": 304,
+        "central brain_2": 285,
+        "central brain_3": 311,
+        "central brain_4": 203,
+        "central brain_5": 408,
+        "central brain_6": 258
+      },
+      "author_class": "Kenyon cell"
+    },
+    {
+      "label": "αβ-KC_2",
+      "type": "αβ-KC_2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "αβ-KC_2",
+      "cell_number": 130,
+      "cells_by_sample": {
+        "central brain_1": 17,
+        "central brain_2": 17,
+        "central brain_3": 30,
+        "central brain_4": 15,
+        "central brain_5": 34,
+        "central brain_6": 17
+      },
+      "author_class": "Kenyon cell"
+    },
+    {
+      "label": "γ-KC",
+      "type": "γ-KC",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "γ-KC",
+      "cell_number": 1859,
+      "cells_by_sample": {
+        "central brain_1": 310,
+        "central brain_2": 333,
+        "central brain_3": 306,
+        "central brain_4": 222,
+        "central brain_5": 414,
+        "central brain_6": 274
+      },
+      "author_class": "Kenyon cell"
+    },
+    {
+      "label": "Unanno_Ach",
+      "type": "Unanno_Ach",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_Ach",
+      "cell_number": 1643,
+      "cells_by_sample": {
+        "central brain_1": 246,
+        "central brain_2": 219,
+        "central brain_3": 231,
+        "central brain_4": 150,
+        "central brain_5": 473,
+        "central brain_6": 324
+      },
+      "author_class": "cholinergic"
+    },
+    {
+      "label": "Unanno_GABA",
+      "type": "Unanno_GABA",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_GABA",
+      "cell_number": 775,
+      "cells_by_sample": {
+        "central brain_1": 155,
+        "central brain_2": 146,
+        "central brain_3": 112,
+        "central brain_4": 80,
+        "central brain_5": 173,
+        "central brain_6": 109
+      },
+      "author_class": "GABAergic"
+    },
+    {
+      "label": "Unanno_Glu",
+      "type": "Unanno_Glu",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_Glu",
+      "cell_number": 1686,
+      "cells_by_sample": {
+        "central brain_1": 338,
+        "central brain_2": 270,
+        "central brain_3": 235,
+        "central brain_4": 214,
+        "central brain_5": 347,
+        "central brain_6": 282
+      },
+      "author_class": "glutamatergic"
+    },
+    {
+      "label": "Unanno_MA",
+      "type": "Unanno_MA",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_MA",
+      "cell_number": 45,
+      "cells_by_sample": {
+        "central brain_1": 13,
+        "central brain_2": 10,
+        "central brain_3": 5,
+        "central brain_4": 6,
+        "central brain_5": 6,
+        "central brain_6": 5
+      },
+      "author_class": "monoaminergic"
+    },
+    {
+      "label": "Unanno_NP",
+      "type": "Unanno_NP",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_NP",
+      "cell_number": 2306,
+      "cells_by_sample": {
+        "central brain_1": 432,
+        "central brain_2": 402,
+        "central brain_3": 329,
+        "central brain_4": 305,
+        "central brain_5": 465,
+        "central brain_6": 373
+      },
+      "author_class": "neuropeptidergic"
+    },
+    {
+      "label": "Unanno_Poxn",
+      "type": "Unanno_Poxn",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_Poxn",
+      "cell_number": 85,
+      "cells_by_sample": {
+        "central brain_1": 14,
+        "central brain_2": 23,
+        "central brain_3": 6,
+        "central brain_4": 12,
+        "central brain_5": 13,
+        "central brain_6": 17
+      },
+      "author_class": "Poxn"
+    },
+    {
+      "label": "Unanno_glia",
+      "type": "Unanno_glia",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "Unanno_glia",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "central brain_2": 1,
+        "central brain_3": 1,
+        "central brain_4": 1,
+        "central brain_6": 1
+      },
+      "author_class": "glia"
+    },
+    {
+      "label": "0",
+      "type": "0",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "0",
+      "cell_number": 4876,
+      "cells_by_sample": {
+        "central brain_1": 810,
+        "central brain_2": 819,
+        "central brain_3": 667,
+        "central brain_4": 465,
+        "central brain_5": 1263,
+        "central brain_6": 852
+      },
+      "unannotated": true
+    },
+    {
+      "label": "1",
+      "type": "1",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "1",
+      "cell_number": 2326,
+      "cells_by_sample": {
+        "central brain_1": 491,
+        "central brain_2": 400,
+        "central brain_3": 342,
+        "central brain_4": 273,
+        "central brain_5": 448,
+        "central brain_6": 372
+      },
+      "unannotated": true
+    },
+    {
+      "label": "2",
+      "type": "2",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "2",
+      "cell_number": 1053,
+      "cells_by_sample": {
+        "central brain_1": 209,
+        "central brain_2": 212,
+        "central brain_3": 127,
+        "central brain_4": 137,
+        "central brain_5": 172,
+        "central brain_6": 196
+      },
+      "unannotated": true
+    },
+    {
+      "label": "3",
+      "type": "3",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "3",
+      "cell_number": 2417,
+      "cells_by_sample": {
+        "central brain_1": 461,
+        "central brain_2": 457,
+        "central brain_3": 350,
+        "central brain_4": 264,
+        "central brain_5": 488,
+        "central brain_6": 397
+      },
+      "unannotated": true
+    },
+    {
+      "label": "4",
+      "type": "4",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "4",
+      "cell_number": 113,
+      "cells_by_sample": {
+        "central brain_1": 25,
+        "central brain_2": 24,
+        "central brain_3": 11,
+        "central brain_4": 11,
+        "central brain_5": 33,
+        "central brain_6": 9
+      },
+      "unannotated": true
+    },
+    {
+      "label": "5",
+      "type": "5",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "5",
+      "cell_number": 228,
+      "cells_by_sample": {
+        "central brain_1": 41,
+        "central brain_2": 48,
+        "central brain_3": 46,
+        "central brain_4": 19,
+        "central brain_5": 36,
+        "central brain_6": 38
+      },
+      "unannotated": true
+    },
+    {
+      "label": "6",
+      "type": "6",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "6",
+      "cell_number": 128,
+      "cells_by_sample": {
+        "central brain_1": 36,
+        "central brain_2": 12,
+        "central brain_3": 17,
+        "central brain_4": 16,
+        "central brain_5": 33,
+        "central brain_6": 14
+      },
+      "unannotated": true
+    },
+    {
+      "label": "7",
+      "type": "7",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "7",
+      "cell_number": 111,
+      "cells_by_sample": {
+        "central brain_1": 20,
+        "central brain_2": 11,
+        "central brain_3": 11,
+        "central brain_4": 12,
+        "central brain_5": 30,
+        "central brain_6": 27
+      },
+      "unannotated": true
+    },
+    {
+      "label": "8",
+      "type": "8",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "8",
+      "cell_number": 77,
+      "cells_by_sample": {
+        "central brain_1": 13,
+        "central brain_2": 7,
+        "central brain_3": 4,
+        "central brain_4": 10,
+        "central brain_5": 33,
+        "central brain_6": 10
+      },
+      "unannotated": true
+    },
+    {
+      "label": "9",
+      "type": "9",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "9",
+      "cell_number": 596,
+      "cells_by_sample": {
+        "central brain_1": 93,
+        "central brain_2": 106,
+        "central brain_3": 95,
+        "central brain_4": 77,
+        "central brain_5": 146,
+        "central brain_6": 79
+      },
+      "unannotated": true
+    },
+    {
+      "label": "10",
+      "type": "10",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "10",
+      "cell_number": 157,
+      "cells_by_sample": {
+        "central brain_1": 27,
+        "central brain_2": 28,
+        "central brain_3": 13,
+        "central brain_4": 34,
+        "central brain_5": 33,
+        "central brain_6": 22
+      },
+      "unannotated": true
+    },
+    {
+      "label": "11",
+      "type": "11",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "11",
+      "cell_number": 92,
+      "cells_by_sample": {
+        "central brain_1": 22,
+        "central brain_2": 11,
+        "central brain_3": 11,
+        "central brain_4": 17,
+        "central brain_5": 22,
+        "central brain_6": 9
+      },
+      "unannotated": true
+    },
+    {
+      "label": "13",
+      "type": "13",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "13",
+      "cell_number": 21,
+      "cells_by_sample": {
+        "central brain_1": 5,
+        "central brain_2": 5,
+        "central brain_3": 3,
+        "central brain_4": 2,
+        "central brain_5": 3,
+        "central brain_6": 3
+      },
+      "unannotated": true
+    },
+    {
+      "label": "14",
+      "type": "14",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "14",
+      "cell_number": 77,
+      "cells_by_sample": {
+        "central brain_1": 19,
+        "central brain_2": 32,
+        "central brain_3": 3,
+        "central brain_4": 7,
+        "central brain_5": 7,
+        "central brain_6": 9
+      },
+      "unannotated": true
+    },
+    {
+      "label": "15",
+      "type": "15",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "15",
+      "cell_number": 106,
+      "cells_by_sample": {
+        "central brain_1": 19,
+        "central brain_2": 15,
+        "central brain_3": 14,
+        "central brain_4": 15,
+        "central brain_5": 32,
+        "central brain_6": 11
+      },
+      "unannotated": true
+    },
+    {
+      "label": "16",
+      "type": "16",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "16",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "central brain_1": 1,
+        "central brain_2": 2,
+        "central brain_3": 1,
+        "central brain_4": 3,
+        "central brain_5": 1,
+        "central brain_6": 5
+      },
+      "unannotated": true
+    },
+    {
+      "label": "17",
+      "type": "17",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "17",
+      "cell_number": 35,
+      "cells_by_sample": {
+        "central brain_1": 9,
+        "central brain_2": 6,
+        "central brain_3": 8,
+        "central brain_4": 3,
+        "central brain_5": 5,
+        "central brain_6": 4
+      },
+      "unannotated": true
+    },
+    {
+      "label": "18",
+      "type": "18",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "18",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "central brain_2": 1,
+        "central brain_3": 2,
+        "central brain_6": 1
+      },
+      "unannotated": true
+    },
+    {
+      "label": "19",
+      "type": "19",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "19",
+      "cell_number": 20,
+      "cells_by_sample": {
+        "central brain_1": 4,
+        "central brain_2": 5,
+        "central brain_4": 5,
+        "central brain_5": 5,
+        "central brain_6": 1
+      },
+      "unannotated": true
+    },
+    {
+      "label": "20",
+      "type": "20",
+      "clustering": "central_brain",
+      "clustering_name": "Lee 2025 D. melanogaster central brain cell types",
+      "source_cluster_id": "20",
+      "cell_number": 30,
+      "cells_by_sample": {
+        "central brain_1": 6,
+        "central brain_2": 6,
+        "central brain_3": 2,
+        "central brain_4": 2,
+        "central brain_5": 8,
+        "central brain_6": 6
+      },
+      "unannotated": true
+    }
+  ]
+}
