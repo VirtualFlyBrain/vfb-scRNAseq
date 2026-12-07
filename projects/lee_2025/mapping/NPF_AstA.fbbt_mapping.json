@@ -1,0 +1,32 @@
+{
+  "cluster_label": "NPF_AstA",
+  "working_definition": "Author cell type 'NPF_AstA' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "NPF_AstA",
+    "adult NPF neuron",
+    "allatostatin A neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult NPF neuron",
+    "fbbt_id": "FBbt:00048113",
+    "fbbt_definition": "Adult neuron that expresses neuropeptide F. There are approximately 25 in the male brain and 20 in the female brain (Lee et al., 2006). Some of these neurons are involved in the regulation of locomotion, circadian rhythm of activity and reward-based memory (Lee et al., 2006; Shao et al., 2017).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "allatostatin A neuron",
+      "fbbt_id": "FBbt:00048142",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses AstA (FBgn0015591).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for NPF + AstA (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons).",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00048113 adult NPF neuron and FBbt:00048142 allatostatin A neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

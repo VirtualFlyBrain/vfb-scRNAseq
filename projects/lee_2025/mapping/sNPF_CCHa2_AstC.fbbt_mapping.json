@@ -1,0 +1,41 @@
+{
+  "cluster_label": "sNPF_CCHa2_AstC",
+  "working_definition": "Author cell type 'sNPF_CCHa2_AstC' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "sNPF_CCHa2_AstC",
+    "sNPF neuron",
+    "CCHamide-2 neuron",
+    "allatostatin C neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "sNPF neuron",
+    "fbbt_id": "FBbt:00048378",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses sNPF (FBgn0032840).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "CCHamide-2 neuron",
+      "fbbt_id": "FBbt:00048299",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses CCHa2 (FBgn0038147).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    },
+    {
+      "fbbt_term": "allatostatin C neuron",
+      "fbbt_id": "FBbt:00048165",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses AstC (FBgn0032336).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for sNPF + CCHa2 + AstC (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons).",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00048378 sNPF neuron and FBbt:00048299 CCHamide-2 neuron and FBbt:00048165 allatostatin C neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

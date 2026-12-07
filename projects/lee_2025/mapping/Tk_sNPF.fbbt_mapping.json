@@ -1,0 +1,32 @@
+{
+  "cluster_label": "Tk_sNPF",
+  "working_definition": "Author cell type 'Tk_sNPF' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "Tk_sNPF",
+    "adult Tachykinin neuron of the central nervous system",
+    "sNPF neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult Tachykinin neuron of the central nervous system",
+    "fbbt_id": "FBbt:00110061",
+    "fbbt_definition": "An adult neuron that expresses Tachykinin (FBgn0037976) and that is located in the central nervous system (Winther et al., 2003).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "sNPF neuron",
+      "fbbt_id": "FBbt:00048378",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses sNPF (FBgn0032840).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for Tk + sNPF (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons).",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00110061 adult Tachykinin neuron of the central nervous system and FBbt:00048378 sNPF neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

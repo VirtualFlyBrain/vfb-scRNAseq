@@ -1,0 +1,29 @@
+{
+  "cluster_label": "Tbh",
+  "working_definition": "Author cell type 'Tbh' (class: monoaminergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "Tbh",
+    "adult aminergic neuron",
+    "adult octopaminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult aminergic neuron",
+    "fbbt_id": "FBbt:00058201",
+    "fbbt_definition": "Any aminergic neuron of the adult.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "Named by the authors for Tbh (97% of nuclei, with Vmat), but Tdc2 is not detected (0%), and octopamine synthesis needs Tdc2; so the monoaminergic class, adult aminergic neuron, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult octopaminergic neuron",
+      "fbbt_id": "FBbt:00058203",
+      "fbbt_definition": "Any octopaminergic neuron of the adult.",
+      "reason_rejected": "Tdc2 not detected; the authors name the gene, not octopaminergic neurons."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058201 adult aminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

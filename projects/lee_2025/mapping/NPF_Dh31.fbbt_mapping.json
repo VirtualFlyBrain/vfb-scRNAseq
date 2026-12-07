@@ -1,0 +1,32 @@
+{
+  "cluster_label": "NPF_Dh31",
+  "working_definition": "Author cell type 'NPF_Dh31' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "NPF_Dh31",
+    "adult NPF neuron",
+    "Dh31 neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult NPF neuron",
+    "fbbt_id": "FBbt:00048113",
+    "fbbt_definition": "Adult neuron that expresses neuropeptide F. There are approximately 25 in the male brain and 20 in the female brain (Lee et al., 2006). Some of these neurons are involved in the regulation of locomotion, circadian rhythm of activity and reward-based memory (Lee et al., 2006; Shao et al., 2017).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "Dh31 neuron",
+      "fbbt_id": "FBbt:00048303",
+      "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses Dh31 (FBgn0032048).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for NPF + Dh31 (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons).",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00048113 adult NPF neuron and FBbt:00048303 Dh31 neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

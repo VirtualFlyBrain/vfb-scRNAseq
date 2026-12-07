@@ -1,0 +1,32 @@
+{
+  "cluster_label": "sNPF_Dh44",
+  "working_definition": "Author cell type 'sNPF_Dh44' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "sNPF_Dh44",
+    "sNPF neuron",
+    "Dh44 neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "sNPF neuron",
+    "fbbt_id": "FBbt:00048378",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some peptide hormone secretion (GO:0030072) and expresses sNPF (FBgn0032840).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "Dh44 neuron",
+      "fbbt_id": "FBbt:00047126",
+      "fbbt_definition": "A DH44 secreting neuron. Three bilateral pairs of these cells exist in the pars intercerebralis, all of which co-express leucokinin receptor. There are also DH44 neurons in the ventral nerve cord. DH44 neurons have been associated with desiccation tolerance and sugar sensing in the adult.",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for sNPF + Dh44 (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons).",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00048378 sNPF neuron and FBbt:00047126 Dh44 neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

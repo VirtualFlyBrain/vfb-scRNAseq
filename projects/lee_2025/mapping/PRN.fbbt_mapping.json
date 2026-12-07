@@ -1,0 +1,21 @@
+{
+  "cluster_label": "PRN",
+  "working_definition": "Author cell type 'PRN' (class: glia) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "PRN",
+    "adult brain perineurial glial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult brain perineurial glial cell",
+    "fbbt_id": "FBbt:00100506",
+    "fbbt_definition": "Small, oblong-shaped glial cell that is part of the (outer) perineurial sheath layer on the surface of the adult brain. It is located on top of the basal glial cell layer that is composed of the subperineurial glial cells.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "Perineurial glia (Tret1-1 in 76% of nuclei; the authors validate Tret1-1 as the PRN marker); FBbt has no central-brain perineurial term, so the adult brain one (the dissection is part of the brain).",
+  "other_candidates": [],
+  "recommendation": "Map to FBbt:00100506 adult brain perineurial glial cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

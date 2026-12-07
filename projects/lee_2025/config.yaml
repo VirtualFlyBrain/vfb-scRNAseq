@@ -58,4 +58,7 @@ annotations:
 # class -> its broad term, DESIGN General curation rules).
 unidentified:
   rule: none
-  hold_reasons: {unannotated: untyped}
+  hold_unidentified: true
+
+# FBbt mappings are made once per author type (type_mapping/) and copied per cluster by
+# scripts/expand_type_mappings.py.
