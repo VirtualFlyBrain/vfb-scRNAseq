@@ -16,18 +16,14 @@
     "skos_mapping": "skos:broadMatch",
     "confidence": "medium"
   },
-  "additional_matches": [
+  "justification": "Named as choriogenic main body follicle cells plus corpus luteum. Main body follicle cell and corpus luteum cell are mutually exclusive and share only the generic somatic cell (FBbt:00100318) as a common parent, so the cluster is mapped to main body follicle cell alone, as a broad match: the cluster is dominated by choriogenic, chorion-expressing follicle cells (80% of control nuclei express chorion genes in Park et al. 2025, which reuses this label), and may include a minor, unquantified share of corpus luteum cells. 'Choriogenic' and the stage restriction are not captured by FBbt.",
+  "other_candidates": [
     {
       "fbbt_term": "corpus luteum cell",
       "fbbt_id": "FBbt:00048551",
       "fbbt_definition": "Cell of the corpus luteum. These develop from follicle cells that are shed when the egg leaves the ovary, gaining a yellow pigmentation and upregulating ecdysone biosynthetic enzymes (Deady et al., 2015).",
-      "match_type": "broad match",
-      "skos_mapping": "skos:broadMatch",
-      "confidence": "medium"
-    }
-  ],
-  "justification": "Two named classes, each with an FBbt cell term. They share no informative common ancestor (main body follicle cell is a follicle cell / somatic cell of ovariole; corpus luteum cell is only a somatic cell), so both are given: main body follicle cell as primary and corpus luteum cell additional. 'Choriogenic' and the stage restriction are not captured by FBbt. If a single common-parent mapping is preferred, the only true common ancestor is the generic somatic cell (FBbt:00100318).",
-  "other_candidates": [
+      "reason_rejected": "Not given as an additional match: the cluster cannot be primarily composed of both main body follicle cells and corpus luteum cells, which are mutually exclusive. In Park et al. 2025 (same AFCA/FCA label) 80% of control nuclei express chorion genes, so choriogenic follicle cells dominate; no marker cleanly separates corpus luteum cells, so their share is unknown and probably minor."
+    },
     {
       "fbbt_term": "somatic cell",
       "fbbt_id": "FBbt:00100318",
@@ -41,7 +37,7 @@
       "reason_rejected": "Multicellular structure, not a cell term."
     }
   ],
-  "recommendation": "Map to main body follicle cell (FBbt:00005402) broad, with corpus luteum cell (FBbt:00048551) as additional match.",
+  "recommendation": "Map to main body follicle cell (FBbt:00005402), broad match, alone.",
   "new_term_needed": false,
   "verification_needed": false
 }
