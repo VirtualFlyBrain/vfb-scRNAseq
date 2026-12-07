@@ -1,0 +1,22 @@
+{
+  "cluster_label": "11B primary",
+  "working_definition": "Author annotation '11B / primary' (Cachero 2026 VNC neurons by hemilineage and birth time) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "11B primary",
+    "hemilineage 11B primary neuron",
+    "lineage 11 primary neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "NB7-2 lineage primary neuron",
+    "fbbt_id": "FBbt:00048892",
+    "fbbt_definition": "Any neuron that develops from neuroblast NB7-2 during the embryonic phase of neurogenesis.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' primary (embryonic-born) neurons of hemilineage 11B; FBbt has no hemilineage-level primary term for 11B, so the lineage's, NB7-2 lineage primary neuron (EXACT synonym 'lineage 11 primary neuron'), broad match.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00048892 NB7-2 lineage primary neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

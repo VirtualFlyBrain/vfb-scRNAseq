@@ -1,0 +1,29 @@
+{
+  "cluster_label": "NB",
+  "working_definition": "Author annotation 'NB' (Cachero 2026 VNC neuronal precursors) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "NB",
+    "neuroblast",
+    "larval neuroblast"
+  ],
+  "best_match": {
+    "fbbt_term": "neuroblast",
+    "fbbt_id": "FBbt:00005146",
+    "fbbt_definition": "Precursor of the central nervous system that derives from the neurogenic region of the ectoderm or the mesectoderm (Doe, 1992; Schmid et al., 1999; Crews, 2019). It produces neurons and/or glia (Doe, 1992; Beckervordersandforth et al., 2008). Neuroblasts may also divide during adult life to regenerate the adult brain (Fernandez-Hernandez et al., 2013).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' neuroblasts in the stem region (6 and 24 h APF: postembryonic neuroblasts still dividing); FBbt has no pupal neuroblast term, so neuroblast, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "larval neuroblast",
+      "fbbt_id": "FBbt:00007115",
+      "fbbt_definition": "Any neuroblast of the larva.",
+      "reason_rejected": "Most of these cells are from pupae (6 and 24 h APF)."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00005146 neuroblast.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
