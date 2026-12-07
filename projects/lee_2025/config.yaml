@@ -1,0 +1,61 @@
+# Lee et al. 2025 (PLoS Biol; FBrf0262217): comparative snRNA-seq atlases of the central
+# brain of D. melanogaster, D. simulans and D. sechellia (GEO GSE247965). Only the
+# D. melanogaster part: Canton-S, 6 replicates of 20 central brains (optic lobes removed)
+# of 5-day-old mated females. The authors integrated the three species (RPCA, Dmel as
+# reference) and annotated 107 cell types by iterative subclustering; per-cell labels
+# are the identities of their Seurat object on Zenodo (15016454,
+# Plots_Data/TrioBrain.integrated_slim_labeled_final.rds), exported by export_seurat.R.
+project: lee_2025
+
+source:
+  doi: 10.1371/journal.pbio.3003120
+  pmid: "40299832"
+  pmcid: PMC12040179
+  fbrf: FBrf0262217
+  title: "Comparative single-cell transcriptomic atlases of drosophilid brains suggest glial evolution during ecological adaptation"
+  journal: PLoS Biology
+  year: 2025
+  first_author: Lee
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE247965
+  bioproject: PRJNA1041314
+  sra_study: SRP472357
+  platform: GPL21306            # Illumina HiSeq 4000 (D. melanogaster samples)
+  licence: CC-BY-4.0            # paper (PLoS) and Zenodo record
+  assay_type: FBcv:0009001      # single-nucleus RNA-Seq
+
+sample_build:
+  # D. melanogaster only: titles "snRNA-seq, D. melanogaster central brain, biol rep<n>";
+  # the D. simulans / D. sechellia GSMs do not match. Each GSM is one 10x library of 20
+  # pooled central brains, so Sample:Assay 1:1. GEO records no age or sex: from the paper
+  # (5-day-old mated females, sorted by sex on day 5).
+  title_pattern: 'regex:snRNA-seq, D\. melanogaster (?P<timepoint>central brain), biol rep(?P<biorep>\d)'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  sex: female
+  age: "5 days"
+  age_map:
+    "5 days":
+      stage:  { fbdv_id: FBdv:00007080, label: day 5 of adulthood }
+      tissue: { fbbt_id: FBbt:00047887, label: adult central brain }
+  # Canton-S (methods: DmelCS); plain Canton-S strain, as for the other Canton S studies.
+  strain: [FBsn0000274]
+  clusterings:
+    - { id: central_brain, name: "Lee 2025 D. melanogaster central brain cell types", sample_age: "5 days" }
+
+# Clusters (projects/lee_2025/build_clusters.py): one Cluster per author label
+# (ClusterLabel) over the D. melanogaster nuclei (49,839).
+annotations:
+  review_columns: [clustering, source_cluster_id, type, author_class]
+
+# Integer labels are top-level clusters of the integration that the authors left untyped
+# (13,525 nuclei): unannotated, held (untyped). "Unanno_<class>" nuclei are of a known
+# class but in no subcluster type: mapped at stage 2 to the class's broad term (known
+# class -> its broad term, DESIGN General curation rules).
+unidentified:
+  rule: none
+  hold_reasons: {unannotated: untyped}
