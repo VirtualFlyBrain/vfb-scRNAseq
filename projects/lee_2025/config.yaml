@@ -53,7 +53,7 @@ annotations:
   review_columns: [clustering, source_cluster_id, type, author_class]
 
 # Integer labels are top-level clusters of the integration that the authors left untyped
-# (13,525 nuclei): unannotated, held (untyped). "Unanno_<class>" nuclei are of a known
+# (12,480 nuclei): unannotated, held (untyped). "Unanno_<class>" nuclei are of a known
 # class but in no subcluster type: mapped at stage 2 to the class's broad term (known
 # class -> its broad term, DESIGN General curation rules).
 unidentified:
@@ -62,3 +62,20 @@ unidentified:
 
 # FBbt mappings are made once per author type (type_mapping/) and copied per cluster by
 # scripts/expand_type_mappings.py.
+
+# Counts: the authors' CellRanger 7.1.0 filtered matrices for the six D. melanogaster
+# libraries (Zenodo 15016454), combined by projects/lee_2025/combine_matrices.py; cells
+# named rep<n>_<barcode>, as in build_clusters.py's memberships. Features are keyed by
+# FBgn (FlyBase 6.55 annotation).
+expression:
+  matrix_file: lee_2025/combined/matrix.mtx.gz
+  features_file: lee_2025/combined/features.tsv.gz
+  barcodes_file: lee_2025/combined/barcodes.tsv.gz
+  membership_file: lee_2025/memberships.tsv.gz
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  # current FlyBase gene ids (scripts/update_gene_ids.py): retired ids -> current gene
+  # (merges summed per cell), split/withdrawn ids dropped
+  gene_id_map: gene_id_map.tsv

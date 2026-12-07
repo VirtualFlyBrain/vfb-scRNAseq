@@ -1,0 +1,2127 @@
+[
+  {
+    "type": "Publication",
+    "id": "FlyBase:FBrf0262217",
+    "neo_label": [
+      "pub"
+    ]
+  },
+  {
+    "type": "Dataset",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "name": "scRNAseq data from Lee (2025)",
+    "title": "Comparative single-cell transcriptomic atlases of drosophilid brains suggest glial evolution during ecological adaptation",
+    "accession": "GSE247965",
+    "neo_label": [
+      "DataSet",
+      "scRNAseq_DataSet",
+      "hasScRNAseq"
+    ],
+    "site": "vfb:GEO",
+    "licence": "vfb:VFBlicense_CC_BY_4_0",
+    "assay_type": "FBcv:0009001",
+    "total_gene_count": 14473,
+    "filtered_gene_count": 5157,
+    "publication": "FlyBase:FBrf0262217"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004275",
+    "name": "central brain, 5 days, rep 1 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004276"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004277",
+    "name": "central brain, 5 days, rep 2 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004278"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004279",
+    "name": "central brain, 5 days, rep 3 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004280"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004281",
+    "name": "central brain, 5 days, rep 4 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004282"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004283",
+    "name": "central brain, 5 days, rep 5 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004284"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004285",
+    "name": "central brain, 5 days, rep 6 (Lee 2025)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004286"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007080",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004276",
+    "name": "central brain, 5 days, rep 1, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004275"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903875"
+    ],
+    "sra_xref": [
+      "SRX22545117"
+    ],
+    "biosample_xref": [
+      "SAMN38282979"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004278",
+    "name": "central brain, 5 days, rep 2, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004277"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903876"
+    ],
+    "sra_xref": [
+      "SRX22545118"
+    ],
+    "biosample_xref": [
+      "SAMN38282978"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004280",
+    "name": "central brain, 5 days, rep 3, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004279"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903877"
+    ],
+    "sra_xref": [
+      "SRX22545119"
+    ],
+    "biosample_xref": [
+      "SAMN38282977"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004282",
+    "name": "central brain, 5 days, rep 4, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004281"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903878"
+    ],
+    "sra_xref": [
+      "SRX22545120"
+    ],
+    "biosample_xref": [
+      "SAMN38282976"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004284",
+    "name": "central brain, 5 days, rep 5, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004283"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903879"
+    ],
+    "sra_xref": [
+      "SRX22545121"
+    ],
+    "biosample_xref": [
+      "SAMN38282975"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004286",
+    "name": "central brain, 5 days, rep 6, 10x library (Lee 2025)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004285"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM7903880"
+    ],
+    "sra_xref": [
+      "SRX22545122"
+    ],
+    "biosample_xref": [
+      "SAMN38282974"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "name": "Lee 2025 D. melanogaster central brain cell types",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004275",
+      "http://virtualflybrain.org/reports/VFBseq_00004277",
+      "http://virtualflybrain.org/reports/VFBseq_00004279",
+      "http://virtualflybrain.org/reports/VFBseq_00004281",
+      "http://virtualflybrain.org/reports/VFBseq_00004283",
+      "http://virtualflybrain.org/reports/VFBseq_00004285"
+    ]
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004288",
+    "name": "AST cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 920,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047885"
+    ],
+    "total_gene_count": 8546,
+    "filtered_gene_count": 537
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004289",
+    "name": "Ach_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 2278,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 10653,
+    "filtered_gene_count": 1492
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004290",
+    "name": "Ach_10 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 79,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6311,
+    "filtered_gene_count": 1213
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004291",
+    "name": "Ach_11 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 106,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6776,
+    "filtered_gene_count": 1346
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004292",
+    "name": "Ach_12 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 106,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7261,
+    "filtered_gene_count": 1572
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004293",
+    "name": "Ach_13 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 82,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6756,
+    "filtered_gene_count": 1486
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004294",
+    "name": "Ach_14 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 120,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7023,
+    "filtered_gene_count": 1344
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004295",
+    "name": "Ach_15 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 79,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6825,
+    "filtered_gene_count": 1656
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004296",
+    "name": "Ach_16 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 72,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6498,
+    "filtered_gene_count": 1546
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004297",
+    "name": "Ach_17 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 31,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5165,
+    "filtered_gene_count": 1351
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004298",
+    "name": "Ach_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 2564,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 11351,
+    "filtered_gene_count": 1949
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004299",
+    "name": "Ach_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1533,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 10078,
+    "filtered_gene_count": 1472
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004300",
+    "name": "Ach_4 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1114,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 9724,
+    "filtered_gene_count": 1533
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004301",
+    "name": "Ach_5 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 344,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8065,
+    "filtered_gene_count": 1212
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004302",
+    "name": "Ach_6 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 252,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7586,
+    "filtered_gene_count": 1067
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004303",
+    "name": "Ach_7 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 178,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7509,
+    "filtered_gene_count": 1282
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004304",
+    "name": "Ach_8 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 128,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6780,
+    "filtered_gene_count": 1134
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004305",
+    "name": "Ach_9 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 134,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6609,
+    "filtered_gene_count": 1038
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004306",
+    "name": "AstC_FMRFa cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 65,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048165"
+    ],
+    "total_gene_count": 6843,
+    "filtered_gene_count": 1697
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004307",
+    "name": "CCHa2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 320,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048299"
+    ],
+    "total_gene_count": 8584,
+    "filtered_gene_count": 1600
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004308",
+    "name": "CTX cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 279,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049489"
+    ],
+    "total_gene_count": 8298,
+    "filtered_gene_count": 1212
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004309",
+    "name": "Clock_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 133,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163"
+    ],
+    "total_gene_count": 7071,
+    "filtered_gene_count": 1284
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004310",
+    "name": "Clock_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 103,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163"
+    ],
+    "total_gene_count": 7775,
+    "filtered_gene_count": 2026
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004311",
+    "name": "Clock_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 65,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163"
+    ],
+    "total_gene_count": 6534,
+    "filtered_gene_count": 1499
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004312",
+    "name": "DOP/SER cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 185,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 8426,
+    "filtered_gene_count": 1929
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004313",
+    "name": "DOP_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 310,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 8170,
+    "filtered_gene_count": 1326
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004314",
+    "name": "DOP_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 85,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 7233,
+    "filtered_gene_count": 1792
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004315",
+    "name": "Dh31 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 102,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048303"
+    ],
+    "total_gene_count": 7147,
+    "filtered_gene_count": 1541
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004316",
+    "name": "ENS cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1841,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 9565,
+    "filtered_gene_count": 696
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004317",
+    "name": "FMRFa cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 16,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058202"
+    ],
+    "total_gene_count": 4130,
+    "filtered_gene_count": 1324
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004318",
+    "name": "FMRFa_Dh44 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047126"
+    ],
+    "total_gene_count": 5119,
+    "filtered_gene_count": 1804
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004319",
+    "name": "GABA_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 813,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 9324,
+    "filtered_gene_count": 1381
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004320",
+    "name": "GABA_10 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 50,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6173,
+    "filtered_gene_count": 1651
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004321",
+    "name": "GABA_11 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 59,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6152,
+    "filtered_gene_count": 1460
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004322",
+    "name": "GABA_12 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 58,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6185,
+    "filtered_gene_count": 1521
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004323",
+    "name": "GABA_13 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 50,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5939,
+    "filtered_gene_count": 1404
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004324",
+    "name": "GABA_14 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 65,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6060,
+    "filtered_gene_count": 1280
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004325",
+    "name": "GABA_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 269,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 8146,
+    "filtered_gene_count": 1642
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004326",
+    "name": "GABA_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 122,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7148,
+    "filtered_gene_count": 1366
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004327",
+    "name": "GABA_4 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 306,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 8282,
+    "filtered_gene_count": 1472
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004328",
+    "name": "GABA_5 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 94,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6818,
+    "filtered_gene_count": 1474
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004329",
+    "name": "GABA_6 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 91,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6864,
+    "filtered_gene_count": 1458
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004330",
+    "name": "GABA_7 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 83,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6676,
+    "filtered_gene_count": 1491
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004331",
+    "name": "GABA_8 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 84,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6411,
+    "filtered_gene_count": 1302
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004332",
+    "name": "GABA_9 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 80,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6439,
+    "filtered_gene_count": 1253
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004333",
+    "name": "Glu_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1730,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 10743,
+    "filtered_gene_count": 1741
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004334",
+    "name": "Glu_10 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 78,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7309,
+    "filtered_gene_count": 2238
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004335",
+    "name": "Glu_11 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 78,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6810,
+    "filtered_gene_count": 1674
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004336",
+    "name": "Glu_12 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 65,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6401,
+    "filtered_gene_count": 1544
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004337",
+    "name": "Glu_13 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 93,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6607,
+    "filtered_gene_count": 1334
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004338",
+    "name": "Glu_14 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 53,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5823,
+    "filtered_gene_count": 1277
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004339",
+    "name": "Glu_15 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 41,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5290,
+    "filtered_gene_count": 1179
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004340",
+    "name": "Glu_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1100,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 9667,
+    "filtered_gene_count": 1330
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004341",
+    "name": "Glu_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1037,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 9505,
+    "filtered_gene_count": 1439
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004342",
+    "name": "Glu_4 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 296,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 8535,
+    "filtered_gene_count": 1649
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004343",
+    "name": "Glu_5 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 175,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7576,
+    "filtered_gene_count": 1342
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004344",
+    "name": "Glu_6 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 333,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 8425,
+    "filtered_gene_count": 1384
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004345",
+    "name": "Glu_7 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 118,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7227,
+    "filtered_gene_count": 1544
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004346",
+    "name": "Glu_8 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 109,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6937,
+    "filtered_gene_count": 1364
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004347",
+    "name": "Glu_9 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 80,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7026,
+    "filtered_gene_count": 1617
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004348",
+    "name": "MS cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 25,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058028"
+    ],
+    "total_gene_count": 4834,
+    "filtered_gene_count": 1383
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004349",
+    "name": "Mip cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 179,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047527"
+    ],
+    "total_gene_count": 6977,
+    "filtered_gene_count": 894
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004350",
+    "name": "NPF_AstA cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 67,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048113",
+      "FBbt:00048142"
+    ],
+    "total_gene_count": 6615,
+    "filtered_gene_count": 1534
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004351",
+    "name": "NPF_Dh31 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 129,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048113",
+      "FBbt:00048303"
+    ],
+    "total_gene_count": 6853,
+    "filtered_gene_count": 1170
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004352",
+    "name": "OCTY cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 39,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203"
+    ],
+    "total_gene_count": 5657,
+    "filtered_gene_count": 1571
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004353",
+    "name": "OPN cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 324,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00051299"
+    ],
+    "total_gene_count": 9410,
+    "filtered_gene_count": 2155
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004354",
+    "name": "PRN cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 561,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100506"
+    ],
+    "total_gene_count": 8477,
+    "filtered_gene_count": 758
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004355",
+    "name": "Poxn_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 146,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7322,
+    "filtered_gene_count": 1481
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004356",
+    "name": "Poxn_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 195,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7784,
+    "filtered_gene_count": 1446
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004357",
+    "name": "Poxn_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6689,
+    "filtered_gene_count": 1456
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004358",
+    "name": "Poxn_4 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6387,
+    "filtered_gene_count": 1368
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004359",
+    "name": "Poxn_5 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 4522,
+    "filtered_gene_count": 1427
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004360",
+    "name": "Poxn_6 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 11,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 3412,
+    "filtered_gene_count": 1344
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004361",
+    "name": "RYa cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 68,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058202"
+    ],
+    "total_gene_count": 6533,
+    "filtered_gene_count": 1569
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004362",
+    "name": "SER cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049526"
+    ],
+    "total_gene_count": 5232,
+    "filtered_gene_count": 1885
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004363",
+    "name": "SUB cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 60,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100507"
+    ],
+    "total_gene_count": 5941,
+    "filtered_gene_count": 714
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004364",
+    "name": "TY_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 37,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 5084,
+    "filtered_gene_count": 1154
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004365",
+    "name": "TY_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 43,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 6205,
+    "filtered_gene_count": 1822
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004366",
+    "name": "TY_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 34,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 5268,
+    "filtered_gene_count": 1400
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004367",
+    "name": "Tbh cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 30,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 5272,
+    "filtered_gene_count": 1467
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004368",
+    "name": "Tk_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 205,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061"
+    ],
+    "total_gene_count": 8153,
+    "filtered_gene_count": 1540
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004369",
+    "name": "Tk_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 114,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061"
+    ],
+    "total_gene_count": 7103,
+    "filtered_gene_count": 1434
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004370",
+    "name": "Tk_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 55,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061"
+    ],
+    "total_gene_count": 6446,
+    "filtered_gene_count": 1643
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004371",
+    "name": "Tk_Mip_RYa cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00047527"
+    ],
+    "total_gene_count": 6083,
+    "filtered_gene_count": 1655
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004372",
+    "name": "Tk_sNPF cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 52,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00048378"
+    ],
+    "total_gene_count": 5900,
+    "filtered_gene_count": 1375
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004373",
+    "name": "fru_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 478,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8890,
+    "filtered_gene_count": 1457
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004374",
+    "name": "fru_10 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 47,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6287,
+    "filtered_gene_count": 1694
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004375",
+    "name": "fru_11 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 46,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6526,
+    "filtered_gene_count": 1812
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004376",
+    "name": "fru_12 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5510,
+    "filtered_gene_count": 1609
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004377",
+    "name": "fru_13 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5630,
+    "filtered_gene_count": 1914
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004378",
+    "name": "fru_14 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5618,
+    "filtered_gene_count": 2361
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004379",
+    "name": "fru_15 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 16,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 4920,
+    "filtered_gene_count": 1906
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004380",
+    "name": "fru_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 421,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9380,
+    "filtered_gene_count": 1853
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004381",
+    "name": "fru_3 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 313,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8300,
+    "filtered_gene_count": 1523
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004382",
+    "name": "fru_4 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 229,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7906,
+    "filtered_gene_count": 1493
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004383",
+    "name": "fru_5 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 124,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7626,
+    "filtered_gene_count": 1762
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004384",
+    "name": "fru_6 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 95,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6858,
+    "filtered_gene_count": 1393
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004385",
+    "name": "fru_7 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 63,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6554,
+    "filtered_gene_count": 1709
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004386",
+    "name": "fru_8 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 78,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6751,
+    "filtered_gene_count": 1425
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004387",
+    "name": "fru_9 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 76,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6198,
+    "filtered_gene_count": 1254
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004388",
+    "name": "sNPF cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 280,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048378"
+    ],
+    "total_gene_count": 8365,
+    "filtered_gene_count": 1511
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004389",
+    "name": "sNPF_CCHa2_AstC cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 105,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048378",
+      "FBbt:00048299",
+      "FBbt:00048165"
+    ],
+    "total_gene_count": 6524,
+    "filtered_gene_count": 1104
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004390",
+    "name": "sNPF_Dh44 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 23,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048378",
+      "FBbt:00047126"
+    ],
+    "total_gene_count": 4734,
+    "filtered_gene_count": 1459
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004391",
+    "name": "\u03b1'\u03b2'-KC cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 693,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049834"
+    ],
+    "total_gene_count": 8684,
+    "filtered_gene_count": 1296
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004392",
+    "name": "\u03b1\u03b2-KC_1 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1769,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 9543,
+    "filtered_gene_count": 1155
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004393",
+    "name": "\u03b1\u03b2-KC_2 cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 130,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 6952,
+    "filtered_gene_count": 1257
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004394",
+    "name": "\u03b3-KC cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1859,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828"
+    ],
+    "total_gene_count": 9637,
+    "filtered_gene_count": 1281
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004395",
+    "name": "Unanno_Ach cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1643,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 10241,
+    "filtered_gene_count": 1454
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004396",
+    "name": "Unanno_GABA cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 775,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 9436,
+    "filtered_gene_count": 1523
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004397",
+    "name": "Unanno_Glu cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 1686,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 10631,
+    "filtered_gene_count": 1692
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004398",
+    "name": "Unanno_MA cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 45,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 5677,
+    "filtered_gene_count": 1173
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004399",
+    "name": "Unanno_NP cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 2306,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058202"
+    ],
+    "total_gene_count": 10910,
+    "filtered_gene_count": 1466
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004400",
+    "name": "Unanno_Poxn cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 85,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7300,
+    "filtered_gene_count": 1888
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004401",
+    "name": "Unanno_glia cluster (Lee 2025 D. melanogaster central brain cell types) (Lee 2025)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004287",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004274",
+    "cell_number": 4,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100497"
+    ],
+    "total_gene_count": 2503,
+    "filtered_gene_count": 2503
+  }
+]

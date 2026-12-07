@@ -155,6 +155,12 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   control nuclei only: 199 of 221 loaded, with the AFCA/FCA mappings plus 37 ORN
   subtypes; samples linked to the nSyb-GAL4 and tub-GAL80ts alleles (FBal). Not in the
   old FlyBase/SCEA load.
+- `projects/lee_2025/` — Lee et al. 2025, comparative central brain atlases of three
+  drosophilids (PMID 40299832; [GSE247965](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247965)):
+  D. melanogaster only, 5-day-old mated females, optic lobes removed (6 Samples). One
+  Clustering with the authors' final cell type labels (identities of their Seurat object
+  on Zenodo): 114 types loaded, 20 untyped clusters held; expression from their
+  CellRanger 7.1.0 matrices on Zenodo.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -210,6 +216,7 @@ projects/saavedra_2023/                  # adult thorax (GEO; authors' per-nucle
 projects/kurmangaliyev_2019/             # pupal T4/T5 neurons (GEO matrices + authors' per-cell clusters; Hörmann's mappings)
 projects/palmateer_2023/                 # pupal fru P1 neurons (authors' Seurat objects on GEO, read with base R)
 projects/park_2025/                      # AD Fly Cell Atlas head + body (authors' AnnData on GEO; controls only)
+projects/lee_2025/                       # adult central brain cell types (authors' Seurat object + matrices on Zenodo)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)
