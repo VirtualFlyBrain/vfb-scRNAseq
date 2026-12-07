@@ -2242,3 +2242,50 @@ licence CC-BY-4.0. Curator decisions 2026-11-16, following Hörmann 2020.
   Clusters; the publication FBrf0244060 is not yet a VFB `:pub` node, so the minimal
   Publication entity comes from `source.fbrf`; `verify_mappings.py` OK (16 FBbt terms).
   Recorded in `provenance.json`.
+
+## Palmateer 2023 (fru P1 neurons, 48 h APF)
+
+eLife 2023, PMID 36724009, FBrf0255651; GEO GSE160370 (`palmateer_2023`). Single-cell
+10x (v3) of fru P1-expressing neurons FACS-sorted (fru P1 > mCD8::GFP) from the CNS
+(brain and VNC) of male and female pupae at 48 h APF, 2 libraries per sex. Not in the
+old FlyBase/SCEA load; licence CC-BY-4.0. Curator decisions 2026-12-06.
+
+- **Data.** GEO has the authors' Seurat objects for the full (male + female), male and
+  female analyses, plus an integrated analysis added at review (not used: the paper's
+  results use the merged data). `projects/palmateer_2023/export_seurat.R` reads them
+  with base R + Matrix (no Seurat) into `.cache/palmateer/<analysis>/metadata.tsv.gz`,
+  and the full object's raw counts as `matrix.mtx.gz` / `features.tsv.gz` (symbols) /
+  `barcodes.tsv.gz`.
+- **Samples (stage 1):** `build_samples_from_geo.py`: 4 Samples / 4 Assays (titles
+  "48hrAPF_<Sex>_rep <n>", one library each); sex from GEO; *pharate adult stage P8* +
+  *adult central nervous system*. Genotype (a cross): `genotype_includes`
+  Scer\GAL4[fru.P1.B] (FBal0181610) and Mmus\Cd8a[IVS.10xUAS.GFP] (FBal0248274).
+  Clusterings linked to their Samples from the objects' per-cell replicate (MR1, MR2,
+  FR1, FR2).
+- **Clusters (stage 2):** `projects/palmateer_2023/build_clusters.py`: the full analysis
+  at `RNA_snn_res.1.2` (113 clusters), male at res.3 (76), female at res.0.7 (87): 276,
+  named from the majority `FullAnnotation` (cluster-number suffixes stripped, joint names
+  split on commas, "IIp7" read as Ilp7). Seurat cluster ids are the paper's numbering;
+  number-only names (including stale numbers such as full clusters 90/91 named "87") are
+  unnamed: 118 named, 158 numbered. KC calls the authors mark `*` carry
+  `author_confidence: less confident`. Writes `.cache/palmateer/memberships.tsv.gz`
+  (each cell in its full cluster and its male or female cluster).
+- **FBbt mapping (stage 3):** 21 type mappings (`type_mapping/`). fru P1 is the sorting
+  driver, so every cluster maps to *fruitless expressing neuron* (FBbt:00016687) where
+  no other mapped term implies fru (none does): numbered clusters as their class anchor
+  (`unidentified.class_anchors`, broad), named ones as an additional match. Named types
+  map to the adult term of their name (48 h APF is the pharate adult): KC subtypes,
+  aminergic and peptidergic neurons, clock neurons, VNC and dsx neurons; joint names to
+  each class (e.g. "VNC, dsx"), except the five Kenyon-cell dual typings (e.g. "y_KCs,
+  Dopamine"), which broad-match *fruitless expressing neuron* alone. Camta and Lgr3
+  Median Bundle (no FBbt term) broad-match it too. All 276 loaded and reviewed.
+- **Expression (stage 4):** the full object's raw counts (13,933 features x 25,518
+  cells; all three analyses' cells), cell -> clusters from the memberships. Gene symbols
+  (CellRanger, BDGP6 Ensembl 92): 13,828 current, 99 secondary, 2 synonyms, 2 split, 2
+  merges; unmatched GFP and alphagamma-element:CR3286 dropped. CPM, extent > 0.2: 13,927
+  genes; 276 clusters, 851,527 rows; Dataset gene counts total 13,925, filtered 6,411.
+  Markers: *fru* in 271 clusters, *dsx* in all 3 dsx-named clusters, *ple* in 5 of 6
+  Dopamine-named, *SerT* in 3 of 4 Serotonin-named.
+- **Build (stage 5):** `build_rdf.py`: 1 Dataset, 4 Samples, 4 Assays, 3 Clusterings,
+  276 Clusters; publication FBrf0255651 from `source.fbrf`; `verify_mappings.py` OK (15
+  FBbt terms). Recorded in `provenance.json`.

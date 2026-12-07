@@ -29,3 +29,4 @@ functional syntax) stay under `projects/<p>/`.
 | vfb_scRNAseq_metadata_baker_2021.owl | baker_2021 |
 | vfb_scRNAseq_metadata_saavedra_2023.owl | saavedra_2023 |
 | vfb_scRNAseq_metadata_kurmangaliyev_2019.owl | kurmangaliyev_2019 |
+| vfb_scRNAseq_metadata_palmateer_2023.owl | palmateer_2023 |

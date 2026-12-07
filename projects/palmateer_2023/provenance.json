@@ -1,0 +1,290 @@
+{
+  "project": "palmateer_2023",
+  "created_at": "2026-12-06",
+  "updated_at": "2026-12-06",
+  "summary": "Palmateer et al. 2023 (eLife), single-cell 10x of FACS-sorted fru P1-expressing neurons (fru P1 > mCD8::GFP) from the CNS of male and female pupae at 48 h APF, from GEO GSE160370 and the authors' Seurat objects on GEO. Not in the old FlyBase/SCEA load. 4 Samples / Assays (2 replicates per sex, one library each). Three Clusterings (the authors' full, male and female analyses), one Cluster per author cluster: 276 (113 + 76 + 87), 118 named and 158 numbered. All mapped and loaded: every cluster maps to fruitless expressing neuron, named clusters also to the FBbt type of their name. Summary expression as CPM from the full object's raw counts (13,927 genes x 25,518 cells; 851,527 cluster x gene rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Licence CC-BY-4.0 (eLife). Not in the old FlyBase/SCEA load."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "The authors' full (male + female), male and female analyses, one Clustering each; not the integrated analysis added at review (GSE160370_sex.combined_integrated), as the paper's results use the merged data."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Stage 48 h APF by the Bainbridge & Bownes FBdv definitions (pharate adult stage P8); Sample tissue the dissected CNS, adult central nervous system from the pharate adult stage. Samples from the cross link the fru P1 GAL4 and UAS-mCD8::GFP alleles (GENO has_genotype)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Numbered clusters (number-only author names, including stale numbers in FullAnnotation) are unnamed and broad-match the sorted population's class, fruitless expressing neuron (FBbt has no pupal or adult fru neuron term)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "fru P1 is the sorting driver, so every cluster is also mapped to fruitless expressing neuron where no other mapped term implies fru. A free-text description never stands in for a CV term."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "Joint author names map to each named class (e.g. VNC, dsx), except the five Kenyon-cell dual typings (KC plus aminergic, Lgr3 or other), which broad-match fruitless expressing neuron alone. Camta and Lgr3 Median Bundle (no FBbt term) broad-match fruitless expressing neuron."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "pipeline",
+      "decision": "Samples from GEO: each GSM one sample with one 10x library (titles '48hrAPF_<Sex>_rep <n>'); Clusterings linked to their Samples from the objects' per-cell replicate (MR1, MR2, FR1, FR2)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "pipeline",
+      "decision": "Clusters: export_seurat.R reads the authors' Seurat objects with base R (no Seurat) and exports per-cell metadata and the full object's counts; build_clusters.py takes the clustering resolution of each analysis (full RNA_snn_res.1.2, male res.3, female res.0.7) and names each cluster from the majority FullAnnotation (cluster number suffixes stripped; joint names split on commas; IIp7 read as Ilp7)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "pipeline",
+      "decision": "Expression from the full object's raw counts (Seurat RNA counts slot), cell -> cluster from memberships.tsv.gz (each cell in its full-set cluster and its male or female cluster), CPM over each cell's own counts; level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2; gene symbols (CellRanger, BDGP6 Ensembl 92) mapped to current FlyBase genes (2 unmatched: GFP, alphagamma-element:CR3286)."
+    },
+    {
+      "date": "2026-12-06",
+      "by": "curator",
+      "decision": "All 276 clusters reviewed by the curator (mapping.tsv `reviewed`)."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-06",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "15 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "Mapped terms against FBbt's is_a closure (fbbt-simple.obo, 2026-12-03 checkout).",
+      "result": "None of the 14 named-type terms is a subclass of fruitless expressing neuron, so it is added to every cluster."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "Seurat cluster ids against the paper's numbering.",
+      "result": "Match the paper (e.g. cluster 57: 91 male / 46 female nuclei; 68 male-only; 107 female-only); number-only FullAnnotation values (e.g. full clusters 90/91 named '87') are stale numbers, treated as unnamed."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "Counts matrix values.",
+      "result": "All integers (raw UMI counts); 13,933 features x 25,518 cells, the cells of all three analyses."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "check_merged_genes.py.",
+      "result": "2 FlyBase merges (CR45484 + CG12688; xmas-1 + xmas-2), inputs differ, summed."
+    },
+    {
+      "date": "2026-12-06",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "fru in 271/276 clusters; dsx in all 3 dsx-named clusters; ple in 5/6 Dopamine-named; SerT in 3/4 Serotonin-named; ey in 11/28 KC-named (the authors' KC criterion is ey and/or Dop1R2). Tdc2 passes the cutoff in only 3/25 Octopamine/Tyramine-named clusters (the authors' criterion is a marker-gene call, not an extent)."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "29ae5bb",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS MCP (OLS4); local FBbt checkout (fbbt-simple.obo)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-06"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache (stage definitions)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-06"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-06"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.7554/eLife.78511",
+      "type": "publication",
+      "label": "Single-cell transcriptome profiles of Drosophila fruitless-expressing neurons from both sexes",
+      "xrefs": [
+        "PMID:36724009",
+        "PMCID:PMC9891730",
+        "FlyBase:FBrf0255651"
+      ],
+      "description": "Palmateer et al. 2023, eLife. Full text and Source data 3 read for the samples (sex, stage, genotype, dissection, sorting), the analyses and the marker-based cluster annotations.",
+      "url": "https://doi.org/10.7554/eLife.78511",
+      "accessed_at": "2026-12-06",
+      "files": []
+    },
+    {
+      "id": "GSE160370",
+      "type": "dataset",
+      "label": "Single-cell transcriptome profiles of Drosophila fruitless-expressing neurons from both sexes",
+      "xrefs": [
+        "BioProject:PRJNA673127",
+        "SRA:SRP289710"
+      ],
+      "description": "GEO series: 4 single-cell 10x libraries of FACS-sorted fru P1 neurons (2 per sex, 48 h APF). Sample metadata read live (SOFT); the authors' Seurat objects are the source of the clusters and the expression counts.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160370",
+      "accessed_at": "2026-12-06",
+      "files": [
+        {
+          "path": "palmateer/GSE160370_FullDataSet_Merge.rds",
+          "description": "Authors' Seurat object, full (male + female) analysis (decompressed).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160370/suppl/GSE160370_FullDataSet_Merge.rds.gz",
+          "sha256": "2487c4a2818c38a5317d5866d74910557588a9b71e0e2322f48e49a1eab54f4f"
+        },
+        {
+          "path": "palmateer/GSE160370_MaleDataSet_MaleMerge.rds",
+          "description": "Authors' Seurat object, male analysis (decompressed).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160370/suppl/GSE160370_MaleDataSet_MaleMerge.rds.gz",
+          "sha256": "cc0d56c0035a09962891ef5a009d25d554d12f5006b0f97d78c3c1cf36d29076"
+        },
+        {
+          "path": "palmateer/GSE160370_FemaleDataSet_FemaleMerge.rds",
+          "description": "Authors' Seurat object, female analysis (decompressed).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160370/suppl/GSE160370_FemaleDataSet_FemaleMerge.rds.gz",
+          "sha256": "e6b6b9898cae703677bb7c3dafb09201dda7f87101ab3a605f2906b9087cd83b"
+        },
+        {
+          "path": "palmateer/full/matrix.mtx.gz",
+          "description": "Raw counts exported from the full object (export_seurat.R); expression input.",
+          "sha256": "031b6cb01a0d5af6b49212e4065d44c3a7331c4fa0046574a71cf7a28d3b4805"
+        },
+        {
+          "path": "palmateer/full/features.tsv.gz",
+          "description": "Gene symbols of the exported matrix.",
+          "sha256": "9a661af19edaccb1a42b35fedbf1f40e338b38edc41dcbdbd4d186387cab857d"
+        },
+        {
+          "path": "palmateer/full/barcodes.tsv.gz",
+          "description": "Cell barcodes of the exported matrix.",
+          "sha256": "ed95b6ecd77d30ab5856494bc56851e4f77e3b8f4bc3035691f48d8d35c3f785"
+        },
+        {
+          "path": "palmateer/full/metadata.tsv.gz",
+          "description": "Per-cell metadata exported from the full object (clusters, FullAnnotation, replicate).",
+          "sha256": "952d33c945b923dcf78090256ff3770e7cd5055e02d711db53eaff937146a520"
+        },
+        {
+          "path": "palmateer/male/metadata.tsv.gz",
+          "description": "Per-cell metadata exported from the male object.",
+          "sha256": "7b916c7280dc107801de593d1812de8b963c43ab723ddf2b16cc6c90520bffd3"
+        },
+        {
+          "path": "palmateer/female/metadata.tsv.gz",
+          "description": "Per-cell metadata exported from the female object.",
+          "sha256": "813d4685ca490c974fb09dccb7b57a13952b313f85e9334b2da5c4988cd0772f"
+        },
+        {
+          "path": "palmateer/memberships.tsv.gz",
+          "description": "Cell -> cluster for all three Clusterings (build_clusters.py); expression membership file.",
+          "sha256": "506514cef1490e0b300d0a86300a1d5bc36ec6a353e28e0ca680ebd47f4acf5d"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-5."
+    },
+    {
+      "id": "r",
+      "type": "tool",
+      "label": "R",
+      "version": "4.6.1",
+      "description": "export_seurat.R (base R + Matrix) read the authors' Seurat objects."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-06",
+      "description": "FBbt / FBdv / FBcv lookup during mapping (OLS MCP) and term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-06",
+      "description": "Gene symbols mapped to current FlyBase genes (update_gene_ids.py); the paper's alleles looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-06",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py); Seurat objects downloaded."
+    },
+    {
+      "id": "pmc-bioc",
+      "type": "service",
+      "label": "PMC Open Access (BioC API)",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/APIs/BioC-PMC/",
+      "accessed_at": "2026-12-06",
+      "description": "Paper full text (BioC JSON); Source data from the article's supplementary files."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, FlyBase), sample and cluster builds, the R export and cluster scripts, FBbt type mappings, checks, expression and builds. No subagents."
+    }
+  ]
+}

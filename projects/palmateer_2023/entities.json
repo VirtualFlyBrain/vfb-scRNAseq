@@ -1,0 +1,4768 @@
+[
+  {
+    "type": "Publication",
+    "id": "FlyBase:FBrf0255651",
+    "neo_label": [
+      "pub"
+    ]
+  },
+  {
+    "type": "Dataset",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "name": "scRNAseq data from Palmateer (2023)",
+    "title": "Single-cell transcriptome profiles of Drosophila fruitless-expressing neurons from both sexes",
+    "accession": "GSE160370",
+    "neo_label": [
+      "DataSet",
+      "scRNAseq_DataSet",
+      "hasScRNAseq"
+    ],
+    "site": "vfb:GEO",
+    "licence": "vfb:VFBlicense_CC_BY_4_0",
+    "assay_type": "FBcv:0009000",
+    "total_gene_count": 13925,
+    "filtered_gene_count": 6411,
+    "publication": "FlyBase:FBrf0255651"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003761",
+    "name": "adult central nervous system, 48 h APF, Female rep 1 (Palmateer 2023)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003762"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00003623"
+    ],
+    "stage": "FBdv:00005355",
+    "genotype_includes": [
+      "FlyBase:FBal0181610",
+      "FlyBase:FBal0248274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003763",
+    "name": "adult central nervous system, 48 h APF, Female rep 2 (Palmateer 2023)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003764"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00003623"
+    ],
+    "stage": "FBdv:00005355",
+    "genotype_includes": [
+      "FlyBase:FBal0181610",
+      "FlyBase:FBal0248274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003765",
+    "name": "adult central nervous system, 48 h APF, Male rep 1 (Palmateer 2023)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003766"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00003623"
+    ],
+    "stage": "FBdv:00005355",
+    "genotype_includes": [
+      "FlyBase:FBal0181610",
+      "FlyBase:FBal0248274"
+    ],
+    "sex": "FBbt:00007004"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003767",
+    "name": "adult central nervous system, 48 h APF, Male rep 2 (Palmateer 2023)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003768"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00003623"
+    ],
+    "stage": "FBdv:00005355",
+    "genotype_includes": [
+      "FlyBase:FBal0181610",
+      "FlyBase:FBal0248274"
+    ],
+    "sex": "FBbt:00007004"
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003762",
+    "name": "adult central nervous system, 48 h APF, Female rep 1, 10x library (Palmateer 2023)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003761"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4872335"
+    ],
+    "sra_xref": [
+      "SRX9395207"
+    ],
+    "biosample_xref": [
+      "SAMN16591375"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003764",
+    "name": "adult central nervous system, 48 h APF, Female rep 2, 10x library (Palmateer 2023)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003763"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4872336"
+    ],
+    "sra_xref": [
+      "SRX9395208"
+    ],
+    "biosample_xref": [
+      "SAMN16591374"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003766",
+    "name": "adult central nervous system, 48 h APF, Male rep 1, 10x library (Palmateer 2023)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003765"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4872333"
+    ],
+    "sra_xref": [
+      "SRX9395205"
+    ],
+    "biosample_xref": [
+      "SAMN16591377"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003768",
+    "name": "adult central nervous system, 48 h APF, Male rep 2, 10x library (Palmateer 2023)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00003767"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4872334"
+    ],
+    "sra_xref": [
+      "SRX9395206"
+    ],
+    "biosample_xref": [
+      "SAMN16591376"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "name": "Palmateer 2023 full data set clusters (male and female)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00003761",
+      "http://virtualflybrain.org/reports/VFBseq_00003763",
+      "http://virtualflybrain.org/reports/VFBseq_00003765",
+      "http://virtualflybrain.org/reports/VFBseq_00003767"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "name": "Palmateer 2023 male data set clusters",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00003765",
+      "http://virtualflybrain.org/reports/VFBseq_00003767"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "name": "Palmateer 2023 female data set clusters",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00003761",
+      "http://virtualflybrain.org/reports/VFBseq_00003763"
+    ]
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003799",
+    "name": "cluster 0 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 1164,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9530,
+    "filtered_gene_count": 740
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003800",
+    "name": "y_KCs cluster 1 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 909,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9336,
+    "filtered_gene_count": 1968
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003801",
+    "name": "Octopamine cluster 2 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 820,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9922,
+    "filtered_gene_count": 2068
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003802",
+    "name": "cluster 3 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 806,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10306,
+    "filtered_gene_count": 2305
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003803",
+    "name": "cluster 4 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 783,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 11969,
+    "filtered_gene_count": 4404
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003804",
+    "name": "cluster 5 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 769,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10064,
+    "filtered_gene_count": 2336
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003805",
+    "name": "cluster 6 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 746,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9559,
+    "filtered_gene_count": 1810
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003806",
+    "name": "cluster 7 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 694,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10408,
+    "filtered_gene_count": 2928
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003807",
+    "name": "VNC cluster 8 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 694,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 11360,
+    "filtered_gene_count": 3785
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003808",
+    "name": "Tachykinin cluster 9 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 637,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9992,
+    "filtered_gene_count": 2453
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003809",
+    "name": "cluster 10 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 621,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9430,
+    "filtered_gene_count": 1999
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003810",
+    "name": "VNC cluster 11 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 582,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 11138,
+    "filtered_gene_count": 4009
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003811",
+    "name": "cluster 12 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 579,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9734,
+    "filtered_gene_count": 2596
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003812",
+    "name": "cluster 13 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 529,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9216,
+    "filtered_gene_count": 1917
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003813",
+    "name": "Octopamine cluster 14 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 528,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9289,
+    "filtered_gene_count": 2150
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003814",
+    "name": "cluster 15 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 478,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9100,
+    "filtered_gene_count": 1910
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003815",
+    "name": "cluster 16 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 455,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9545,
+    "filtered_gene_count": 2818
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003816",
+    "name": "cluster 17 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 453,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9470,
+    "filtered_gene_count": 2496
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003817",
+    "name": "cluster 18 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 431,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8862,
+    "filtered_gene_count": 1766
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003818",
+    "name": "cluster 19 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 397,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9191,
+    "filtered_gene_count": 2059
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003819",
+    "name": "cluster 20 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 383,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10006,
+    "filtered_gene_count": 3086
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003820",
+    "name": "VNC, dsx cluster 21 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 363,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047347",
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10610,
+    "filtered_gene_count": 3938
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003821",
+    "name": "cluster 22 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 346,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10001,
+    "filtered_gene_count": 3329
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003822",
+    "name": "cluster 23 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 322,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10012,
+    "filtered_gene_count": 3287
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003823",
+    "name": "cluster 24 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 320,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9889,
+    "filtered_gene_count": 3389
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003824",
+    "name": "cluster 25 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 312,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9673,
+    "filtered_gene_count": 3562
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003825",
+    "name": "cluster 26 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 310,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9228,
+    "filtered_gene_count": 2936
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003826",
+    "name": "VNC cluster 27 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 296,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10053,
+    "filtered_gene_count": 3515
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003827",
+    "name": "cluster 28 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 293,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10045,
+    "filtered_gene_count": 3780
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003828",
+    "name": "cluster 29 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 280,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10014,
+    "filtered_gene_count": 3613
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003829",
+    "name": "cluster 30 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 253,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8440,
+    "filtered_gene_count": 2290
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003830",
+    "name": "cluster 31 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 249,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9906,
+    "filtered_gene_count": 3785
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003831",
+    "name": "cluster 32 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 247,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7848,
+    "filtered_gene_count": 1395
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003832",
+    "name": "y_KCs cluster 33 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 238,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9629,
+    "filtered_gene_count": 2820
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003833",
+    "name": "cluster 34 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 233,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9565,
+    "filtered_gene_count": 3835
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003834",
+    "name": "cluster 35 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 232,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9937,
+    "filtered_gene_count": 3988
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003835",
+    "name": "Ilp7 cluster 36 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 231,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9557,
+    "filtered_gene_count": 3476
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003836",
+    "name": "y_KCs cluster 37 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 224,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7628,
+    "filtered_gene_count": 1901
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003837",
+    "name": "cluster 38 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 217,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7720,
+    "filtered_gene_count": 1469
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003838",
+    "name": "Octopamine cluster 39 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 212,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9110,
+    "filtered_gene_count": 3678
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003839",
+    "name": "Tachykinin cluster 40 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 210,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9431,
+    "filtered_gene_count": 3636
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003840",
+    "name": "cluster 41 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 206,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9469,
+    "filtered_gene_count": 3954
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003841",
+    "name": "cluster 42 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 206,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9304,
+    "filtered_gene_count": 3287
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003842",
+    "name": "Tachykinin cluster 43 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 198,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9715,
+    "filtered_gene_count": 3835
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003843",
+    "name": "cluster 44 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 194,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9128,
+    "filtered_gene_count": 3574
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003844",
+    "name": "cluster 45 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 177,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9182,
+    "filtered_gene_count": 3760
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003845",
+    "name": "cluster 46 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 170,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9082,
+    "filtered_gene_count": 3471
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003846",
+    "name": "dsx cluster 47 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 161,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047347",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9173,
+    "filtered_gene_count": 3752
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003847",
+    "name": "ab_KCs cluster 48 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 161,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7721,
+    "filtered_gene_count": 2211
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003848",
+    "name": "Tachykinin cluster 49 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 156,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8987,
+    "filtered_gene_count": 3438
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003849",
+    "name": "ab_KCs cluster 50 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 155,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9223,
+    "filtered_gene_count": 3582
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003850",
+    "name": "Tyramine, mushroom body KCs cluster 51 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 154,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8447,
+    "filtered_gene_count": 3035
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003851",
+    "name": "cluster 52 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 150,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7854,
+    "filtered_gene_count": 2208
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003852",
+    "name": "cluster 53 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 144,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7772,
+    "filtered_gene_count": 2210
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003853",
+    "name": "Octopamine cluster 54 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 142,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9011,
+    "filtered_gene_count": 4169
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003854",
+    "name": "Tachykinin cluster 55 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 138,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9089,
+    "filtered_gene_count": 3903
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003855",
+    "name": "cluster 56 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 138,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9186,
+    "filtered_gene_count": 4122
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003856",
+    "name": "VNC cluster 57 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 137,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9070,
+    "filtered_gene_count": 3770
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003857",
+    "name": "Dopamine cluster 58 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 131,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8206,
+    "filtered_gene_count": 2760
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003858",
+    "name": "Octopamine cluster 59 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 131,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8701,
+    "filtered_gene_count": 3482
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003859",
+    "name": "cluster 60 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 124,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8627,
+    "filtered_gene_count": 3595
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003860",
+    "name": "cluster 61 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 121,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8476,
+    "filtered_gene_count": 3860
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003861",
+    "name": "Ilp7 cluster 62 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 117,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8610,
+    "filtered_gene_count": 3810
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003862",
+    "name": "Tachykinin cluster 63 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 110,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8765,
+    "filtered_gene_count": 3995
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003863",
+    "name": "Camta cluster 64 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 104,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8313,
+    "filtered_gene_count": 3689
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003864",
+    "name": "cluster 65 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 103,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7560,
+    "filtered_gene_count": 2387
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003865",
+    "name": "VNC cluster 66 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 100,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8599,
+    "filtered_gene_count": 3633
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003866",
+    "name": "VNC cluster 67 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 98,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8323,
+    "filtered_gene_count": 3207
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003867",
+    "name": "dsx cluster 68 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 95,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047347",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8388,
+    "filtered_gene_count": 3580
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003868",
+    "name": "cluster 69 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 93,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7515,
+    "filtered_gene_count": 2515
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003869",
+    "name": "ab_KCs cluster 70 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 92,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8349,
+    "filtered_gene_count": 3561
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003870",
+    "name": "cluster 71 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 92,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8431,
+    "filtered_gene_count": 4109
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003871",
+    "name": "cluster 72 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 88,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8043,
+    "filtered_gene_count": 3187
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003872",
+    "name": "Serotonin and Octopamine, ab_KCs cluster 73 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8615,
+    "filtered_gene_count": 3937
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003873",
+    "name": "Dopamine cluster 74 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7911,
+    "filtered_gene_count": 2853
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003874",
+    "name": "ab_KCs cluster 75 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 86,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8036,
+    "filtered_gene_count": 3249
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003875",
+    "name": "cluster 76 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 84,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8227,
+    "filtered_gene_count": 3900
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003876",
+    "name": "cluster 77 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 83,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7963,
+    "filtered_gene_count": 3107
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003877",
+    "name": "cluster 78 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 83,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6896,
+    "filtered_gene_count": 961
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003878",
+    "name": "cluster 79 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 80,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7329,
+    "filtered_gene_count": 2607
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003879",
+    "name": "VNC cluster 80 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 80,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8010,
+    "filtered_gene_count": 3304
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003880",
+    "name": "ab_KCs cluster 81 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 79,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7969,
+    "filtered_gene_count": 3344
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003881",
+    "name": "cluster 82 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8034,
+    "filtered_gene_count": 3775
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003882",
+    "name": "cluster 83 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 75,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8123,
+    "filtered_gene_count": 3562
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003883",
+    "name": "cluster 84 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 72,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8076,
+    "filtered_gene_count": 3630
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003884",
+    "name": "cluster 85 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 71,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7937,
+    "filtered_gene_count": 3380
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003885",
+    "name": "cluster 86 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 69,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7943,
+    "filtered_gene_count": 3300
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003886",
+    "name": "cluster 87 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 68,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6106,
+    "filtered_gene_count": 1407
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003887",
+    "name": "Tachykinin cluster 88 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 68,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7811,
+    "filtered_gene_count": 3291
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003888",
+    "name": "NPF cluster 89 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 61,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048113",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7650,
+    "filtered_gene_count": 3329
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003889",
+    "name": "cluster 90 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 58,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7627,
+    "filtered_gene_count": 3773
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003890",
+    "name": "cluster 91 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 54,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8048,
+    "filtered_gene_count": 3848
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003891",
+    "name": "Lgr3 Median Bundle cluster 92 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 54,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7670,
+    "filtered_gene_count": 3876
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003892",
+    "name": "Serotonin and Octopamine cluster 93 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 54,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049526",
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7423,
+    "filtered_gene_count": 3073
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003893",
+    "name": "Lgr3 Median Bundle cluster 94 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 53,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7704,
+    "filtered_gene_count": 3701
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003894",
+    "name": "cluster 95 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 51,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7814,
+    "filtered_gene_count": 3916
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003895",
+    "name": "ab_KCs cluster 96 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 51,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7804,
+    "filtered_gene_count": 3912
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003896",
+    "name": "cluster 97 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 49,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7219,
+    "filtered_gene_count": 3303
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003897",
+    "name": "Tachykinin cluster 98 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 49,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7188,
+    "filtered_gene_count": 3232
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003898",
+    "name": "Camta cluster 99 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6669,
+    "filtered_gene_count": 2734
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003899",
+    "name": "cluster 100 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7509,
+    "filtered_gene_count": 3271
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003900",
+    "name": "cluster 101 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 46,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7455,
+    "filtered_gene_count": 3582
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003901",
+    "name": "Tachykinin cluster 102 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 46,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8118,
+    "filtered_gene_count": 4381
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003902",
+    "name": "VNC cluster 103 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 43,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6925,
+    "filtered_gene_count": 2972
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003903",
+    "name": "cluster 104 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 43,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6119,
+    "filtered_gene_count": 2140
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003904",
+    "name": "cluster 105 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 42,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7538,
+    "filtered_gene_count": 3909
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003905",
+    "name": "cluster 106 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 42,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7425,
+    "filtered_gene_count": 3481
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003906",
+    "name": "cluster 107 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 30,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6732,
+    "filtered_gene_count": 2958
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003907",
+    "name": "VNC cluster 108 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 26,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7057,
+    "filtered_gene_count": 3665
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003908",
+    "name": "Circadian cluster 109 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 25,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6773,
+    "filtered_gene_count": 3543
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003909",
+    "name": "Circadian cluster 110 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 23,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7187,
+    "filtered_gene_count": 4207
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003910",
+    "name": "Octopamine, ab_KCs cluster 111 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 22,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6915,
+    "filtered_gene_count": 4129
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003911",
+    "name": "cluster 112 (Palmateer 2023 full data set clusters (male and female)) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003769",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 19,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6566,
+    "filtered_gene_count": 3790
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003912",
+    "name": "cluster 0 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 409,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7921,
+    "filtered_gene_count": 651
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003913",
+    "name": "VNC cluster 1 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 314,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10245,
+    "filtered_gene_count": 4144
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003914",
+    "name": "cluster 2 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 311,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9074,
+    "filtered_gene_count": 2664
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003915",
+    "name": "cluster 3 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 250,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7120,
+    "filtered_gene_count": 917
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003916",
+    "name": "Octopamine cluster 4 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 224,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8309,
+    "filtered_gene_count": 2268
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003917",
+    "name": "cluster 5 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 221,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8826,
+    "filtered_gene_count": 2240
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003918",
+    "name": "Tachykinin cluster 6 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 214,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8598,
+    "filtered_gene_count": 2484
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003919",
+    "name": "cluster 7 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 203,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8659,
+    "filtered_gene_count": 2776
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003920",
+    "name": "cluster 8 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 202,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8080,
+    "filtered_gene_count": 1776
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003921",
+    "name": "cluster 9 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 196,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7761,
+    "filtered_gene_count": 2346
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003922",
+    "name": "ab_KCs cluster 10 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 196,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9686,
+    "filtered_gene_count": 3984
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003923",
+    "name": "cluster 11 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 190,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7738,
+    "filtered_gene_count": 1641
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003924",
+    "name": "cluster 12 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 187,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8316,
+    "filtered_gene_count": 2383
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003925",
+    "name": "Octopamine cluster 13 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 172,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7339,
+    "filtered_gene_count": 1939
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003926",
+    "name": "Ellipsoid_Body cluster 14 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 168,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003649",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8946,
+    "filtered_gene_count": 3556
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003927",
+    "name": "VNC cluster 15 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 153,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8986,
+    "filtered_gene_count": 3613
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003928",
+    "name": "Octopamine cluster 16 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 150,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7906,
+    "filtered_gene_count": 1988
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003929",
+    "name": "cluster 17 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 143,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8993,
+    "filtered_gene_count": 3999
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003930",
+    "name": "VNC cluster 18 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 143,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9141,
+    "filtered_gene_count": 3865
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003931",
+    "name": "cluster 19 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 138,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8997,
+    "filtered_gene_count": 3900
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003932",
+    "name": "cluster 20 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 133,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8705,
+    "filtered_gene_count": 3366
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003933",
+    "name": "cluster 21 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 128,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7582,
+    "filtered_gene_count": 1951
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003934",
+    "name": "cluster 22 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 121,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6640,
+    "filtered_gene_count": 816
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003935",
+    "name": "cluster 23 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 120,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8158,
+    "filtered_gene_count": 2515
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003936",
+    "name": "cluster 24 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 115,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8686,
+    "filtered_gene_count": 3597
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003937",
+    "name": "cluster 25 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 115,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7112,
+    "filtered_gene_count": 1525
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003938",
+    "name": "cluster 26 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 113,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6752,
+    "filtered_gene_count": 1317
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003939",
+    "name": "y_KCs cluster 27 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 113,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6731,
+    "filtered_gene_count": 1802
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003940",
+    "name": "VNC cluster 28 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 111,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8820,
+    "filtered_gene_count": 3744
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003941",
+    "name": "cluster 29 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 110,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7244,
+    "filtered_gene_count": 1995
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003942",
+    "name": "cluster 30 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 106,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8526,
+    "filtered_gene_count": 3640
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003943",
+    "name": "y_KCs cluster 31 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 105,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6765,
+    "filtered_gene_count": 1853
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003944",
+    "name": "ab_KCs cluster 32 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 100,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8544,
+    "filtered_gene_count": 3513
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003945",
+    "name": "cluster 33 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 98,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7948,
+    "filtered_gene_count": 3419
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003946",
+    "name": "cluster 34 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 98,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8412,
+    "filtered_gene_count": 3629
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003947",
+    "name": "cluster 35 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 93,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8367,
+    "filtered_gene_count": 3835
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003948",
+    "name": "VNC cluster 36 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 89,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8491,
+    "filtered_gene_count": 3924
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003949",
+    "name": "Ilp7 cluster 37 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 88,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8171,
+    "filtered_gene_count": 3503
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003950",
+    "name": "cluster 38 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8302,
+    "filtered_gene_count": 3588
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003951",
+    "name": "cluster 39 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 85,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8040,
+    "filtered_gene_count": 3232
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003952",
+    "name": "Tachykinin cluster 40 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 80,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8346,
+    "filtered_gene_count": 3536
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003953",
+    "name": "cluster 41 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7627,
+    "filtered_gene_count": 2838
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003954",
+    "name": "cluster 42 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8688,
+    "filtered_gene_count": 4266
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003955",
+    "name": "cluster 43 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 74,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8142,
+    "filtered_gene_count": 3647
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003956",
+    "name": "cluster 44 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 73,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6489,
+    "filtered_gene_count": 2088
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003957",
+    "name": "cluster 45 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 72,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8150,
+    "filtered_gene_count": 3799
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003958",
+    "name": "cluster 46 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 72,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7440,
+    "filtered_gene_count": 2810
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003959",
+    "name": "NPF cluster 47 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 70,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048113",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7988,
+    "filtered_gene_count": 3593
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003960",
+    "name": "cluster 48 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 68,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6603,
+    "filtered_gene_count": 1838
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003961",
+    "name": "Tachykinin cluster 49 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 67,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7960,
+    "filtered_gene_count": 3409
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003962",
+    "name": "cluster 50 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 62,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7812,
+    "filtered_gene_count": 3374
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003963",
+    "name": "cluster 51 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 60,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7614,
+    "filtered_gene_count": 2463
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003964",
+    "name": "cluster 52 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 59,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7802,
+    "filtered_gene_count": 3700
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003965",
+    "name": "Tachykinin cluster 53 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 58,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7858,
+    "filtered_gene_count": 3804
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003966",
+    "name": "Tachykinin cluster 54 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 54,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7485,
+    "filtered_gene_count": 3133
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003967",
+    "name": "Ilp7 cluster 55 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 53,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7905,
+    "filtered_gene_count": 3984
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003968",
+    "name": "Dopamine cluster 56 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 52,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7591,
+    "filtered_gene_count": 3480
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003969",
+    "name": "cluster 57 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 51,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7875,
+    "filtered_gene_count": 3929
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003970",
+    "name": "NPF cluster 58 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 50,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00048113",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7471,
+    "filtered_gene_count": 3438
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003971",
+    "name": "ab_KCs cluster 59 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7304,
+    "filtered_gene_count": 3316
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003972",
+    "name": "cluster 60 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 39,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5362,
+    "filtered_gene_count": 1388
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003973",
+    "name": "Octopamine cluster 61 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 38,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7532,
+    "filtered_gene_count": 4248
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003974",
+    "name": "Octopamine cluster 62 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6911,
+    "filtered_gene_count": 3711
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003975",
+    "name": "Octopamine cluster 63 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6903,
+    "filtered_gene_count": 3325
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003976",
+    "name": "cluster 64 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 31,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5821,
+    "filtered_gene_count": 2157
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003977",
+    "name": "VNC cluster 65 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 27,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6951,
+    "filtered_gene_count": 3834
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003978",
+    "name": "Serotonin and Octopamine cluster 66 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 27,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049526",
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6544,
+    "filtered_gene_count": 2749
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003979",
+    "name": "y_KCs, Dopamine cluster 67 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6816,
+    "filtered_gene_count": 3726
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003980",
+    "name": "cluster 68 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7154,
+    "filtered_gene_count": 4254
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003981",
+    "name": "Circadian cluster 69 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 23,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6572,
+    "filtered_gene_count": 3615
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003982",
+    "name": "cluster 70 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 22,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6397,
+    "filtered_gene_count": 3548
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003983",
+    "name": "cluster 71 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 20,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6141,
+    "filtered_gene_count": 2728
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003984",
+    "name": "cluster 72 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 18,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6058,
+    "filtered_gene_count": 3018
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003985",
+    "name": "VNC cluster 73 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 16,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6390,
+    "filtered_gene_count": 3773
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003986",
+    "name": "cluster 74 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 3111,
+    "filtered_gene_count": 508
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003987",
+    "name": "cluster 75 (Palmateer 2023 male data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003770",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 11,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5226,
+    "filtered_gene_count": 2433
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003988",
+    "name": "cluster 0 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 1064,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 12390,
+    "filtered_gene_count": 4393
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003989",
+    "name": "Octopamine cluster 1 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 803,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9902,
+    "filtered_gene_count": 2084
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003990",
+    "name": "cluster 2 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 752,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10028,
+    "filtered_gene_count": 2349
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003991",
+    "name": "ab_KCs cluster 3 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 746,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9688,
+    "filtered_gene_count": 1910
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003992",
+    "name": "y_KCs cluster 4 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 687,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8983,
+    "filtered_gene_count": 1983
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003993",
+    "name": "VNC cluster 5 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 557,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 11079,
+    "filtered_gene_count": 3672
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003994",
+    "name": "cluster 6 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 553,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9279,
+    "filtered_gene_count": 2031
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003995",
+    "name": "cluster 7 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 498,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9050,
+    "filtered_gene_count": 814
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003996",
+    "name": "cluster 8 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 486,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9508,
+    "filtered_gene_count": 2318
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003997",
+    "name": "cluster 9 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 484,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9964,
+    "filtered_gene_count": 3009
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003998",
+    "name": "cluster 10 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 450,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8877,
+    "filtered_gene_count": 1835
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003999",
+    "name": "cluster 11 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 439,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9467,
+    "filtered_gene_count": 2844
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004000",
+    "name": "cluster 12 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 438,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8982,
+    "filtered_gene_count": 1915
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004001",
+    "name": "cluster 13 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 421,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9388,
+    "filtered_gene_count": 2416
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004002",
+    "name": "cluster 14 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 413,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10705,
+    "filtered_gene_count": 3697
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004003",
+    "name": "cluster 15 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 350,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 10613,
+    "filtered_gene_count": 3891
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004004",
+    "name": "cluster 16 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 348,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9386,
+    "filtered_gene_count": 2640
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004005",
+    "name": "cluster 17 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 335,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9840,
+    "filtered_gene_count": 2937
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004006",
+    "name": "cluster 18 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 260,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8659,
+    "filtered_gene_count": 2538
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004007",
+    "name": "Ilp7 cluster 19 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 256,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9729,
+    "filtered_gene_count": 3645
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004008",
+    "name": "cluster 20 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 236,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8876,
+    "filtered_gene_count": 2968
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004009",
+    "name": "VNC cluster 21 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 235,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9639,
+    "filtered_gene_count": 3572
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004010",
+    "name": "Ellipsoid_Body cluster 22 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 227,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003649",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9354,
+    "filtered_gene_count": 3282
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004011",
+    "name": "cluster 23 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 224,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9568,
+    "filtered_gene_count": 3763
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004012",
+    "name": "cluster 24 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 221,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8299,
+    "filtered_gene_count": 2303
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004013",
+    "name": "cluster 25 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 214,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9267,
+    "filtered_gene_count": 3630
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004014",
+    "name": "Dopamine cluster 26 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 205,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8894,
+    "filtered_gene_count": 2805
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004015",
+    "name": "y_KCs cluster 27 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 190,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7423,
+    "filtered_gene_count": 1850
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004016",
+    "name": "cluster 28 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 184,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9393,
+    "filtered_gene_count": 3684
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004017",
+    "name": "y_KCs cluster 29 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 178,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9245,
+    "filtered_gene_count": 2865
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004018",
+    "name": "Octopamine cluster 30 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 177,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8937,
+    "filtered_gene_count": 3729
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004019",
+    "name": "Octopamine, ab_KCs cluster 31 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 174,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8940,
+    "filtered_gene_count": 3188
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004020",
+    "name": "cluster 32 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 173,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8825,
+    "filtered_gene_count": 3215
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004021",
+    "name": "cluster 33 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 165,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9112,
+    "filtered_gene_count": 3481
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004022",
+    "name": "Octopamine cluster 34 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 164,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9008,
+    "filtered_gene_count": 3269
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004023",
+    "name": "Octopamine cluster 35 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 163,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9182,
+    "filtered_gene_count": 3957
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004024",
+    "name": "cluster 36 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 163,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9098,
+    "filtered_gene_count": 3861
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004025",
+    "name": "ab_KCs cluster 37 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 156,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7694,
+    "filtered_gene_count": 2221
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004026",
+    "name": "VNC cluster 38 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 154,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8891,
+    "filtered_gene_count": 3232
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004027",
+    "name": "Tachykinin cluster 39 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 144,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8917,
+    "filtered_gene_count": 3731
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004028",
+    "name": "cluster 40 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 143,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7801,
+    "filtered_gene_count": 2207
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004029",
+    "name": "cluster 41 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 133,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7102,
+    "filtered_gene_count": 1494
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004030",
+    "name": "Tachykinin cluster 42 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 126,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8671,
+    "filtered_gene_count": 3509
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004031",
+    "name": "VNC cluster 43 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 126,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8516,
+    "filtered_gene_count": 3215
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004032",
+    "name": "cluster 44 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 125,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 9039,
+    "filtered_gene_count": 4093
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004033",
+    "name": "Octopamine cluster 45 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 124,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8634,
+    "filtered_gene_count": 3529
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004034",
+    "name": "cluster 46 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 121,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7656,
+    "filtered_gene_count": 2269
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004035",
+    "name": "Ilp7 cluster 47 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 119,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047231",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8366,
+    "filtered_gene_count": 2817
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004036",
+    "name": "cluster 48 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 108,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6662,
+    "filtered_gene_count": 1317
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004037",
+    "name": "cluster 49 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 103,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8397,
+    "filtered_gene_count": 3380
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004038",
+    "name": "Tachykinin cluster 50 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 101,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8760,
+    "filtered_gene_count": 3851
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004039",
+    "name": "cluster 51 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 99,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8397,
+    "filtered_gene_count": 3586
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004040",
+    "name": "cluster 52 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 94,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8274,
+    "filtered_gene_count": 3576
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004041",
+    "name": "Tachykinin cluster 53 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 93,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8455,
+    "filtered_gene_count": 4011
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004042",
+    "name": "cluster 54 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 92,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7498,
+    "filtered_gene_count": 2480
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004043",
+    "name": "VNC cluster 55 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8123,
+    "filtered_gene_count": 3244
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004044",
+    "name": "cluster 56 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 86,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8303,
+    "filtered_gene_count": 3751
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004045",
+    "name": "cluster 57 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 79,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7998,
+    "filtered_gene_count": 3534
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004046",
+    "name": "cluster 58 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 78,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8302,
+    "filtered_gene_count": 4137
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004047",
+    "name": "cluster 59 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7131,
+    "filtered_gene_count": 2215
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004048",
+    "name": "cluster 60 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7302,
+    "filtered_gene_count": 2670
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004049",
+    "name": "cluster 61 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 73,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7141,
+    "filtered_gene_count": 1698
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004050",
+    "name": "ab_KCs cluster 62 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 67,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7824,
+    "filtered_gene_count": 3417
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004051",
+    "name": "Tachykinin cluster 63 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 66,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110061",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7774,
+    "filtered_gene_count": 3241
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004052",
+    "name": "Dopamine cluster 64 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 60,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7622,
+    "filtered_gene_count": 3309
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004053",
+    "name": "cluster 65 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 59,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5931,
+    "filtered_gene_count": 1476
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004054",
+    "name": "cluster 66 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 56,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 8052,
+    "filtered_gene_count": 3684
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004055",
+    "name": "cluster 67 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 56,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7512,
+    "filtered_gene_count": 3683
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004056",
+    "name": "cluster 68 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 55,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7862,
+    "filtered_gene_count": 3602
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004057",
+    "name": "cluster 69 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 52,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7526,
+    "filtered_gene_count": 4145
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004058",
+    "name": "Serotonin and Octopamine cluster 70 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 51,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049526",
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7632,
+    "filtered_gene_count": 3788
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004059",
+    "name": "cluster 71 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 50,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7625,
+    "filtered_gene_count": 3529
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004060",
+    "name": "cluster 72 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 50,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7786,
+    "filtered_gene_count": 3856
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004061",
+    "name": "Ellipsoid_Body cluster 73 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 49,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003649",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7219,
+    "filtered_gene_count": 3303
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004062",
+    "name": "cluster 74 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 49,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6674,
+    "filtered_gene_count": 2741
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004063",
+    "name": "cluster 75 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 47,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7318,
+    "filtered_gene_count": 3351
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004064",
+    "name": "cluster 76 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 46,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7585,
+    "filtered_gene_count": 3645
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004065",
+    "name": "Octopamine cluster 77 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 45,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7503,
+    "filtered_gene_count": 3369
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004066",
+    "name": "ab_KCs cluster 78 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 43,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7673,
+    "filtered_gene_count": 4004
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004067",
+    "name": "cluster 79 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 42,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6101,
+    "filtered_gene_count": 2101
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004068",
+    "name": "cluster 80 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 42,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7129,
+    "filtered_gene_count": 3183
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004069",
+    "name": "Lgr3 Median Bundle cluster 81 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 36,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7411,
+    "filtered_gene_count": 4179
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004070",
+    "name": "cluster 82 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6670,
+    "filtered_gene_count": 3135
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004071",
+    "name": "Tyramine and Octopamine cluster 83 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204",
+      "FBbt:00058203",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7008,
+    "filtered_gene_count": 3340
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004072",
+    "name": "ab_KCs cluster 84 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 31,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 5536,
+    "filtered_gene_count": 2046
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004073",
+    "name": "Lgr3 Median Bundle, ab_KCs cluster 85 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 31,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 7399,
+    "filtered_gene_count": 3766
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004074",
+    "name": "VNC cluster 86 (Palmateer 2023 female data set clusters) (Palmateer 2023)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003771",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003760",
+    "cell_number": 30,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00059289",
+      "FBbt:00016687"
+    ],
+    "total_gene_count": 6732,
+    "filtered_gene_count": 2958
+  }
+]
