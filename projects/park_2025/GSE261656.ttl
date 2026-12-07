@@ -1,0 +1,2300 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix GENO: <http://purl.obolibrary.org/obo/GENO_> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00004075 a FBcv:0009003 ;
+    rdfs:label "T neuron T2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 618 ;
+    neo_custom:filtered_gene_count 690 ;
+    neo_custom:total_gene_count 8060 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003728 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004076 a FBcv:0009003 ;
+    rdfs:label "T neuron T2a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 860 ;
+    neo_custom:filtered_gene_count 731 ;
+    neo_custom:total_gene_count 8994 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003729 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004077 a FBcv:0009003 ;
+    rdfs:label "T neuron T3 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 708 ;
+    neo_custom:filtered_gene_count 572 ;
+    neo_custom:total_gene_count 8229 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003730 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004078 a FBcv:0009003 ;
+    rdfs:label "T neuron T4/T5 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2476 ;
+    neo_custom:filtered_gene_count 595 ;
+    neo_custom:total_gene_count 10068 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003726 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004079 a FBcv:0009003 ;
+    rdfs:label "adult brain cell body glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2121 ;
+    neo_custom:filtered_gene_count 1299 ;
+    neo_custom:total_gene_count 10633 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100501 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004080 a FBcv:0009003 ;
+    rdfs:label "adult brain perineurial glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2209 ;
+    neo_custom:filtered_gene_count 680 ;
+    neo_custom:total_gene_count 10955 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100506 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004081 a FBcv:0009003 ;
+    rdfs:label "adult fat body_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1862 ;
+    neo_custom:filtered_gene_count 1082 ;
+    neo_custom:total_gene_count 11247 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049949 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004082 a FBcv:0009003 ;
+    rdfs:label "adult lamina epithelial/marginal glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1224 ;
+    neo_custom:filtered_gene_count 682 ;
+    neo_custom:total_gene_count 9658 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058264 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004083 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 538 ;
+    neo_custom:filtered_gene_count 1057 ;
+    neo_custom:total_gene_count 9826 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00007386 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004084 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Gr21a, Gr63a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 79 ;
+    neo_custom:filtered_gene_count 986 ;
+    neo_custom:total_gene_count 5586 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067064 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004085 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Gr39a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 65 ;
+    neo_custom:filtered_gene_count 1167 ;
+    neo_custom:total_gene_count 6097 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00007386 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004086 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Ir41a, Ir76b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 12 ;
+    neo_custom:filtered_gene_count 932 ;
+    neo_custom:total_gene_count 2905 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110015 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004087 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Ir56a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 14 ;
+    neo_custom:filtered_gene_count 701 ;
+    neo_custom:total_gene_count 2408 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00007386 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004088 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Ir75d cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 26 ;
+    neo_custom:filtered_gene_count 622 ;
+    neo_custom:total_gene_count 3517 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00047054 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004089 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Ir92a, Ir84a, Ir31a, Ir76a, Ir76b, Ir8a, Or35a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 723 ;
+    neo_custom:total_gene_count 5255 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049980 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004090 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or13a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 27 ;
+    neo_custom:filtered_gene_count 990 ;
+    neo_custom:total_gene_count 3953 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067016 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004091 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or22a/b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 47 ;
+    neo_custom:filtered_gene_count 1033 ;
+    neo_custom:total_gene_count 4884 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067025 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004092 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or23a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 19 ;
+    neo_custom:filtered_gene_count 930 ;
+    neo_custom:total_gene_count 3298 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067033 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004093 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or33a, Or56a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 774 ;
+    neo_custom:total_gene_count 3931 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067063 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004094 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or42a, Or71a, Or85e cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 177 ;
+    neo_custom:filtered_gene_count 1063 ;
+    neo_custom:total_gene_count 6925 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00007353 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004095 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or42b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 71 ;
+    neo_custom:filtered_gene_count 1161 ;
+    neo_custom:total_gene_count 5604 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067046 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004096 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or43a, Or2a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 51 ;
+    neo_custom:filtered_gene_count 853 ;
+    neo_custom:total_gene_count 4751 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049979 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004097 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or43b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 43 ;
+    neo_custom:filtered_gene_count 943 ;
+    neo_custom:total_gene_count 4416 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067050 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004098 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or46a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 40 ;
+    neo_custom:filtered_gene_count 1004 ;
+    neo_custom:total_gene_count 4424 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067052 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004099 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or47a, Or85f cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 57 ;
+    neo_custom:filtered_gene_count 787 ;
+    neo_custom:total_gene_count 4884 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049977 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004100 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or47b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 1070 ;
+    neo_custom:total_gene_count 5536 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067056 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004101 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or49b, Or67b, Or69a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 940 ;
+    neo_custom:total_gene_count 6022 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049977 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004102 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or59b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 1201 ;
+    neo_custom:total_gene_count 4303 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067003 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004103 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or65a/b/c cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 54 ;
+    neo_custom:filtered_gene_count 816 ;
+    neo_custom:total_gene_count 4998 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067011 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004104 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or67a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 23 ;
+    neo_custom:filtered_gene_count 847 ;
+    neo_custom:total_gene_count 3404 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067020 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004105 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or67c cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 19 ;
+    neo_custom:filtered_gene_count 949 ;
+    neo_custom:total_gene_count 3078 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067027 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004106 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or67d cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 978 ;
+    neo_custom:total_gene_count 5844 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067031 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004107 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or7a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 39 ;
+    neo_custom:filtered_gene_count 977 ;
+    neo_custom:total_gene_count 4188 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067005 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004108 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or82a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 41 ;
+    neo_custom:filtered_gene_count 931 ;
+    neo_custom:total_gene_count 4346 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067044 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004109 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or83c cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 1019 ;
+    neo_custom:total_gene_count 3933 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067047 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004110 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or85a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 40 ;
+    neo_custom:filtered_gene_count 859 ;
+    neo_custom:total_gene_count 4366 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067049 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004111 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or88a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 76 ;
+    neo_custom:filtered_gene_count 838 ;
+    neo_custom:total_gene_count 5476 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067057 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004112 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or92a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 96 ;
+    neo_custom:filtered_gene_count 1087 ;
+    neo_custom:total_gene_count 5822 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067059 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004113 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or98a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 78 ;
+    neo_custom:filtered_gene_count 884 ;
+    neo_custom:total_gene_count 5552 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067062 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004114 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron Or9a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 35 ;
+    neo_custom:filtered_gene_count 844 ;
+    neo_custom:total_gene_count 4108 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00067009 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004115 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron acid-sensing Ir64a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 1125 ;
+    neo_custom:total_gene_count 4897 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110019 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004116 a FBcv:0009003 ;
+    rdfs:label "adult olfactory receptor neuron acid-sensing, Ir75a/b/c cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 49 ;
+    neo_custom:filtered_gene_count 1093 ;
+    neo_custom:total_gene_count 4806 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049980 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004117 a FBcv:0009003 ;
+    rdfs:label "adult optic chiasma glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 804 ;
+    neo_custom:filtered_gene_count 681 ;
+    neo_custom:total_gene_count 9401 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100525 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004118 a FBcv:0009003 ;
+    rdfs:label "adult reticular neuropil associated glial cell_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1110 ;
+    neo_custom:filtered_gene_count 657 ;
+    neo_custom:total_gene_count 10296 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00047841 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004119 a FBcv:0009003 ;
+    rdfs:label "adult tracheal cell_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2921 ;
+    neo_custom:filtered_gene_count 710 ;
+    neo_custom:total_gene_count 11498 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00005040 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004120 a FBcv:0009003 ;
+    rdfs:label "alpha'/beta' Kenyon cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 469 ;
+    neo_custom:filtered_gene_count 781 ;
+    neo_custom:total_gene_count 8175 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049834 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004121 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1539 ;
+    neo_custom:filtered_gene_count 812 ;
+    neo_custom:total_gene_count 9968 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004122 a FBcv:0009003 ;
+    rdfs:label "auditory sensory neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 618 ;
+    neo_custom:filtered_gene_count 1085 ;
+    neo_custom:total_gene_count 9863 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00007684 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004123 a FBcv:0009003 ;
+    rdfs:label "centrifugal neuron C2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 711 ;
+    neo_custom:filtered_gene_count 651 ;
+    neo_custom:total_gene_count 8619 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003743 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004124 a FBcv:0009003 ;
+    rdfs:label "centrifugal neuron C3 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 741 ;
+    neo_custom:filtered_gene_count 692 ;
+    neo_custom:total_gene_count 8621 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003744 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004125 a FBcv:0009003 ;
+    rdfs:label "columnar neuron T1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1534 ;
+    neo_custom:filtered_gene_count 803 ;
+    neo_custom:total_gene_count 10118 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003727 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004126 a FBcv:0009003 ;
+    rdfs:label "cone cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 11199 ;
+    neo_custom:filtered_gene_count 705 ;
+    neo_custom:total_gene_count 12699 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00004193 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004127 a FBcv:0009003 ;
+    rdfs:label "crystal cell_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 697 ;
+    neo_custom:total_gene_count 4676 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058146 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004128 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 67 ;
+    neo_custom:filtered_gene_count 929 ;
+    neo_custom:total_gene_count 5284 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003768 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004129 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm10 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 325 ;
+    neo_custom:filtered_gene_count 667 ;
+    neo_custom:total_gene_count 7531 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110135 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004130 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm11 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 716 ;
+    neo_custom:total_gene_count 5318 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111272 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004131 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm12 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 714 ;
+    neo_custom:total_gene_count 5292 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111273 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004132 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 319 ;
+    neo_custom:filtered_gene_count 562 ;
+    neo_custom:total_gene_count 6851 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003769 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004133 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm3 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 430 ;
+    neo_custom:filtered_gene_count 533 ;
+    neo_custom:total_gene_count 6863 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003770 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004134 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 979 ;
+    neo_custom:total_gene_count 5955 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003771 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004135 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm8 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 514 ;
+    neo_custom:filtered_gene_count 717 ;
+    neo_custom:total_gene_count 8442 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00013774 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004136 a FBcv:0009003 ;
+    rdfs:label "distal medullary amacrine neuron Dm9 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 235 ;
+    neo_custom:filtered_gene_count 849 ;
+    neo_custom:total_gene_count 7341 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111271 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004137 a FBcv:0009003 ;
+    rdfs:label "dopaminergic PAM neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 197 ;
+    neo_custom:filtered_gene_count 895 ;
+    neo_custom:total_gene_count 7213 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004138 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2410 ;
+    neo_custom:filtered_gene_count 711 ;
+    neo_custom:total_gene_count 11003 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100504 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004139 a FBcv:0009003 ;
+    rdfs:label "epithelial cell_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 9046 ;
+    neo_custom:filtered_gene_count 765 ;
+    neo_custom:total_gene_count 12622 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058238 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004140 a FBcv:0009003 ;
+    rdfs:label "gamma Kenyon cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1638 ;
+    neo_custom:filtered_gene_count 886 ;
+    neo_custom:total_gene_count 9951 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049828 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004141 a FBcv:0009003 ;
+    rdfs:label "hemocyte_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1928 ;
+    neo_custom:filtered_gene_count 974 ;
+    neo_custom:total_gene_count 11078 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058143 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004142 a FBcv:0009003 ;
+    rdfs:label "lamina intrinsic neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 559 ;
+    neo_custom:filtered_gene_count 776 ;
+    neo_custom:total_gene_count 8326 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003746 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004143 a FBcv:0009003 ;
+    rdfs:label "lamina monopolar neuron L1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1047 ;
+    neo_custom:filtered_gene_count 755 ;
+    neo_custom:total_gene_count 9038 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003719 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004144 a FBcv:0009003 ;
+    rdfs:label "lamina monopolar neuron L2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1484 ;
+    neo_custom:filtered_gene_count 892 ;
+    neo_custom:total_gene_count 9878 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003720 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004145 a FBcv:0009003 ;
+    rdfs:label "lamina monopolar neuron L3 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 909 ;
+    neo_custom:filtered_gene_count 783 ;
+    neo_custom:total_gene_count 8946 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003721 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004146 a FBcv:0009003 ;
+    rdfs:label "lamina monopolar neuron L4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 708 ;
+    neo_custom:filtered_gene_count 644 ;
+    neo_custom:total_gene_count 8703 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003722 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004147 a FBcv:0009003 ;
+    rdfs:label "lamina monopolar neuron L5 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 618 ;
+    neo_custom:filtered_gene_count 635 ;
+    neo_custom:total_gene_count 7907 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003725 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004148 a FBcv:0009003 ;
+    rdfs:label "lamina wide-field 1 neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 256 ;
+    neo_custom:filtered_gene_count 810 ;
+    neo_custom:total_gene_count 7260 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003741 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004149 a FBcv:0009003 ;
+    rdfs:label "lamina wide-field 2 neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 256 ;
+    neo_custom:filtered_gene_count 832 ;
+    neo_custom:total_gene_count 7767 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110065 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004150 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC10a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 279 ;
+    neo_custom:filtered_gene_count 855 ;
+    neo_custom:total_gene_count 7250 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111747 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004151 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC10b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 111 ;
+    neo_custom:filtered_gene_count 901 ;
+    neo_custom:total_gene_count 6076 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111745 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004152 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC10d cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 233 ;
+    neo_custom:filtered_gene_count 894 ;
+    neo_custom:total_gene_count 7086 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111748 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004153 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC12 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 285 ;
+    neo_custom:filtered_gene_count 843 ;
+    neo_custom:total_gene_count 7276 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100484 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004154 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC14 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 181 ;
+    neo_custom:filtered_gene_count 788 ;
+    neo_custom:total_gene_count 6773 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00100486 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004155 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC16 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 370 ;
+    neo_custom:filtered_gene_count 866 ;
+    neo_custom:total_gene_count 7629 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111751 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004156 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC17 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 377 ;
+    neo_custom:filtered_gene_count 993 ;
+    neo_custom:total_gene_count 8061 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111752 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004157 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 162 ;
+    neo_custom:filtered_gene_count 1119 ;
+    neo_custom:total_gene_count 6716 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003874 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004158 a FBcv:0009003 ;
+    rdfs:label "lobula columnar neuron LC6 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 147 ;
+    neo_custom:filtered_gene_count 892 ;
+    neo_custom:total_gene_count 6524 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003876 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004159 a FBcv:0009003 ;
+    rdfs:label "lobula plate columnar LPC1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 122 ;
+    neo_custom:filtered_gene_count 876 ;
+    neo_custom:total_gene_count 6183 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111767 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004160 a FBcv:0009003 ;
+    rdfs:label "lobula plate-lobula columnar LPLC1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 307 ;
+    neo_custom:filtered_gene_count 1052 ;
+    neo_custom:total_gene_count 7705 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111762 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004161 a FBcv:0009003 ;
+    rdfs:label "lobula plate-lobula columnar LPLC2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 375 ;
+    neo_custom:filtered_gene_count 1012 ;
+    neo_custom:total_gene_count 7995 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111763 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004162 a FBcv:0009003 ;
+    rdfs:label "lobula-lobula plate columnar LLPC1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 143 ;
+    neo_custom:filtered_gene_count 824 ;
+    neo_custom:total_gene_count 6303 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058227 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004163 a FBcv:0009003 ;
+    rdfs:label "mechanosensory neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1165 ;
+    neo_custom:filtered_gene_count 780 ;
+    neo_custom:total_gene_count 10130 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00051420 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004164 a FBcv:0009003 ;
+    rdfs:label "medullary intrinsic neuron Mi1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1195 ;
+    neo_custom:filtered_gene_count 846 ;
+    neo_custom:total_gene_count 9222 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003776 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004165 a FBcv:0009003 ;
+    rdfs:label "medullary intrinsic neuron Mi15 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 382 ;
+    neo_custom:filtered_gene_count 651 ;
+    neo_custom:total_gene_count 7762 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111285 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004166 a FBcv:0009003 ;
+    rdfs:label "medullary intrinsic neuron Mi4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 937 ;
+    neo_custom:filtered_gene_count 708 ;
+    neo_custom:total_gene_count 8765 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003779 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004167 a FBcv:0009003 ;
+    rdfs:label "medullary intrinsic neuron Mi9 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 392 ;
+    neo_custom:filtered_gene_count 616 ;
+    neo_custom:total_gene_count 7312 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003784 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004168 a FBcv:0009003 ;
+    rdfs:label "ocellus retinula cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 323 ;
+    neo_custom:filtered_gene_count 992 ;
+    neo_custom:total_gene_count 8027 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00004242 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004169 a FBcv:0009003 ;
+    rdfs:label "octopaminergic/tyraminergic neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 1091 ;
+    neo_custom:total_gene_count 4904 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058201 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004170 a FBcv:0009003 ;
+    rdfs:label "olfactory projection neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 366 ;
+    neo_custom:filtered_gene_count 1511 ;
+    neo_custom:total_gene_count 8659 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00051299 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004171 a FBcv:0009003 ;
+    rdfs:label "optic-lobe-associated cortex glial cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 788 ;
+    neo_custom:filtered_gene_count 736 ;
+    neo_custom:total_gene_count 9442 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111302 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004172 a FBcv:0009003 ;
+    rdfs:label "outer photoreceptor cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 13306 ;
+    neo_custom:filtered_gene_count 1021 ;
+    neo_custom:total_gene_count 12372 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00006007 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004173 a FBcv:0009003 ;
+    rdfs:label "pericerebral adult fat mass cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 3183 ;
+    neo_custom:filtered_gene_count 1554 ;
+    neo_custom:total_gene_count 11544 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058267 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004174 a FBcv:0009003 ;
+    rdfs:label "photoreceptor cell R7 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1329 ;
+    neo_custom:filtered_gene_count 773 ;
+    neo_custom:total_gene_count 9536 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00004225 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004175 a FBcv:0009003 ;
+    rdfs:label "photoreceptor cell R8 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1526 ;
+    neo_custom:filtered_gene_count 767 ;
+    neo_custom:total_gene_count 9812 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00004227 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004176 a FBcv:0009003 ;
+    rdfs:label "pigment cell cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2044 ;
+    neo_custom:filtered_gene_count 639 ;
+    neo_custom:total_gene_count 10652 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00004230 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004177 a FBcv:0009003 ;
+    rdfs:label "proximal medullary amacrine neuron Pm1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 90 ;
+    neo_custom:filtered_gene_count 905 ;
+    neo_custom:total_gene_count 5707 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003833 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004178 a FBcv:0009003 ;
+    rdfs:label "proximal medullary amacrine neuron Pm2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 152 ;
+    neo_custom:filtered_gene_count 932 ;
+    neo_custom:total_gene_count 6778 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003835 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004179 a FBcv:0009003 ;
+    rdfs:label "proximal medullary amacrine neuron Pm3* cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 85 ;
+    neo_custom:filtered_gene_count 1030 ;
+    neo_custom:total_gene_count 6208 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110066 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004180 a FBcv:0009003 ;
+    rdfs:label "proximal medullary amacrine neuron Pm4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 172 ;
+    neo_custom:filtered_gene_count 967 ;
+    neo_custom:total_gene_count 6867 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111282 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004181 a FBcv:0009003 ;
+    rdfs:label "sacculus/arista neuron cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 14 ;
+    neo_custom:filtered_gene_count 1199 ;
+    neo_custom:total_gene_count 3099 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00051173 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004182 a FBcv:0009003 ;
+    rdfs:label "sacculus/arista neuron Gr28b cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 821 ;
+    neo_custom:total_gene_count 1842 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00051173 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004183 a FBcv:0009003 ;
+    rdfs:label "sacculus/arista neuron Ir21a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 16 ;
+    neo_custom:filtered_gene_count 922 ;
+    neo_custom:total_gene_count 3194 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111336 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004184 a FBcv:0009003 ;
+    rdfs:label "sacculus/arista neuron Ir40a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 29 ;
+    neo_custom:filtered_gene_count 912 ;
+    neo_custom:total_gene_count 3886 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110990 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004185 a FBcv:0009003 ;
+    rdfs:label "skeletal muscle of head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 4239 ;
+    neo_custom:filtered_gene_count 766 ;
+    neo_custom:total_gene_count 11934 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003260 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004186 a FBcv:0009003 ;
+    rdfs:label "subperineurial glial cell_head cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 973 ;
+    neo_custom:filtered_gene_count 1032 ;
+    neo_custom:total_gene_count 10387 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00058254 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004187 a FBcv:0009003 ;
+    rdfs:label "transmedullary Y neuron TmY14 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 230 ;
+    neo_custom:filtered_gene_count 834 ;
+    neo_custom:total_gene_count 7351 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00111286 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004188 a FBcv:0009003 ;
+    rdfs:label "transmedullary Y neuron TmY3 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 446 ;
+    neo_custom:filtered_gene_count 792 ;
+    neo_custom:total_gene_count 7949 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003820 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004189 a FBcv:0009003 ;
+    rdfs:label "transmedullary Y neuron TmY4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 154 ;
+    neo_custom:filtered_gene_count 684 ;
+    neo_custom:total_gene_count 5904 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003821 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004190 a FBcv:0009003 ;
+    rdfs:label "transmedullary Y neuron TmY5a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 805 ;
+    neo_custom:filtered_gene_count 763 ;
+    neo_custom:total_gene_count 8899 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003823 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004191 a FBcv:0009003 ;
+    rdfs:label "transmedullary Y neuron TmY8 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 363 ;
+    neo_custom:filtered_gene_count 618 ;
+    neo_custom:total_gene_count 7418 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003826 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004192 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm1 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1128 ;
+    neo_custom:filtered_gene_count 795 ;
+    neo_custom:total_gene_count 9357 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003789 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004193 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm2 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 820 ;
+    neo_custom:filtered_gene_count 724 ;
+    neo_custom:total_gene_count 8641 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003790 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004194 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm20 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 463 ;
+    neo_custom:filtered_gene_count 653 ;
+    neo_custom:total_gene_count 7461 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003808 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004195 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm29 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 197 ;
+    neo_custom:filtered_gene_count 664 ;
+    neo_custom:total_gene_count 6569 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00049916 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004196 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm3a cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1050 ;
+    neo_custom:filtered_gene_count 694 ;
+    neo_custom:total_gene_count 8909 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003791 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004197 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm4 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 550 ;
+    neo_custom:filtered_gene_count 709 ;
+    neo_custom:total_gene_count 7873 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003792 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004198 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm5ab cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 166 ;
+    neo_custom:filtered_gene_count 639 ;
+    neo_custom:total_gene_count 5904 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003793 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004199 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm5c cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 169 ;
+    neo_custom:filtered_gene_count 629 ;
+    neo_custom:total_gene_count 5733 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00110074 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004200 a FBcv:0009003 ;
+    rdfs:label "transmedullary neuron Tm9 cluster (AD Fly Cell Atlas head (controls)) (Park 2025)" ;
+    neo_custom:cell_count 433 ;
+    neo_custom:filtered_gene_count 594 ;
+    neo_custom:total_gene_count 7324 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003797 ;
+    RO:0002473 FBbt:00003797 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004201 a FBcv:0009003 ;
+    rdfs:label "16-cell germline cyst in germarium region 2a and 2b cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1040 ;
+    neo_custom:filtered_gene_count 1564 ;
+    neo_custom:total_gene_count 11454 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059160 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004202 a FBcv:0009003 ;
+    rdfs:label "CNS surface associated glial cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 26 ;
+    neo_custom:filtered_gene_count 477 ;
+    neo_custom:total_gene_count 2866 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00001252 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004203 a FBcv:0009003 ;
+    rdfs:label "adult Malpighian tubule principal cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 91 ;
+    neo_custom:filtered_gene_count 993 ;
+    neo_custom:total_gene_count 8263 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00005735 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004204 a FBcv:0009003 ;
+    rdfs:label "adult Malpighian tubule principal cell of initial segment cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 72 ;
+    neo_custom:filtered_gene_count 801 ;
+    neo_custom:total_gene_count 6977 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049474 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004205 a FBcv:0009003 ;
+    rdfs:label "adult Malpighian tubule principal cell of lower segment cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 126 ;
+    neo_custom:filtered_gene_count 1053 ;
+    neo_custom:total_gene_count 8151 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049477 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004206 a FBcv:0009003 ;
+    rdfs:label "adult Malpighian tubule principal cell of lower ureter cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 20 ;
+    neo_custom:filtered_gene_count 1695 ;
+    neo_custom:total_gene_count 5472 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049478 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004207 a FBcv:0009003 ;
+    rdfs:label "adult Malpighian tubule stellate cell of main segment cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 29 ;
+    neo_custom:filtered_gene_count 2005 ;
+    neo_custom:total_gene_count 5619 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00047102 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004208 a FBcv:0009003 ;
+    rdfs:label "adult alary muscle cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 812 ;
+    neo_custom:filtered_gene_count 781 ;
+    neo_custom:total_gene_count 7771 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003545 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004209 a FBcv:0009003 ;
+    rdfs:label "adult differentiating enterocyte cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 31 ;
+    neo_custom:filtered_gene_count 2231 ;
+    neo_custom:total_gene_count 6722 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049281 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004210 a FBcv:0009003 ;
+    rdfs:label "adult fat body_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 18285 ;
+    neo_custom:filtered_gene_count 1982 ;
+    neo_custom:total_gene_count 14203 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049949 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004211 a FBcv:0009003 ;
+    rdfs:label "adult glial cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 318 ;
+    neo_custom:filtered_gene_count 601 ;
+    neo_custom:total_gene_count 7752 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00100497 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004212 a FBcv:0009003 ;
+    rdfs:label "adult heart ventral longitudinal muscle cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 14 ;
+    neo_custom:filtered_gene_count 1185 ;
+    neo_custom:total_gene_count 3203 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003550 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004213 a FBcv:0009003 ;
+    rdfs:label "adult hindgut cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 590 ;
+    neo_custom:filtered_gene_count 1847 ;
+    neo_custom:total_gene_count 9930 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058276 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004214 a FBcv:0009003 ;
+    rdfs:label "adult midgut enterocyte cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 39 ;
+    neo_custom:filtered_gene_count 1311 ;
+    neo_custom:total_gene_count 7204 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00047182 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004215 a FBcv:0009003 ;
+    rdfs:label "adult midgut-hindgut hybrid zone cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 259 ;
+    neo_custom:filtered_gene_count 859 ;
+    neo_custom:total_gene_count 8049 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058275 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004216 a FBcv:0009003 ;
+    rdfs:label "adult oenocyte cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 7101 ;
+    neo_custom:filtered_gene_count 1511 ;
+    neo_custom:total_gene_count 12961 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003185 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004217 a FBcv:0009003 ;
+    rdfs:label "adult peripheral nervous system cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 803 ;
+    neo_custom:filtered_gene_count 756 ;
+    neo_custom:total_gene_count 10299 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059276 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004218 a FBcv:0009003 ;
+    rdfs:label "adult reticular neuropil associated glial cell_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 510 ;
+    neo_custom:total_gene_count 4805 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00047841 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004219 a FBcv:0009003 ;
+    rdfs:label "adult salivary gland cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 926 ;
+    neo_custom:filtered_gene_count 1921 ;
+    neo_custom:total_gene_count 10890 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059269 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004220 a FBcv:0009003 ;
+    rdfs:label "adult tracheal cell_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 3329 ;
+    neo_custom:filtered_gene_count 775 ;
+    neo_custom:total_gene_count 12282 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00005040 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004221 a FBcv:0009003 ;
+    rdfs:label "adult ventral nervous system cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 3487 ;
+    neo_custom:filtered_gene_count 1051 ;
+    neo_custom:total_gene_count 12467 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059289 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004222 a FBcv:0009003 ;
+    rdfs:label "anterior ejaculatory duct cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 637 ;
+    neo_custom:filtered_gene_count 1819 ;
+    neo_custom:total_gene_count 10535 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058271 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004223 a FBcv:0009003 ;
+    rdfs:label "antimicrobial peptide-producing cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 266 ;
+    neo_custom:filtered_gene_count 1446 ;
+    neo_custom:total_gene_count 8482 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059377 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004224 a FBcv:0009003 ;
+    rdfs:label "cardia (1) cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 977 ;
+    neo_custom:filtered_gene_count 1407 ;
+    neo_custom:total_gene_count 10384 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058282 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004225 a FBcv:0009003 ;
+    rdfs:label "cardia (2) cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 169 ;
+    neo_custom:filtered_gene_count 1381 ;
+    neo_custom:total_gene_count 8172 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058282 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004226 a FBcv:0009003 ;
+    rdfs:label "cardiomyocyte, working adult heart muscle (non-ostia) cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 12 ;
+    neo_custom:filtered_gene_count 1570 ;
+    neo_custom:total_gene_count 3810 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058240 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004227 a FBcv:0009003 ;
+    rdfs:label "cell body glial cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 601 ;
+    neo_custom:filtered_gene_count 930 ;
+    neo_custom:total_gene_count 9284 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00059270 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004228 a FBcv:0009003 ;
+    rdfs:label "choriogenic main body follicle cell and corpus luteum cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1247 ;
+    neo_custom:filtered_gene_count 1578 ;
+    neo_custom:total_gene_count 10450 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00005402 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004229 a FBcv:0009003 ;
+    rdfs:label "copper cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 141 ;
+    neo_custom:filtered_gene_count 1922 ;
+    neo_custom:total_gene_count 8701 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00110908 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004230 a FBcv:0009003 ;
+    rdfs:label "crop cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2225 ;
+    neo_custom:filtered_gene_count 1025 ;
+    neo_custom:total_gene_count 11616 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058263 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004231 a FBcv:0009003 ;
+    rdfs:label "crystal cell_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 93 ;
+    neo_custom:filtered_gene_count 891 ;
+    neo_custom:total_gene_count 7209 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058146 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004232 a FBcv:0009003 ;
+    rdfs:label "cyst cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 27 ;
+    neo_custom:filtered_gene_count 961 ;
+    neo_custom:total_gene_count 4859 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004931 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004233 a FBcv:0009003 ;
+    rdfs:label "ejaculatory bulb cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1280 ;
+    neo_custom:filtered_gene_count 1257 ;
+    neo_custom:total_gene_count 10365 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058269 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004234 a FBcv:0009003 ;
+    rdfs:label "ejaculatory bulb epithelium cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 646 ;
+    neo_custom:filtered_gene_count 1524 ;
+    neo_custom:total_gene_count 9431 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058269 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004235 a FBcv:0009003 ;
+    rdfs:label "enteroblast cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1218 ;
+    neo_custom:filtered_gene_count 1237 ;
+    neo_custom:total_gene_count 10545 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00110205 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004236 a FBcv:0009003 ;
+    rdfs:label "enterocyte of anterior adult midgut epithelium cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 562 ;
+    neo_custom:filtered_gene_count 1859 ;
+    neo_custom:total_gene_count 10807 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049280 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004237 a FBcv:0009003 ;
+    rdfs:label "enterocyte of posterior adult midgut epithelium cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 911 ;
+    neo_custom:filtered_gene_count 2215 ;
+    neo_custom:total_gene_count 11122 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00007037 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004238 a FBcv:0009003 ;
+    rdfs:label "enterocyte-like cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 453 ;
+    neo_custom:filtered_gene_count 1531 ;
+    neo_custom:total_gene_count 9352 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00047147 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004239 a FBcv:0009003 ;
+    rdfs:label "enteroendocrine cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 285 ;
+    neo_custom:filtered_gene_count 781 ;
+    neo_custom:total_gene_count 8841 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00047149 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004240 a FBcv:0009003 ;
+    rdfs:label "eo support cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1325 ;
+    neo_custom:filtered_gene_count 666 ;
+    neo_custom:total_gene_count 10636 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00007254 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004241 a FBcv:0009003 ;
+    rdfs:label "epidermal cell that specialized in antimicrobial response cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 109 ;
+    neo_custom:filtered_gene_count 782 ;
+    neo_custom:total_gene_count 8168 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058242 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004242 a FBcv:0009003 ;
+    rdfs:label "epithelial cell_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 8480 ;
+    neo_custom:filtered_gene_count 585 ;
+    neo_custom:total_gene_count 13652 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058238 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004243 a FBcv:0009003 ;
+    rdfs:label "escort cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 397 ;
+    neo_custom:filtered_gene_count 1331 ;
+    neo_custom:total_gene_count 9325 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00006049 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004244 a FBcv:0009003 ;
+    rdfs:label "follicle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 15677 ;
+    neo_custom:filtered_gene_count 1459 ;
+    neo_custom:total_gene_count 13324 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004904 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004245 a FBcv:0009003 ;
+    rdfs:label "follicle stem cell and prefollicle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 138 ;
+    neo_custom:filtered_gene_count 1181 ;
+    neo_custom:total_gene_count 7497 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00006030 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004246 a FBcv:0009003 ;
+    rdfs:label "germline cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 3325 ;
+    neo_custom:filtered_gene_count 1287 ;
+    neo_custom:total_gene_count 12088 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004860 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004247 a FBcv:0009003 ;
+    rdfs:label "gustatory receptor neuron cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 78 ;
+    neo_custom:filtered_gene_count 687 ;
+    neo_custom:total_gene_count 5769 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058249 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004248 a FBcv:0009003 ;
+    rdfs:label "hemocyte_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1793 ;
+    neo_custom:filtered_gene_count 857 ;
+    neo_custom:total_gene_count 11473 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058143 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004249 a FBcv:0009003 ;
+    rdfs:label "indirect flight muscle cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 8385 ;
+    neo_custom:filtered_gene_count 539 ;
+    neo_custom:total_gene_count 12890 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003361 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004250 a FBcv:0009003 ;
+    rdfs:label "intestinal stem cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 1083 ;
+    neo_custom:filtered_gene_count 821 ;
+    neo_custom:total_gene_count 10069 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00007039 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004251 a FBcv:0009003 ;
+    rdfs:label "leg muscle motor neuron cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 155 ;
+    neo_custom:filtered_gene_count 1510 ;
+    neo_custom:total_gene_count 8091 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00049568 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004252 a FBcv:0009003 ;
+    rdfs:label "male accessory gland main cell_roX1+ cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 2341 ;
+    neo_custom:filtered_gene_count 1941 ;
+    neo_custom:total_gene_count 12497 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004960 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004253 a FBcv:0009003 ;
+    rdfs:label "male accessory gland main cell_roX1- cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 174 ;
+    neo_custom:filtered_gene_count 694 ;
+    neo_custom:total_gene_count 9393 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004960 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004254 a FBcv:0009003 ;
+    rdfs:label "male accessory gland secondary cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 120 ;
+    neo_custom:filtered_gene_count 1276 ;
+    neo_custom:total_gene_count 7799 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004961 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004255 a FBcv:0009003 ;
+    rdfs:label "mechanosensory neuron of haltere cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 977 ;
+    neo_custom:total_gene_count 5906 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00051420 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004256 a FBcv:0009003 ;
+    rdfs:label "midgut large flat cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 159 ;
+    neo_custom:filtered_gene_count 1642 ;
+    neo_custom:total_gene_count 9166 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00110912 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004257 a FBcv:0009003 ;
+    rdfs:label "multidendritic neuron cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 41 ;
+    neo_custom:filtered_gene_count 1098 ;
+    neo_custom:total_gene_count 5367 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00048284 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004258 a FBcv:0009003 ;
+    rdfs:label "muscle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 9658 ;
+    neo_custom:filtered_gene_count 606 ;
+    neo_custom:total_gene_count 13753 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058230 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004259 a FBcv:0009003 ;
+    rdfs:label "oviduct cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 972 ;
+    neo_custom:filtered_gene_count 1397 ;
+    neo_custom:total_gene_count 10243 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058273 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004260 a FBcv:0009003 ;
+    rdfs:label "perineurial glial sheath cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 450 ;
+    neo_custom:filtered_gene_count 595 ;
+    neo_custom:total_gene_count 8901 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058251 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004261 a FBcv:0009003 ;
+    rdfs:label "pheromone-sensing neuron cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 97 ;
+    neo_custom:filtered_gene_count 732 ;
+    neo_custom:total_gene_count 6059 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058247 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004262 a FBcv:0009003 ;
+    rdfs:label "polar follicle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 164 ;
+    neo_custom:filtered_gene_count 1311 ;
+    neo_custom:total_gene_count 7908 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004907 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004263 a FBcv:0009003 ;
+    rdfs:label "prefollicle cell/stalk follicle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 1322 ;
+    neo_custom:total_gene_count 4509 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00006030 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004264 a FBcv:0009003 ;
+    rdfs:label "principal cell* cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 94 ;
+    neo_custom:filtered_gene_count 565 ;
+    neo_custom:total_gene_count 7375 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00005735 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004265 a FBcv:0009003 ;
+    rdfs:label "scolopidial neuron cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 214 ;
+    neo_custom:filtered_gene_count 888 ;
+    neo_custom:total_gene_count 8272 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058257 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004266 a FBcv:0009003 ;
+    rdfs:label "seminal vesicle & testis epithelia cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 676 ;
+    neo_custom:filtered_gene_count 1436 ;
+    neo_custom:total_gene_count 10603 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058238 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004267 a FBcv:0009003 ;
+    rdfs:label "spermatid cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 32 ;
+    neo_custom:filtered_gene_count 433 ;
+    neo_custom:total_gene_count 5561 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004942 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004268 a FBcv:0009003 ;
+    rdfs:label "spermatocyte cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 227 ;
+    neo_custom:filtered_gene_count 2271 ;
+    neo_custom:total_gene_count 11131 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004936 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004269 a FBcv:0009003 ;
+    rdfs:label "stalk follicle cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 153 ;
+    neo_custom:filtered_gene_count 761 ;
+    neo_custom:total_gene_count 7207 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00004910 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004270 a FBcv:0009003 ;
+    rdfs:label "subperineurial glial cell_body cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 216 ;
+    neo_custom:filtered_gene_count 639 ;
+    neo_custom:total_gene_count 7604 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00058254 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004271 a FBcv:0009003 ;
+    rdfs:label "visceral muscle of the crop cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 765 ;
+    neo_custom:total_gene_count 5283 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003532 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004272 a FBcv:0009003 ;
+    rdfs:label "visceral muscle of the midgut cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 241 ;
+    neo_custom:filtered_gene_count 1167 ;
+    neo_custom:total_gene_count 7519 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00003534 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00004273 a FBcv:0009003 ;
+    rdfs:label "young germ cell cluster (AD Fly Cell Atlas body (controls)) (Park 2025)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 1441 ;
+    neo_custom:total_gene_count 4928 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00003798 ;
+    RO:0002473 FBbt:00057012 ;
+    dcterms:source VFBseq:00003772 .
+
+FlyBase:FBrf0262893 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00003774 a FBcv:0003025 ;
+    rdfs:label "body, 10, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003773 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148080",
+        "SAMN40283869",
+        "SRX23858177" .
+
+VFBseq:00003776 a FBcv:0003025 ;
+    rdfs:label "body, 20, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003775 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148081",
+        "SAMN40283870",
+        "SRX23858178" .
+
+VFBseq:00003778 a FBcv:0003025 ;
+    rdfs:label "body, 30, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003777 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148082",
+        "SAMN40283871",
+        "SRX23858179" .
+
+VFBseq:00003780 a FBcv:0003025 ;
+    rdfs:label "head, 10, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003779 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148077",
+        "SAMN40283866",
+        "SRX23858156" .
+
+VFBseq:00003782 a FBcv:0003025 ;
+    rdfs:label "head, 20, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003781 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148078",
+        "SAMN40283867",
+        "SRX23858157" .
+
+VFBseq:00003784 a FBcv:0003025 ;
+    rdfs:label "head, 30, female, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003783 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148079",
+        "SAMN40283868",
+        "SRX23858168" .
+
+VFBseq:00003786 a FBcv:0003025 ;
+    rdfs:label "body, 10, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003785 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148086",
+        "SAMN40283875",
+        "SRX23858183" .
+
+VFBseq:00003788 a FBcv:0003025 ;
+    rdfs:label "body, 20, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003787 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148087",
+        "SAMN40283876",
+        "SRX23858158" .
+
+VFBseq:00003790 a FBcv:0003025 ;
+    rdfs:label "body, 30, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003789 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148088",
+        "SAMN40283877",
+        "SRX23858159" .
+
+VFBseq:00003792 a FBcv:0003025 ;
+    rdfs:label "head, 10, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003791 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148083",
+        "SAMN40283872",
+        "SRX23858180" .
+
+VFBseq:00003794 a FBcv:0003025 ;
+    rdfs:label "head, 20, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003793 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148084",
+        "SAMN40283873",
+        "SRX23858181" .
+
+VFBseq:00003796 a FBcv:0003025 ;
+    rdfs:label "head, 30, male, 10x library (Park 2025)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00003795 ;
+    dcterms:source VFBseq:00003772 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM8148085",
+        "SAMN40283874",
+        "SRX23858182" .
+
+VFBseq:00003773 a FBcv:0003024 ;
+    rdfs:label "body, 10, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003774 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003775 a FBcv:0003024 ;
+    rdfs:label "body, 20, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003776 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003777 a FBcv:0003024 ;
+    rdfs:label "body, 30, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003778 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003779 a FBcv:0003024 ;
+    rdfs:label "head, 10, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003780 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003781 a FBcv:0003024 ;
+    rdfs:label "head, 20, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003782 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003783 a FBcv:0003024 ;
+    rdfs:label "head, 30, female (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003784 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003785 a FBcv:0003024 ;
+    rdfs:label "body, 10, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003786 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003787 a FBcv:0003024 ;
+    rdfs:label "body, 20, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003788 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003789 a FBcv:0003024 ;
+    rdfs:label "body, 30, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00059181 ;
+    RO:0002352 VFBseq:00003790 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003791 a FBcv:0003024 ;
+    rdfs:label "head, 10, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003792 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003793 a FBcv:0003024 ;
+    rdfs:label "head, 20, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003794 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003795 a FBcv:0003024 ;
+    rdfs:label "head, 30, male (Park 2025)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    GENO:0000222 FlyBase:FBal0147425,
+        FlyBase:FBal0230185 ;
+    RO:0002131 FBbt:00003007 ;
+    RO:0002352 VFBseq:00003796 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003798 a FBcv:0009002 ;
+    rdfs:label "AD Fly Cell Atlas body (controls)" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00003773,
+        VFBseq:00003775,
+        VFBseq:00003777,
+        VFBseq:00003785,
+        VFBseq:00003787,
+        VFBseq:00003789 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003797 a FBcv:0009002 ;
+    rdfs:label "AD Fly Cell Atlas head (controls)" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00003779,
+        VFBseq:00003781,
+        VFBseq:00003783,
+        VFBseq:00003791,
+        VFBseq:00003793,
+        VFBseq:00003795 ;
+    dcterms:source VFBseq:00003772 .
+
+VFBseq:00003772 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Park (2025)" ;
+    neo_custom:accession "GSE261656" ;
+    neo_custom:filtered_gene_count 6913 ;
+    neo_custom:total_gene_count 16008 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Whole organism snRNA-seq reveals systemic peripheral changes in Alzheimer's Disease fly models" ;
+    OBI:0000312 FBcv:0009001 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0262893 ;
+    oboInOwl:hasDbXref vfb:GEO .
+
