@@ -1,0 +1,29 @@
+{
+  "cluster_label": "sacculus/arista neuron Gr28b",
+  "working_definition": "Author cell type 'sacculus/arista neuron Gr28b' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "sacculus/arista neuron Gr28b",
+    "adult antennal sensory neuron",
+    "aristal sensory neuron VP2"
+  ],
+  "best_match": {
+    "fbbt_term": "adult antennal sensory neuron",
+    "fbbt_id": "FBbt:00051173",
+    "fbbt_definition": "Adult sensory neuron that receives sensory input in the antenna.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "FBbt has no Gr28b sensory neuron term; mapped as the authors' sacculus/arista neuron class is (FCA: adult antennal sensory neuron), broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "aristal sensory neuron VP2",
+      "fbbt_id": "FBbt:00007575",
+      "fbbt_definition": "Adult unilateral thermosensory neuron of the aristal sensillum with an axon that innervates antennal lobe glomerulus VP2 (Stocker et al., 1990; Benton et al., 2025). It has small, finger-like sensory endings (Budelli et al., 2019) and expresses the warmth-sensor Gr28b.d (Ni et al., 2013). It is transiently activated by temperature increases and transiently inhibited by temperature decreases (Budelli et al., 2019). In addition, it has increased steady state spiking at higher temperatures (Budelli et al., 2019). There are around 3-4 of these cells per hemisphere (Marin et al., 2020).",
+      "reason_rejected": "Gr28b marks the aristal hot cells, but the authors do not name VP2 neurons; inference only."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00051173 adult antennal sensory neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

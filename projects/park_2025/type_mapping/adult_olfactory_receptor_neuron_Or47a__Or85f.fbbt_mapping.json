@@ -1,0 +1,36 @@
+{
+  "cluster_label": "adult olfactory receptor neuron Or47a, Or85f",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron Or47a, Or85f' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron Or47a, Or85f",
+    "antennal olfactory receptor neuron of basiconic sensillum",
+    "adult olfactory receptor neuron Or47a",
+    "adult olfactory receptor neuron Or49a/85f"
+  ],
+  "best_match": {
+    "fbbt_term": "antennal olfactory receptor neuron of basiconic sensillum",
+    "fbbt_id": "FBbt:00049977",
+    "fbbt_definition": "Odorant receptor neuron (ORN) whose dendrite transduces signals from a basiconic antennal sensillum.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A grouped call of two basiconic ORN types (ab5B, ab10B), so their most specific common parent, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or47a",
+      "fbbt_id": "FBbt:00067054",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or47a and Or33b (Benton et al., 2025). Its dendrite transduces signals from basiconic sensillum ab5 and it responds to esters (Benton et al., 2025). It innervates the antennal lobe glomerulus DM3 bilaterally, fasciculating with the antennal lobe commissure (Kaur et al., 2019). It develops from an Nba precursor (Benton et al., 2025). There are approximately 30 of these cells on each side (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or49a/85f",
+      "fbbt_id": "FBbt:00067055",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or49a and Or85f (Benton et al., 2025). Its dendrite transduces signals from basiconic sensillum ab10 and it responds to iridoids (Benton et al., 2025). Its axon innervates antennal lobe glomerulus DL4, bilaterally (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It develops from an Nba precursor (Benton et al., 2025). There are approximately 20-25 of these cells per side in females and around 10 in males (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049977 antennal olfactory receptor neuron of basiconic sensillum.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

@@ -1,0 +1,36 @@
+{
+  "cluster_label": "head_adult olfactory receptor neuron acid-sensing Ir64a",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron acid-sensing Ir64a' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron acid-sensing Ir64a",
+    "adult olfactory receptor neuron Ir64a",
+    "adult olfactory receptor neuron Ir64a DC4",
+    "adult olfactory receptor neuron Ir64a DP1m"
+  ],
+  "best_match": {
+    "fbbt_term": "adult olfactory receptor neuron Ir64a",
+    "fbbt_id": "FBbt:00110019",
+    "fbbt_definition": "Bilateral olfactory receptor neuron that expresses the ionotropic glutamate receptor (Ir) 64a and the co-receptor Ir8a (Benton et al., 2025). There are two subtypes, one that innervates the DC4 glomerulus and one that innervates DP1m (Ai et al., 2010). Its dendrite transduces signals from a grooved sensillum of chamber III of the sacculus (Shanbhag et al., 1995).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors' Ir64a (acid-sensing) ORNs; FBbt's Ir64a ORN.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Ir64a DC4",
+      "fbbt_id": "FBbt:00111210",
+      "fbbt_definition": "Adult olfactory receptor neuron Ir64a that innervates the antennal lobe DC4 glomerulus, bilaterally (Ai et al., 2010; Silbering et al., 2011). Its dendrite transduces signals from a grooved sensillum of the ventral compartment of chamber III of sacculus (Shanbhag et al., 1995). It responds to acid (H+ ions) and carbon dioxide (Ai et al., 2010). There are around 10 of these cells on each side (Benton et al., 2025).",
+      "reason_rejected": "Glomerular subtype not named."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Ir64a DP1m",
+      "fbbt_id": "FBbt:00111212",
+      "fbbt_definition": "Adult olfactory receptor neuron Ir64a that innervates the antennal lobe DP1m glomerulus, bilaterally (Ai et al., 2010; Silbering et al., 2011). Its dendrite transduces signals from a grooved sensillum of the dorsal compartment of chamber III of sacculus (Shanbhag et al., 1995). It responds to various olfactory cues associated with alcoholic fermentation (Benton et al., 2025). There are around 15 of these cells on each side (Benton et al., 2025).",
+      "reason_rejected": "Glomerular subtype not named."
+    }
+  ],
+  "recommendation": "Map to FBbt:00110019 adult olfactory receptor neuron Ir64a.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

@@ -79,10 +79,10 @@ annotations:
 
 # As in the AFCA: "unannotated" is held (leftover); the numbered head types "neuron 1"-
 # "neuron N" are held as untyped. "uncharacterized CNS neuron" (a quarter of the head
-# nuclei, spread over most leiden clusters) is held as untyped too: typeable only as a
-# CNS neuron.
+# nuclei, spread over most leiden clusters) and the body's "uncharacterized glial cell"
+# are held as untyped too: typeable only as a CNS neuron / glial cell.
 unidentified:
-  rule: 'regex:neuron \d+|uncharacterized CNS neuron'
+  rule: 'regex:neuron \d+|uncharacterized CNS neuron|uncharacterized glial cell'
   hold_unidentified: true
   hold_reasons: {unannotated: leftover}
 
@@ -102,3 +102,7 @@ type_mapping:
     hemocyte_body: hemocyte
     subperineurial glial cell_head: subperineurial glial cell
     subperineurial glial cell_body: subperineurial glial cell
+    adult tracheal cell_head: adult tracheal cell
+    adult tracheal cell_body: adult tracheal cell
+    crystal cell_head: crystal cell
+    crystal cell_body: crystal cell

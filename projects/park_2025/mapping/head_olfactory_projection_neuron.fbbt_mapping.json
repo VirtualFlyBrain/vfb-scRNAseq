@@ -1,0 +1,29 @@
+{
+  "cluster_label": "head_olfactory projection neuron",
+  "working_definition": "Author cell type 'olfactory projection neuron' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "olfactory projection neuron",
+    "adult olfactory projection neuron",
+    "olfactory projection neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult olfactory projection neuron",
+    "fbbt_id": "FBbt:00051299",
+    "fbbt_definition": "Adult neuron that relays olfactory (smell) information from one or more sensory neuropil regions to one or more higher brain centers.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "Adult data, so the adult olfactory projection neuron term.",
+  "other_candidates": [
+    {
+      "fbbt_term": "olfactory projection neuron",
+      "fbbt_id": "FBbt:00051298",
+      "fbbt_definition": "Neuron that relays information from olfactory neurons to higher brain centers.",
+      "reason_rejected": "Not stage-specific; FBbt has an adult term."
+    }
+  ],
+  "recommendation": "Map to FBbt:00051299 adult olfactory projection neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

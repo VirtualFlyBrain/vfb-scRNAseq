@@ -1,0 +1,43 @@
+{
+  "cluster_label": "head_adult olfactory receptor neuron Or42a, Or71a, Or85e",
+  "working_definition": "Author cell type 'adult olfactory receptor neuron Or42a, Or71a, Or85e' of the AD Fly Cell Atlas (Park et al. 2025; adult head snRNA-seq, `adfca_annotation_subcluster`), counted over the control nuclei.",
+  "searches_performed": [
+    "adult olfactory receptor neuron Or42a, Or71a, Or85e",
+    "maxillary palp olfactory receptor neuron",
+    "adult olfactory receptor neuron Or42a",
+    "adult olfactory receptor neuron Or71a",
+    "adult olfactory receptor neuron Or33c/85e"
+  ],
+  "best_match": {
+    "fbbt_term": "maxillary palp olfactory receptor neuron",
+    "fbbt_id": "FBbt:00007353",
+    "fbbt_definition": "Odorant receptor neuron (ORN) whose dendrite transduces signals from a maxillary palp basiconic sensillum. The axons of these neurons fasciculate in the labial nerve and the antenno-subesophageal tract (AST) and innervate the antennal lobe.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A grouped call of three maxillary palp ORN types, so their most specific common parent, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or42a",
+      "fbbt_id": "FBbt:00067042",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or42a (Benton et al., 2025). Its dendrite transduces signals from maxillary palp basiconic sensillum pb1 (Couto et al., 2005; Endo et al., 2007). It responds to esters and ketones (Benton et al., 2025). Its axon innervates antennal lobe glomerulus VM7 dorsal compartment, bilaterally (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It develops from an Nab precursor (Benton et al., 2025). There are approximately 15 of these cells on each side (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or71a",
+      "fbbt_id": "FBbt:00067041",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or71a (Benton et al., 2025). Its dendrite transduces signals from maxillary palp basiconic sensillum pb1 and it responds to ethylphenols (Benton et al., 2025). It innervates antennal lobe glomerulus VC2, bilaterally (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It develops from an Nba precursor (Benton et al., 2025). There are approximately 11-15 of these on each side (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    },
+    {
+      "fbbt_term": "adult olfactory receptor neuron Or33c/85e",
+      "fbbt_id": "FBbt:00067036",
+      "fbbt_definition": "Adult olfactory receptor neuron (ORN) that expresses Or33c and Or85e (Benton et al., 2025). Its dendrite transduces signals from maxillary palp basiconic sensillum pb2 and it responds to various odorants associated with plant matter (Benton et al., 2025). Its axon innervates antennal lobe glomerulus VC1, bilaterally (Benton et al., 2025). It expresses sNPF (Carlsson et al., 2010). It develops from an Nba precursor (Benton et al., 2025). There are approximately 12-14 of these cells on each side (Grabe et al., 2016; Benton et al., 2025).",
+      "reason_rejected": "Member of the authors' grouped call."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00007353 maxillary palp olfactory receptor neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
