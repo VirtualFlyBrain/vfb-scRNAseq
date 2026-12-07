@@ -30,3 +30,4 @@ functional syntax) stay under `projects/<p>/`.
 | vfb_scRNAseq_metadata_saavedra_2023.owl | saavedra_2023 |
 | vfb_scRNAseq_metadata_kurmangaliyev_2019.owl | kurmangaliyev_2019 |
 | vfb_scRNAseq_metadata_palmateer_2023.owl | palmateer_2023 |
+| vfb_scRNAseq_metadata_park_2025.owl | park_2025 |

@@ -34,7 +34,8 @@ import numpy as np
 import pandas as pd
 
 from vfb_scrnaseq.ids import IDRegistry
-from vfb_scrnaseq.ingest_h5ad import expression_h5ads, h5ad_path, iter_matrix, matrix_shape, read_genes, read_obs
+from vfb_scrnaseq.ingest_h5ad import (cell_mask, expression_h5ads, h5ad_path, iter_matrix, matrix_shape,
+                                      read_genes, read_obs)
 from vfb_scrnaseq.project_config import mapped_labels
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -264,13 +265,16 @@ def _h5ad_parts(project: str, cfg: dict, gene_map) -> list[dict]:
                   f"{len(part['clusters'])} clusters, {len(part['fbgn'])} genes{part['note']}")
             parts.append(part)
         return parts
+    cell_filter = (cfg.get("annotation_build") or {}).get("cell_filter") or {}
     for c in cfg["sample_build"]["clusterings"]:
         path = h5ad_path(acc, c["id"])
+        obs = read_obs(path, ([] if c.get("fixed_annotation") else [col]) + list(cell_filter))
         if c.get("fixed_annotation"):
-            n = len(read_obs(path, [])["_index"])
-            labels = [f"{c['id']}_{c['fixed_annotation']}"] * n
+            labels = [f"{c['id']}_{c['fixed_annotation']}"] * len(obs["_index"])
         else:
-            labels = [f"{c['id']}_{a}" if a is not None else None for a in read_obs(path, [col])[col]]
+            labels = [f"{c['id']}_{a}" if a is not None else None for a in obs[col]]
+        # cells the annotation build left out (annotation_build.cell_filter) are in no cluster
+        labels = [lab if ok else None for lab, ok in zip(labels, cell_mask(obs, cell_filter))]
         part = _accumulate_h5ad(path, labels, cfg["expression"]["values"], gene_map, c["id"])
         for lab, size in zip(part["clusters"], part["cluster_size"]):
             if expected.get(lab) != int(size):

@@ -123,6 +123,19 @@ def test_cell_filter_keeps_only_listed_values():
     assert mod._filter_cells(obs, {}) is obs
 
 
+def test_cell_mask():
+    from vfb_scrnaseq.ingest_h5ad import cell_mask
+    obs = {"_index": ["a", "b", "c"], "genotype": ["control", "AB42", "control"], "age": [10, 20, 30]}
+    assert cell_mask(obs, {"genotype": ["control"], "age": [10]}) == [True, False, False]
+    assert cell_mask(obs, None) == [True, True, True]
+    try:
+        cell_mask(obs, {"sex": ["female"]})
+    except SystemExit as e:
+        assert "sex" in str(e)
+    else:
+        raise AssertionError("missing column not caught")
+
+
 # --- genes and matrix (expression) -------------------------------------------------
 
 # 3 cells x 4 genes; gene g3 unexpressed
@@ -183,6 +196,14 @@ def _csr_x(path):
         v["_index"] = np.array(GENES, dtype=object).astype(STR)
 
 
+def _csr_x_gene_ids(path):
+    """AD-FCA style: FBgn ids in a `gene_ids` var column (one gene without an FBgn)."""
+    _csr_x(path)
+    with h5py.File(path, "a") as f:
+        f["var/gene_ids"] = np.array(["FBgn0000001", "FBgn0000002", "FBgn0000003", "g3"],
+                                     dtype=object).astype(STR)
+
+
 def _dense_x(path):
     with h5py.File(path, "w") as f:
         f["X"] = DENSE.astype(np.float32)
@@ -193,8 +214,9 @@ def _dense_x(path):
 
 def test_matrix_and_genes_all_layouts(tmp_path):
     from vfb_scrnaseq.ingest_h5ad import iter_matrix, matrix_shape, read_genes
-    expect_ids = {"_old_raw": ["FBgn0000001", "FBgn0000002", None, None]}
-    for make in (_old_raw, _v07_raw, _csr_x, _dense_x):
+    expect_ids = {"_old_raw": ["FBgn0000001", "FBgn0000002", None, None],
+                  "_csr_x_gene_ids": ["FBgn0000001", "FBgn0000002", "FBgn0000003", None]}
+    for make in (_old_raw, _v07_raw, _csr_x, _csr_x_gene_ids, _dense_x):
         p = tmp_path / f"{make.__name__}.h5ad"
         make(p)
         genes, ids = read_genes(p)

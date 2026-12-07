@@ -28,6 +28,7 @@ import numpy as np
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CHUNK = 5_000_000          # non-zero entries per chunk (iter_matrix)
+GENE_ID_COLUMNS = ("ID", "gene_ids")    # var columns that may hold FlyBase gene ids
 
 
 def h5ad_path(accession: str, clustering_id: str) -> Path:
@@ -118,14 +119,30 @@ def _has_raw(f: h5py.File) -> bool:
 
 def read_genes(path: Path, use_raw: bool = True) -> tuple[list[str], list[str | None]]:
     """(gene names, FlyBase gene id per gene or None) for the matrix `iter_matrix`
-    reads: `raw` when present and `use_raw`, else `X`. Ids come from a `ID` column
-    when it holds FBgn ids (it is absent, or undecodable, in some files)."""
+    reads: `raw` when present and `use_raw`, else `X`. Ids come from the first of the
+    columns `ID` (FCA) and `gene_ids` (AD-FCA) holding FBgn ids (`ID` is absent, or
+    undecodable, in some files); a gene whose value is not an FBgn id gets None."""
     with h5py.File(path, "r") as f:
         frame = "raw/var" if use_raw and _has_raw(f) else "var"
-    v = read_frame(path, frame, ["ID"])
-    ids = [i if isinstance(i, str) and i.startswith("FBgn") else None
-           for i in v.get("ID", [None] * len(v["_index"]))]
+    v = read_frame(path, frame, list(GENE_ID_COLUMNS))
+    fbgn = lambda i: i if isinstance(i, str) and i.startswith("FBgn") else None  # noqa: E731
+    col = next((c for c in GENE_ID_COLUMNS if any(fbgn(i) for i in v.get(c, []))), None)
+    ids = [fbgn(i) for i in v[col]] if col else [None] * len(v["_index"])
     return [str(g) for g in v["_index"]], ids
+
+
+def cell_mask(obs: dict[str, list], cell_filter: dict[str, list] | None) -> list[bool]:
+    """Per cell, whether its value in every `cell_filter` column ({obs column: [values]},
+    config `annotation_build.cell_filter`) is one of the listed values. `obs` must hold
+    the filter's columns (from `read_obs`)."""
+    n = len(obs["_index"])
+    if not cell_filter:
+        return [True] * n
+    missing = [c for c in cell_filter if c not in obs]
+    if missing:
+        raise SystemExit(f"cell_filter columns not in obs: {missing}")
+    allowed = {c: {str(v) for v in vals} for c, vals in cell_filter.items()}
+    return [all(str(obs[c][i]) in allowed[c] for c in allowed) for i in range(n)]
 
 
 def _matrix(f: h5py.File, use_raw: bool):

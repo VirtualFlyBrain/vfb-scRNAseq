@@ -22,7 +22,8 @@ Config (`annotation_build` in config.yaml):
                           (default: the FCA's flycellatlas.org files)
   cell_filter             {obs column: [values]}: only cells with one of the values are
                           counted (e.g. {genotype: [control]} for a study's controls);
-                          other cells are left out of every entry (optional)
+                          other cells are left out of every entry, and of the
+                          expression build (stats.py) (optional)
   unannotated_values      annotation values that are not a cell type (e.g.
                           "unannotated", "artefact"): the entry is kept, flagged
                           `unannotated`, and held (in mapping.tsv, not loaded)
@@ -57,7 +58,7 @@ sys.path.insert(0, str(REPO_ROOT / "src"))
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from fetch_h5ad import h5ad_path  # noqa: E402
-from vfb_scrnaseq.ingest_h5ad import obs_columns, read_obs  # noqa: E402
+from vfb_scrnaseq.ingest_h5ad import cell_mask, obs_columns, read_obs  # noqa: E402
 from vfb_scrnaseq.project_config import load_config  # noqa: E402
 
 
@@ -81,12 +82,8 @@ def _filter_cells(obs: dict[str, list], cell_filter: dict[str, list]) -> dict[st
     """Keep only the cells whose value in each `cell_filter` column is listed."""
     if not cell_filter:
         return obs
-    for col in cell_filter:
-        if col not in obs:
-            sys.exit(f"cell_filter column {col!r} not in obs")
-    keep = [i for i in range(len(obs["_index"]))
-            if all(str(obs[col][i]) in {str(v) for v in vals} for col, vals in cell_filter.items())]
-    return {k: [v[i] for i in keep] for k, v in obs.items()}
+    keep = cell_mask(obs, cell_filter)
+    return {k: [v for v, ok in zip(vals, keep) if ok] for k, vals in obs.items()}
 
 
 def build_clustering(obs: dict[str, list], ab: dict, clustering: str, clustering_name: str,
