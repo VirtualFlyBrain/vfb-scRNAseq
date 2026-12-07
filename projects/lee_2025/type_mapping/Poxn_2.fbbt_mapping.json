@@ -1,0 +1,29 @@
+{
+  "cluster_label": "Poxn_2",
+  "working_definition": "Author cell type 'Poxn_2' (class: Poxn) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "Poxn_2",
+    "adult GABAergic neuron",
+    "adult ellipsoid body R-neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult GABAergic neuron",
+    "fbbt_id": "FBbt:00058207",
+    "fbbt_definition": "Any GABAergic neuron of the adult.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "Poxn-expressing central brain neurons, GABAergic by marker (Gad1 81-97% of nuclei); adult GABAergic neuron, broad match. FBbt's adult ellipsoid body R-neuron has the synonym 'DC Poxn-neuron', but the authors do not identify these as ring neurons and the markers alone are not enough to assign them (curator decision).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult ellipsoid body R-neuron",
+      "fbbt_id": "FBbt:00007507",
+      "fbbt_definition": "Ring neuron that develops from the DALv2 neuroblast during the larval stage (Lovick et al., 2017; Omoto et al., 2018; Bridi et al., 2019). Its small soma is located in a cluster just dorsolateral to the antennal lobe and ventrolateral to the lateral accessory lobe (LAL) (Hanesch et al., 1989). There are approximately 150 R-neurons per hemisphere, making them more abundant than the extrinsic ring neurons (Omoto et al., 2018). They have projections that extend dorsoposteriorly, branching off localized neurites with postsynaptic terminals into the bulb or, less frequently, the LAL (Young and Armstrong, 2010; Omoto et al., 2018). They enter the lateral ellipsoid fascicle, and via a circular process, terminate medially into the ellipsoid body (EB) (Omoto et al., 2018). In the EB, distal neurites of R-neurons either project centrifugally (inside-out) or centripetally (outside-in) (Omoto et al., 2018) and have presynaptic terminals there (Young and Armstrong, 2010). They are GABAergic (Bridi et al., 2019). All subtypes have functions in regulating sleep (Yan et al., 2023).",
+      "reason_rejected": "GABAergic, Poxn-expressing, with the FBbt synonym 'DC Poxn-neuron', but no evidence that these nuclei are ring neurons rather than other Poxn neurons."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058207 adult GABAergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

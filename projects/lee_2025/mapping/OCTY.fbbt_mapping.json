@@ -1,0 +1,29 @@
+{
+  "cluster_label": "OCTY",
+  "working_definition": "Author cell type 'OCTY' (class: monoaminergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "OCTY",
+    "adult octopaminergic neuron",
+    "adult tyraminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult octopaminergic neuron",
+    "fbbt_id": "FBbt:00058203",
+    "fbbt_definition": "Any octopaminergic neuron of the adult.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "Octopaminergic neurons (Tdc2 and Tbh in all nuclei); adult octopaminergic neuron, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult tyraminergic neuron",
+      "fbbt_id": "FBbt:00058204",
+      "fbbt_definition": "Any tyraminergic neuron of the adult.",
+      "reason_rejected": "Tbh is expressed, so octopamine (not only tyramine) is made."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058203 adult octopaminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

@@ -1,0 +1,36 @@
+{
+  "cluster_label": "DOP/SER",
+  "working_definition": "Author cell type 'DOP/SER' (class: monoaminergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "DOP/SER",
+    "adult aminergic neuron",
+    "adult dopaminergic neuron",
+    "adult serotonergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult aminergic neuron",
+    "fbbt_id": "FBbt:00058201",
+    "fbbt_definition": "Any aminergic neuron of the adult.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A grouped call of dopaminergic and serotonergic neurons (ple 48%, SerT 32% of nuclei: mixed, not co-expressing), so their most specific common parent, adult aminergic neuron, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult dopaminergic neuron",
+      "fbbt_id": "FBbt:00058206",
+      "fbbt_definition": "Any dopaminergic neuron of the adult.",
+      "reason_rejected": "Only part of the grouped call."
+    },
+    {
+      "fbbt_term": "adult serotonergic neuron",
+      "fbbt_id": "FBbt:00049526",
+      "fbbt_definition": "Any serotonergic neuron of the adult.",
+      "reason_rejected": "Only part of the grouped call."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058201 adult aminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

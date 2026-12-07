@@ -1,0 +1,21 @@
+{
+  "cluster_label": "Clock_2",
+  "working_definition": "Author cell type 'Clock_2' (class: Clock) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "Clock_2",
+    "adult pacemaker neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult pacemaker neuron",
+    "fbbt_id": "FBbt:00100163",
+    "fbbt_definition": "Pacemaker neuron that is part of the adult nervous system.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "low"
+  },
+  "justification": "The authors' Clock subtype; taken at face value, but clock genes are weak in this cluster (tim 24%, vri 2%) and it is GABAergic (Gad1 89%), so the curator should check.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00100163 adult pacemaker neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

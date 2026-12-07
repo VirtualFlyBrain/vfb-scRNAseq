@@ -1,0 +1,32 @@
+{
+  "cluster_label": "Tk_Mip_RYa",
+  "working_definition": "Author cell type 'Tk_Mip_RYa' (class: neuropeptidergic) of the D. melanogaster central brain snRNA-seq atlas of Lee et al. 2025 (5-day mated females, optic lobes removed); from iterative subclustering and marker genes.",
+  "searches_performed": [
+    "Tk_Mip_RYa",
+    "adult Tachykinin neuron of the central nervous system",
+    "adult myoinhibitory peptide neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult Tachykinin neuron of the central nervous system",
+    "fbbt_id": "FBbt:00110061",
+    "fbbt_definition": "An adult neuron that expresses Tachykinin (FBgn0037976) and that is located in the central nervous system (Winther et al., 2003).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "adult myoinhibitory peptide neuron",
+      "fbbt_id": "FBbt:00047527",
+      "fbbt_definition": "Any adult neuron (FBbt:00047095) that expresses Mip (FBgn0036713).",
+      "match_type": "broad match",
+      "skos_mapping": "skos:broadMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Neuropeptidergic neurons named for Tk + Mip + RYa (co-expressed in the same nuclei), so each peptide's neuron term, broad match (a subset of those neurons). FBbt has no general RYa neuron term.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00110061 adult Tachykinin neuron of the central nervous system and FBbt:00047527 adult myoinhibitory peptide neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
