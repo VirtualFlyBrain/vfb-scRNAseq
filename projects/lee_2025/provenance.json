@@ -1,0 +1,353 @@
+{
+  "project": "lee_2025",
+  "created_at": "2026-12-07",
+  "updated_at": "2026-12-07",
+  "summary": "Lee et al. 2025 (PLoS Biol), 10x snRNA-seq of the central brain (optic lobes removed) of 5-day-old mated female D. melanogaster, D. simulans and D. sechellia (GEO GSE247965); only the six D. melanogaster libraries are loaded. 6 Samples / 6 Assays (Canton-S). One Clustering with the authors' 134 final labels over 49,839 D. melanogaster nuclei: 114 cell types loaded (8 exact, 106 broad FBbt matches), 20 numbered clusters the authors left untyped held. Summary expression as CPM from the authors' CellRanger 7.1.0 matrices on Zenodo (17,872 genes; 168,343 rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Load the D. melanogaster nuclei only; D. simulans and D. sechellia are out of scope for VFB."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "pipeline",
+      "decision": "Cell type labels are the identities (active.ident) of the authors' final Seurat object on Zenodo, not a meta.data column; read with base R readRDS (export_seurat.R), D. melanogaster cells only (build_clusters.py)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "pipeline",
+      "decision": "author_class from the label (glia, monoamine, peptide and neurotransmitter prefixes); integer labels are top-level clusters the authors left untyped: unannotated, held (untyped)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Unanno_<class> clusters (known class, no subtype) map to the class's broad term."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Glia: astrocyte-like, ensheathing and cortex glia to the adult central brain terms (exact, the dissection being the central brain); perineurial and subperineurial to the adult brain terms (FBbt has no central brain ones)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "DOP/SER (a mixture, not co-expressing cells) and Tbh (Tbh 97% but Tdc2 not detected, so not octopaminergic) to adult aminergic neuron."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Combined peptide labels (e.g. sNPF_CCHa2_AstC) map to each peptide's neuron term; FMRFa and RYa, with no FBbt neuron term, to adult peptidergic neuron."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Poxn_1-6 and Unanno_Poxn to adult GABAergic neuron (broad): the evidence (Gad1+, Poxn+, FBbt synonym 'DC Poxn-neuron') is not strong enough for adult ellipsoid body R-neuron."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Clock_2 to adult pacemaker neuron, following the authors' name, although clock genes are weak in the cluster."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "pipeline",
+      "decision": "Expression from the Zenodo CellRanger 7.1.0 matrices (the run the methods describe; GEO's per-sample matrices are an older CellRanger 5.0.1 run), the six libraries combined with cells named rep<n>_<barcode> (combine_matrices.py). Features keyed by FBgn (FlyBase 6.55), mapped to current genes."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-07",
+      "check": "D. melanogaster cell type frequencies from the Seurat identities against the authors' cell_type_freq.tsv (Zenodo Processed_Data).",
+      "result": "All 134 labels match over 49,839 nuclei."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Seurat cell names against the Zenodo CellRanger 7.1.0 barcodes.",
+      "result": "All 49,839 D. melanogaster cells found; the six libraries share one feature list (17,873 genes)."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "31 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Held cells.",
+      "result": "20 untyped clusters, 12,480 nuclei: in the dataset gene counts, not loaded."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "check_merged_genes.py.",
+      "result": "1 FlyBase merge (Or67c + lncRNA:CR44541), inputs differ, summed."
+    },
+    {
+      "date": "2026-12-07",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "alrm in AST 0.81; wrapper in CTX 0.65; Eaat2 in ENS 0.24; Tret1 in PRN 0.76; VAChT in Ach_1 0.63; Gad1 in GABA_1 0.82; VGlut1 in all 15 Glu types (0.26-1.0); ple in DOP_1 0.69; SerT in SER 1.0; Tdc2 in OCTY 1.0; ey in gamma-KC 0.60; tim in Clock_1 0.62; Poxn 0.64 and Gad1 0.94 in Poxn_1."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "c5a0846",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS MCP (OLS4); local FBbt checkout (fbbt-simple.obo)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-07"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache (stage definitions)",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-06"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-07"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1371/journal.pbio.3003120",
+      "type": "publication",
+      "label": "Comparative single-cell transcriptomic atlases of drosophilid brains suggest glial evolution during ecological adaptation",
+      "xrefs": [
+        "PMID:40299832",
+        "PMCID:PMC12040179",
+        "FlyBase:FBrf0262217"
+      ],
+      "description": "Lee et al. 2025, PLoS Biology. Full text read for the samples, strain, age, dissection and annotation.",
+      "url": "https://doi.org/10.1371/journal.pbio.3003120",
+      "accessed_at": "2026-12-07",
+      "files": []
+    },
+    {
+      "id": "GSE247965",
+      "type": "dataset",
+      "label": "Comparative single-cell transcriptomic atlases of drosophilid brains",
+      "xrefs": [
+        "BioProject:PRJNA1041314",
+        "SRA:SRP472357"
+      ],
+      "description": "GEO series: 10x snRNA-seq of the central brain of three drosophilids. Sample metadata read live (SOFT) for the six D. melanogaster libraries.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247965",
+      "accessed_at": "2026-12-07",
+      "files": []
+    },
+    {
+      "id": "10.5281/zenodo.15016454",
+      "type": "author_files",
+      "label": "Comparative single-cell transcriptomic analyses of drosophilid central brains (Zenodo)",
+      "description": "Authors' data and scripts (CC-BY-4.0): the final Seurat object (cell type labels), CellRanger 7.1.0 count matrices (expression), cell_type_freq.tsv and the analysis scripts (checks). Files extracted from the zips by HTTP range requests.",
+      "url": "https://zenodo.org/records/15016454",
+      "accessed_at": "2026-12-07",
+      "files": [
+        {
+          "path": "lee_2025/TrioBrain.integrated_slim_labeled_final.rds",
+          "description": "Authors' integrated Seurat object (Plots_Data.zip/Plots_Data/TrioBrain.integrated_slim_labeled_final.rds, extracted by HTTP range requests); its identities are the cell type labels (export_seurat.R).",
+          "url": "https://zenodo.org/api/records/15016454/files/Plots_Data.zip/content",
+          "sha256": "1ce7513c2510f1de16b5309145a9c2d85bc20e03487f4a079f1da8d690696dfe"
+        },
+        {
+          "path": "lee_2025/dmel/rep1/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 1 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_1/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "6e9b5bb476a61c0b214821de7e195560d9172ec92ae295874e75985d9f2e5dd1"
+        },
+        {
+          "path": "lee_2025/dmel/rep1/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 1 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_1/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "3419b890745dd9e36339d039e0f82ad08c57c6b344f6f5c7007003f1a068bc2d"
+        },
+        {
+          "path": "lee_2025/dmel/rep1/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 1 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_1/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        },
+        {
+          "path": "lee_2025/dmel/rep2/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 2 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_2/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "269d06d9374f016f1d06ddeefb9a81a45aeb558e3e64d2cfa0ec46903e70d43b"
+        },
+        {
+          "path": "lee_2025/dmel/rep2/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 2 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_2/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "84ed260da38298012bafca871e3154149ea45058978f1b89860498f57f944ad0"
+        },
+        {
+          "path": "lee_2025/dmel/rep2/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 2 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_2/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        },
+        {
+          "path": "lee_2025/dmel/rep3/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 3 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_3/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "c37c892b32afbb58a1c5bc81a341c85b03f3f57c916daa51091d9ed9d09de938"
+        },
+        {
+          "path": "lee_2025/dmel/rep3/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 3 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_3/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "9a0a273e42b93b6cc86d8c81a83453d21ed5ab770508863a486229c5699e60c0"
+        },
+        {
+          "path": "lee_2025/dmel/rep3/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 3 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_3/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        },
+        {
+          "path": "lee_2025/dmel/rep4/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 4 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_4/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "00f3bb48e8ea89b49f3dc3f79f6690e41835103598fafd7656010be070c74823"
+        },
+        {
+          "path": "lee_2025/dmel/rep4/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 4 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_4/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "a70836fe02e62dae945812ab345348fd4dc1ac89818e1765ec400136db2ffedb"
+        },
+        {
+          "path": "lee_2025/dmel/rep4/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 4 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_4/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        },
+        {
+          "path": "lee_2025/dmel/rep5/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 5 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_5/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "3bcbbc5b77553a63196733ac8dc4e923b60ddd3c295f93da712ea75a4d932221"
+        },
+        {
+          "path": "lee_2025/dmel/rep5/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 5 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_5/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "a195ed8ca6272f5661d61a557e1235bbad557ae6bbdae995155afc9d105ff834"
+        },
+        {
+          "path": "lee_2025/dmel/rep5/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 5 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_5/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        },
+        {
+          "path": "lee_2025/dmel/rep6/matrix.mtx.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 6 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_6/outs/filtered_feature_bc_matrix/matrix.mtx.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "60e8216164335e2f0dba826b7bea1322a7fea5dd995cc904045877334f2063cd"
+        },
+        {
+          "path": "lee_2025/dmel/rep6/barcodes.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 6 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_6/outs/filtered_feature_bc_matrix/barcodes.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "f376ebf6d150268a0aa90b5a01d54b9c693dcb0a080b65e9dbacbbb841a1b725"
+        },
+        {
+          "path": "lee_2025/dmel/rep6/features.tsv.gz",
+          "description": "CellRanger 7.1.0 filtered matrix, D. melanogaster library 6 (Drosophila_brain.zip: brain/Dmel.count/run_count_dmel_brain_6/outs/filtered_feature_bc_matrix/features.tsv.gz).",
+          "url": "https://zenodo.org/api/records/15016454/files/Drosophila_brain.zip/content",
+          "sha256": "cef52e3f187b76fd6ed2ce18ca67e07008c033c6b8e0404089842955960eceb3"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-3."
+    },
+    {
+      "id": "r",
+      "type": "language",
+      "label": "R",
+      "version": "4.6.1",
+      "description": "Base R readRDS of the authors' Seurat object (no Seurat installed): identities and metadata exported by export_seurat.R."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-07",
+      "description": "FBbt / FBdv / FBcv lookup during mapping (OLS MCP) and term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-07",
+      "description": "Gene ids mapped to current FlyBase genes (update_gene_ids.py); the strain looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-07",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py)."
+    },
+    {
+      "id": "zenodo",
+      "type": "service",
+      "label": "Zenodo",
+      "url": "https://zenodo.org",
+      "accessed_at": "2026-12-07",
+      "description": "Authors' files read from the record's zips by HTTP range requests."
+    },
+    {
+      "id": "pmc-bioc",
+      "type": "service",
+      "label": "PMC Open Access (BioC API)",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/APIs/BioC-PMC/",
+      "accessed_at": "2026-12-07",
+      "description": "Paper full text (BioC JSON)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, Zenodo, FlyBase), sample and cluster builds, FBbt type mappings, marker checks, expression and builds. No subagents."
+    }
+  ]
+}

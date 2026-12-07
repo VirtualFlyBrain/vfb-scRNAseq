@@ -2333,3 +2333,42 @@ decisions 2026-12-06/07.
 - **Build (stage 5):** `build_rdf.py`: 1 Dataset, 12 Samples, 12 Assays, 2 Clusterings,
   199 Clusters; publication FBrf0262893 from `source.fbrf`; `verify_mappings.py` OK (180
   FBbt terms). Recorded in `provenance.json`.
+
+## Lee 2025 (comparative drosophilid central brain atlases)
+
+PLoS Biol 2025, PMID 40299832, FBrf0262217; GEO GSE247965 (`lee_2025`). 10x snRNA-seq of
+the central brain (optic lobes removed) of 5-day-old mated females of *D. melanogaster*,
+*D. simulans* and *D. sechellia*, integrated and annotated together; CC-BY-4.0. The
+authors' Seurat object, CellRanger matrices, cell type frequencies and scripts are on
+Zenodo (10.5281/zenodo.15016454). Curator decisions 2026-12-07.
+
+- **Scope.** *D. melanogaster* only: 6 Samples / 6 Assays (`build_samples_from_geo.py`,
+  titles `snRNA-seq, D. melanogaster central brain, biol rep<n>`); Canton-S; *day 5 of
+  adulthood*, *adult central brain*.
+- **Clusters (stage 1):** the labels are the Seurat object's identities (`active.ident`),
+  not a meta.data column. `export_seurat.R` reads the 7.9 GB rds with base R `readRDS`
+  (no Seurat needed); `build_clusters.py` keeps the 49,839 *D. melanogaster* nuclei, one
+  Cluster per label (134), with `author_class` from the label. Per-type counts equal the
+  authors' `cell_type_freq.tsv`. The 20 integer labels are top-level clusters the
+  authors left untyped (12,480 nuclei): unannotated, held (untyped).
+- **FBbt mapping (stage 2):** once per type in `type_mapping/` (expanded per cluster).
+  Glia: astrocyte-like, ensheathing and cortex glia to the *adult central brain* terms
+  (exact); perineurial and subperineurial to the *adult brain* terms (no central brain
+  ones). Kenyon cells γ and α'β' exact, αβ subtypes broad; OPN exact. Neurotransmitter,
+  monoamine, clock, fru and peptide types broad to the class term; combined peptide labels
+  to each peptide's term; FMRFa and RYa (no neuron term) to *adult peptidergic neuron*.
+  DOP/SER (a mixture) and Tbh (no Tdc2) to *adult aminergic neuron*. `Unanno_<class>` to
+  the class term. Poxn types to *adult GABAergic neuron*: FBbt's *adult ellipsoid body
+  R-neuron* has the synonym "DC Poxn-neuron", but that is not enough evidence. Clock_2
+  stays *adult pacemaker neuron* (the authors' name) despite weak clock genes. 114 loaded
+  (8 exact, 106 broad), 20 held; all reviewed.
+- **Expression (stage 3):** from the Zenodo CellRanger 7.1.0 filtered matrices (the run
+  the methods describe; GEO's per-sample matrices are an older 5.0.1 run), the six
+  libraries side by side (`combine_matrices.py`; cells `rep<n>_<barcode>`). Features by
+  FBgn (FlyBase 6.55): 17,841 current, 32 secondary, 1 merge (Or67c + lncRNA:CR44541).
+  CPM, extent > 0.2: 17,872 genes; 114 clusters, 168,343 rows; Dataset gene counts total
+  14,473, filtered 5,157. Markers: *alrm* in AST, *wrapper* in CTX, *Tret1* in PRN,
+  *VGlut1* in all 15 Glu types, *SerT* in SER, *Tdc2* in OCTY, *Gad1* and *Poxn* in Poxn_1.
+- **Build:** `build_rdf.py`: 1 Dataset, 6 Samples, 6 Assays, 1 Clustering, 114 Clusters;
+  publication FBrf0262217 from `source.fbrf`; `verify_mappings.py` OK (31 FBbt terms).
+  Recorded in `provenance.json`.
