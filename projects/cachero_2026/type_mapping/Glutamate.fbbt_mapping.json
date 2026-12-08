@@ -1,0 +1,21 @@
+{
+  "cluster_label": "Glutamate",
+  "working_definition": "Author annotation 'Glutamate' (Cachero 2026 VNC neurons by fast neurotransmitter) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "Glutamate",
+    "glutamatergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "glutamatergic neuron",
+    "fbbt_id": "FBbt:00100291",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some glutamate secretion, neurotransmission (GO:0061535).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' Glutamate neurons (fast neurotransmitter annotation of all VNC neurons, 6-48 h APF); FBbt has no pupal or VNC-specific glutamatergic neuron term, so glutamatergic neuron, broad match.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00100291 glutamatergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

@@ -1,0 +1,30 @@
+{
+  "cluster_label": "15B primary",
+  "working_definition": "Author annotation '15B / primary' (Cachero 2026 VNC neurons by hemilineage and birth time) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "15B primary",
+    "hemilineage 15B primary neuron",
+    "lineage 15 primary neuron",
+    "motor neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "motor neuron",
+    "fbbt_id": "FBbt:00005123",
+    "fbbt_definition": "A neuron that sends movement impulses to the muscle system.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' primary 15B neurons: they assigned 15B identity to all primary motor neurons, which share many molecular features, and say primary 15B is 'to be intended more broadly motor neurons'. So motor neuron, broad match; NB2-3 lineage primary neuron (lineage 15) is not used, as the cluster holds motor neurons of other lineages too.",
+  "other_candidates": [
+    {
+      "fbbt_term": "NB2-3 lineage primary neuron",
+      "fbbt_id": "FBbt:00048869",
+      "fbbt_definition": "Any neuron that develops from neuroblast NB2-3 during the embryonic phase of neurogenesis. Most of these cells remain in an immature state in the larva and become motor neurons in the adult (Lacin and Truman, 2016).",
+      "reason_rejected": "The authors assign all primary motor neurons to 15B, not only those of lineage 15."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00005123 motor neuron.",
+  "new_term_needed": false,
+  "verification_needed": true
+}

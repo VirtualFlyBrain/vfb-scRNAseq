@@ -1,0 +1,21 @@
+{
+  "cluster_label": "astrocytes",
+  "working_definition": "Author annotation 'astrocytes' (Cachero 2026 VNC glia) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "astrocytes",
+    "astrocyte-like glial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "astrocyte-like glial cell",
+    "fbbt_id": "FBbt:00100505",
+    "fbbt_definition": "Neuropil associated glial cell of the central nervous system that has a dendritic morphology and elaborates inside the associated synaptic neuropil (Awasaki et al., 2008). Their nuclei are found at synaptic neuropil surfaces and they extend branched filiform or lamelliform processes that pervade the neuropil (Hartenstein, 2011). It expresses prospero, which specifies astrocyte-like, rather than ensheathing, fate in lineages that produce neuropil glia (Peco et al., 2016; Kato et al., 2020).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' astrocytes of the pupal VNC (marker alrm and Tre1); FBbt has no pupal VNC term, so astrocyte-like glial cell, broad match.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00100505 astrocyte-like glial cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

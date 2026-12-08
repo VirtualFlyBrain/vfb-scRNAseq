@@ -1,0 +1,21 @@
+{
+  "cluster_label": "Acetylcholine",
+  "working_definition": "Author annotation 'Acetylcholine' (Cachero 2026 VNC neurons by fast neurotransmitter) of the Cachero et al. 2026 developmental scRNA-seq atlas of the ventral nerve cord, 6-48 h APF, both sexes; one label per cell across stages.",
+  "searches_performed": [
+    "Acetylcholine",
+    "cholinergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "cholinergic neuron",
+    "fbbt_id": "FBbt:00007173",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that is capable of some acetylcholine secretion, neurotransmission (GO:0014055).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' Acetylcholine neurons (fast neurotransmitter annotation of all VNC neurons, 6-48 h APF); FBbt has no pupal or VNC-specific cholinergic neuron term, so cholinergic neuron, broad match.",
+  "other_candidates": [],
+  "recommendation": "Broad match to FBbt:00007173 cholinergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
