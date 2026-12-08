@@ -265,5 +265,50 @@
     "status": "released",
     "fbbt_release": "2026-11-02",
     "remapped": "2026-11-04: xie_2021 and li_2017 pupal clusters remapped to FBbt:00053686-708; Xie APL unheld (2 new Clusters). Requested terms not used: VM5v / VM7 adPN (the clusters are 'VM7 or VM5v', mapped to the common parent)"
+  },
+  {
+    "fbbt_issue": "FlyBase/drosophila-anatomy-developmental-ontology#2262",
+    "labels": [
+      "MNB Notch ON hemilineage primary neuron",
+      "NB3-1 Notch OFF hemilineage primary neuron",
+      "NB3-3 Notch ON hemilineage primary neuron",
+      "NB3-3 Notch OFF hemilineage primary neuron",
+      "NB3-5 Notch ON hemilineage primary neuron",
+      "NB3-5 Notch OFF hemilineage primary neuron",
+      "NB7-2 Notch ON hemilineage primary neuron",
+      "NB7-2 Notch OFF hemilineage primary neuron",
+      "NB6-1 Notch ON hemilineage primary neuron",
+      "NB6-1 Notch OFF hemilineage primary neuron",
+      "NB4-2 Notch ON hemilineage primary neuron",
+      "NB4-2 Notch OFF hemilineage primary neuron",
+      "NB6-2 Notch ON hemilineage primary neuron",
+      "NB6-2 Notch OFF hemilineage primary neuron"
+    ],
+    "clusters": {
+      "cachero_2026": [
+        "00A primary",
+        "04B primary",
+        "08A primary",
+        "08B primary",
+        "09A primary",
+        "09B primary",
+        "11A primary",
+        "11B primary",
+        "12A primary",
+        "12B primary",
+        "13A primary",
+        "13B primary",
+        "19A primary",
+        "19B primary",
+        "05B primary",
+        "07B primary",
+        "10B primary",
+        "16B primary",
+        "18B primary"
+      ]
+    },
+    "reason": "Cachero 2026 primary hemilineage clusters currently mapped broad to the lineage primary terms. On release: 00A, 04B, 08A, 08B, 09A, 09B, 11A, 11B, 12A, 12B, 13A, 13B, 19A, 19B primary -> new Notch ON/OFF primary terms FBbt:00053735-50 (exact); 05B, 07B, 10B, 16B, 18B primary -> exact on their lineage primary terms (Notch OFF other_type added). FBbt PR #2264. Also swap the Cachero DOI for FBrf0266327 in FBbt (#2263). Update provenance FBbt release before publishing (added 2026-12-08)",
+    "opened": "2026-12-08",
+    "status": "pending"
   }
 ]
