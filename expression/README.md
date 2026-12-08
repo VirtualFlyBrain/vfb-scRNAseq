@@ -40,3 +40,4 @@ report, and the counts JSON stay under `projects/<p>/`.
 | vfb_scRNAseq_expression_palmateer_2023.owl.gz | palmateer_2023 |
 | vfb_scRNAseq_expression_park_2025.owl.gz | park_2025 |
 | vfb_scRNAseq_expression_lee_2025.owl.gz | lee_2025 |
+| vfb_scRNAseq_expression_cachero_2026.owl.gz | cachero_2026 |

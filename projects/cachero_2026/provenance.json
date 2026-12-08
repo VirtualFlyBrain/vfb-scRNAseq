@@ -1,0 +1,641 @@
+{
+  "project": "cachero_2026",
+  "created_at": "2026-12-07",
+  "updated_at": "2026-12-08",
+  "summary": "Cachero et al. 2026 (Nature), developmental scRNA-seq atlas of the ventral nerve cord (DevSeqVNC) at 6, 24, 36 and 48 h APF, both sexes (GEO GSE304221). 24 Samples / 24 Assays (10x libraries pooling 2-3 stages, both sexes and several genotypes); GSM9145415 (SITTD8) has no cells in the authors' analysis. Five Clusterings from the authors' per-cell annotation over 372,561 cells (hemilineage x birth time, fast neurotransmitter, amines, precursors, glia): 112 clusters loaded (42 exact, 70 broad FBbt matches), 4 held (27X, Unclassified, hemilineage neurons with no birth time, unassigned glia; 86,669 cells). Summary expression as CPM from GEO's per-library CellRanger matrices (17,864 genes; 612,217 rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-12-07",
+      "by": "pipeline",
+      "decision": "Per-cell labels from the authors' metadata RDS files (github.com/FlyNeuroAtlas/DevSeqVNC, metadata/), read with base R (export_metadata.R); one Clustering per annotation set, each over all stages (build_clusters.py)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Hemilineage 'Unclassified' and 27X (no FBbt term) held; GliaCellType 'unassigned' held; neurons with a hemilineage but no birth time (stem region) one held cluster."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Stage on Samples is P-stage (the narrowest stage common to every library, which pools 2-3 of 6, 24, 36 and 48 h APF); sex mixed; genotypes not linked (they vary within a library)."
+    },
+    {
+      "date": "2026-12-07",
+      "by": "curator",
+      "decision": "Hemilineage secondary clusters to FBbt hemilineage (or single-hemilineage lineage) secondary neuron terms; primary clusters to the NB-named hemilineage primary terms where FBbt has them, else the lineage's primary neuron term (broad). 15B primary (all motor neurons per the authors) to motor neuron (broad)."
+    },
+    {
+      "date": "2026-12-08",
+      "by": "curator",
+      "decision": "MAP glia to perineurial glial cell (broad): CG6126-GAL4 clones are perineurial glia and Lago-Baldaia et al. 2023 (preprint v1) call them 'midline-associated perineurial glia'."
+    },
+    {
+      "date": "2026-12-08",
+      "by": "curator",
+      "decision": "Primary hemilineage clusters stay on the lineage primary terms until FBbt releases the new primary hemilineage terms (FBbt#2262, PR #2264); then re-map 19 clusters before publishing (checks/pending_fbbt_requests.json)."
+    },
+    {
+      "date": "2026-12-08",
+      "by": "pipeline",
+      "decision": "Expression from GEO's per-library CellRanger matrices (unfiltered; FBgn features), combined into one matrix of the authors' 372,561 cells named <library>_<barcode> (combine_matrices.py); every gene of a kept cell kept, so CPM uses each cell's full library. Features mapped to current FlyBase genes; FBti/FBtr/transgene features dropped."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-08",
+      "check": "Authors' cells against GEO barcodes.",
+      "result": "All 372,561 annotated cells found in the 23 libraries with cells; the libraries share one feature list (23,946 features)."
+    },
+    {
+      "date": "2026-12-08",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "77 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-08",
+      "check": "Held cells.",
+      "result": "4 held clusters, 86,669 cells: in the dataset gene counts, not loaded."
+    },
+    {
+      "date": "2026-12-08",
+      "check": "update_gene_ids.py (FlyBase FB2026_03).",
+      "result": "17,787 current, 80 secondary, 1 split, 662 withdrawn (1 FBgn; the rest transcripts, TE and transgene features), 5,416 not genes (FBti); 3 merges."
+    },
+    {
+      "date": "2026-12-08",
+      "check": "check_merged_genes.py.",
+      "result": "3 merges: Or67c + lncRNA:CR44541 and CG12688 + lncRNA:CR45484 differ (summed); CG11566 + stg1 zero everywhere."
+    },
+    {
+      "date": "2026-12-08",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "VGlut1 in Glutamate 1.0; Gad1 in GABA 1.0; ChAT in Acetylcholine 0.66; ple 1.0 and DAT 0.94 in dopamine; SerT in serotonin 0.95; Tdc2 in octopamine and tyramine 1.0; Hdc in histamine 1.0; alrm in astrocytes 0.69; dpn in NB 0.95; moody in subperineurial glia 0.80; CG6126 in MAP glia 0.70 (only there); wrapper in midline glia 1.0; Imp high in primary (06A 0.91) and dati in secondary (06A 0.98) neurons."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "e4cbfec",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS MCP (OLS4); local FBbt checkout",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-07"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-07"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1038/s41586-026-10797-w",
+      "type": "publication",
+      "label": "A global molecular code for birth order and neuronal identity in Drosophila",
+      "xrefs": [
+        "PMID:42486976",
+        "PMCID:PMC13538039",
+        "FlyBase:FBrf0266327"
+      ],
+      "description": "Cachero et al. 2026, Nature. Full text read for the samples, stages, dissection and annotation.",
+      "url": "https://doi.org/10.1038/s41586-026-10797-w",
+      "accessed_at": "2026-12-07",
+      "files": []
+    },
+    {
+      "id": "GSE304221",
+      "type": "dataset",
+      "label": "A global molecular code for birth order and neuronal identity in Drosophila",
+      "xrefs": [
+        "BioProject:PRJNA1297747",
+        "SRA:SRP604045"
+      ],
+      "description": "GEO series: 24 10x libraries of the pupal VNC. Sample metadata read live (SOFT); per-library CellRanger matrices for expression.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304221",
+      "accessed_at": "2026-12-08",
+      "files": [
+        {
+          "path": "cachero_2026/geo/GSM9145405_SITTA2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145405/suppl/GSM9145405_SITTA2_barcodes.tsv.gz",
+          "sha256": "6b754e268716d10b089fbb49c3f974a0a27346d1dab4bca9436147004f1edeaf"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145405_SITTA2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145405/suppl/GSM9145405_SITTA2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145405_SITTA2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTA2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145405/suppl/GSM9145405_SITTA2_matrix.mtx.gz",
+          "sha256": "08c5774164fcc2de44ec77876c28bcf3b068a7d7f193d5920f4ce806cb8799ac"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145406_SITTA8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145406/suppl/GSM9145406_SITTA8_barcodes.tsv.gz",
+          "sha256": "141d79e802617a7eb8d1641a6adddf7537fa22e502f10b91c9009841522307b6"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145406_SITTA8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145406/suppl/GSM9145406_SITTA8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145406_SITTA8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTA8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145406/suppl/GSM9145406_SITTA8_matrix.mtx.gz",
+          "sha256": "4eb876326d066d3eb3d80891145316cfb1886f47db3315e383352a5682fa5e87"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145407_SITTA9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145407/suppl/GSM9145407_SITTA9_barcodes.tsv.gz",
+          "sha256": "17aee77426d14e7010cfda8f205d18af1d9a1361d26f96bda78096e45b6ddd75"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145407_SITTA9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTA9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145407/suppl/GSM9145407_SITTA9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145407_SITTA9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTA9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145407/suppl/GSM9145407_SITTA9_matrix.mtx.gz",
+          "sha256": "b3581b54e81dc49cecb88c2c0e9e2ad7b9156d625a6a2ea103380afdbf14a16c"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145408_SITTB2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145408/suppl/GSM9145408_SITTB2_barcodes.tsv.gz",
+          "sha256": "5351fc2126773f778e4984c79fb637ddde1dd1711f5453953a9dcd7e9577c3f1"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145408_SITTB2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145408/suppl/GSM9145408_SITTB2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145408_SITTB2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTB2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145408/suppl/GSM9145408_SITTB2_matrix.mtx.gz",
+          "sha256": "23b8ca665c68bf15119425e6329d1a37491d4539e26a1fdf804cf4aeff619cd6"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145409_SITTB8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145409/suppl/GSM9145409_SITTB8_barcodes.tsv.gz",
+          "sha256": "8f0ea85296b04f20e4ed003d10fa98babb2d6e08bbd907d158d4651e25d527c1"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145409_SITTB8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145409/suppl/GSM9145409_SITTB8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145409_SITTB8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTB8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145409/suppl/GSM9145409_SITTB8_matrix.mtx.gz",
+          "sha256": "8112f3dbf9965ff86e882db694e76a26acc6df7b7295b32d1a2a34940233d1c5"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145410_SITTB9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145410/suppl/GSM9145410_SITTB9_barcodes.tsv.gz",
+          "sha256": "1f62c98c06dd072f26ac0497ab53483038d3806f7d785223b34a9314f02c70aa"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145410_SITTB9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTB9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145410/suppl/GSM9145410_SITTB9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145410_SITTB9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTB9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145410/suppl/GSM9145410_SITTB9_matrix.mtx.gz",
+          "sha256": "c83184d57c230b21b334bc129e0d9d31c658769b191983db94a2148385c4e8b2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145411_SITTC2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145411/suppl/GSM9145411_SITTC2_barcodes.tsv.gz",
+          "sha256": "96e1acda15bcd5ac55215465432d5aae828e606a272395579dbac7d80c3ab31e"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145411_SITTC2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145411/suppl/GSM9145411_SITTC2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145411_SITTC2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTC2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145411/suppl/GSM9145411_SITTC2_matrix.mtx.gz",
+          "sha256": "b9612cde74a53e293cf6c2f723d8f553053ee62b9f96163c7b60acd86a8a3e72"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145412_SITTC8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145412/suppl/GSM9145412_SITTC8_barcodes.tsv.gz",
+          "sha256": "949512aef37355bccf48925af2c177f2b40d5f32c107662f81a776366a0af6d9"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145412_SITTC8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145412/suppl/GSM9145412_SITTC8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145412_SITTC8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTC8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145412/suppl/GSM9145412_SITTC8_matrix.mtx.gz",
+          "sha256": "26668ba5230067d39e536063cab1d74b13df181b9bd1b812f8a1b7d57f0dcba0"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145413_SITTC9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145413/suppl/GSM9145413_SITTC9_barcodes.tsv.gz",
+          "sha256": "93cff10e65b6b8f5dcb0bf7c0487f168a8a1f167dfe0ca67696d789b38b2227e"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145413_SITTC9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTC9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145413/suppl/GSM9145413_SITTC9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145413_SITTC9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTC9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145413/suppl/GSM9145413_SITTC9_matrix.mtx.gz",
+          "sha256": "960502fb26ae0d48d092025ed752f73902efb145fdf62feb8e9407d295fc0e4c"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145414_SITTD2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTD2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145414/suppl/GSM9145414_SITTD2_barcodes.tsv.gz",
+          "sha256": "e1c9450c3a8a92324b88edb88686e6c1126a80c4f7511a2dae2ab642422c7747"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145414_SITTD2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTD2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145414/suppl/GSM9145414_SITTD2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145414_SITTD2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTD2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145414/suppl/GSM9145414_SITTD2_matrix.mtx.gz",
+          "sha256": "3b6affcf2650b00f8fcd6ed8b94508179ad01634617f6327ea5a2babbd162df7"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145416_SITTD9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTD9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145416/suppl/GSM9145416_SITTD9_barcodes.tsv.gz",
+          "sha256": "cd0f86c7675fd5dd31b9bd147d0346c12f6764d16215aab9f861c1e3193be55a"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145416_SITTD9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTD9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145416/suppl/GSM9145416_SITTD9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145416_SITTD9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTD9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145416/suppl/GSM9145416_SITTD9_matrix.mtx.gz",
+          "sha256": "5624fa63a3aeb90ac4b690451593be1eddbd7e8a7f08a31972e240e3ea75aa05"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145417_SITTE2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145417/suppl/GSM9145417_SITTE2_barcodes.tsv.gz",
+          "sha256": "9d9f5fda7feba6981eecbf298bc5a120f0d9e3cf1c7caea0a0777fe80174455a"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145417_SITTE2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145417/suppl/GSM9145417_SITTE2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145417_SITTE2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTE2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145417/suppl/GSM9145417_SITTE2_matrix.mtx.gz",
+          "sha256": "2a455c93ebca69497880fd1a493279ccb6edbf9a23ceb01a322b132cc5a9e0cf"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145418_SITTE8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145418/suppl/GSM9145418_SITTE8_barcodes.tsv.gz",
+          "sha256": "3caacb204ae32784c9cfc37e56ad9ea62f8fd10a7304366524efe73f9a09edd4"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145418_SITTE8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145418/suppl/GSM9145418_SITTE8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145418_SITTE8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTE8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145418/suppl/GSM9145418_SITTE8_matrix.mtx.gz",
+          "sha256": "8c6f61b4900e1e45e2ed3f862f5140507804132fc29d5941382fa46af8c03a3d"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145419_SITTE9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145419/suppl/GSM9145419_SITTE9_barcodes.tsv.gz",
+          "sha256": "b7f0d969e7a1317786ceafba6a0c7fb7f4858c1223f8bacdc69bfaeb2d9933de"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145419_SITTE9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTE9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145419/suppl/GSM9145419_SITTE9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145419_SITTE9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTE9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145419/suppl/GSM9145419_SITTE9_matrix.mtx.gz",
+          "sha256": "a24e40518ce33fa01f07345ae9dbd30b6c8e2be73d2b85e93639b011b82fa3cd"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145420_SITTF2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145420/suppl/GSM9145420_SITTF2_barcodes.tsv.gz",
+          "sha256": "89ecd72d9df29ce5b4d8f639734a1fcc1cb7b0e6e2e1341befcb1cfe251d8c5e"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145420_SITTF2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145420/suppl/GSM9145420_SITTF2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145420_SITTF2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTF2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145420/suppl/GSM9145420_SITTF2_matrix.mtx.gz",
+          "sha256": "9723bc9ab583719442ccae0bd342b65bb30bcf11f42fadc643ce66c9b25813fd"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145421_SITTF8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145421/suppl/GSM9145421_SITTF8_barcodes.tsv.gz",
+          "sha256": "47a55abb0a7070856a2e200844d9db262d958acd74fac4528b758ecf6b36ec61"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145421_SITTF8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145421/suppl/GSM9145421_SITTF8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145421_SITTF8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTF8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145421/suppl/GSM9145421_SITTF8_matrix.mtx.gz",
+          "sha256": "e73f775fcbca940c90bfe0c3cb7b5002440bf629a9cce0655f2bee70b0a7d0b9"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145422_SITTF9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145422/suppl/GSM9145422_SITTF9_barcodes.tsv.gz",
+          "sha256": "0ff66b46abc5a91dce8877d26349d54e05eaa02ad55412feaf08a93a868fbe11"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145422_SITTF9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTF9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145422/suppl/GSM9145422_SITTF9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145422_SITTF9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTF9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145422/suppl/GSM9145422_SITTF9_matrix.mtx.gz",
+          "sha256": "b2ae8402a3b139615beca53bd0ffe40647d9543e1ef892ff5e82e29f2f047c4f"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145423_SITTG2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145423/suppl/GSM9145423_SITTG2_barcodes.tsv.gz",
+          "sha256": "76a2ca3458122563d020f401830fe9a002ca9eb93e6de059d11a525bf53b9aa9"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145423_SITTG2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145423/suppl/GSM9145423_SITTG2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145423_SITTG2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTG2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145423/suppl/GSM9145423_SITTG2_matrix.mtx.gz",
+          "sha256": "1328fecd02941bc22f2f0ab571d5ad730fc888f483b3aa7289f0fc23950ee13c"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145424_SITTG8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145424/suppl/GSM9145424_SITTG8_barcodes.tsv.gz",
+          "sha256": "6858d55090f5c06ac2d14e1d10efbca8adb73363baa8cff0358cd1a40ba4a103"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145424_SITTG8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145424/suppl/GSM9145424_SITTG8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145424_SITTG8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTG8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145424/suppl/GSM9145424_SITTG8_matrix.mtx.gz",
+          "sha256": "9396e4fc055c7b2fe00e341401a9254e6412f83df0115192f2a8bd0819bef999"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145425_SITTG9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145425/suppl/GSM9145425_SITTG9_barcodes.tsv.gz",
+          "sha256": "320132e00819278efbf103e54bbdbf88f06ae5e2287815ee75c4f103e4955ea8"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145425_SITTG9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTG9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145425/suppl/GSM9145425_SITTG9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145425_SITTG9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTG9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145425/suppl/GSM9145425_SITTG9_matrix.mtx.gz",
+          "sha256": "3f09e95e2096ff5b166d63facf3d442ff30d0bf2f4eba5bf9c6e665f3ffcb86b"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145426_SITTH2_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145426/suppl/GSM9145426_SITTH2_barcodes.tsv.gz",
+          "sha256": "8b5453717c9417d61e7053cf21c8adc403584b9351d29f64a4b5c7c453ea5846"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145426_SITTH2_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145426/suppl/GSM9145426_SITTH2_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145426_SITTH2_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTH2 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145426/suppl/GSM9145426_SITTH2_matrix.mtx.gz",
+          "sha256": "57f49c64e599db1839b8dc2d224ba6d76055d36ee4ce22bf6cd775a43ff1e4b5"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145427_SITTH8_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145427/suppl/GSM9145427_SITTH8_barcodes.tsv.gz",
+          "sha256": "1ff434b2003b228082d48c0fae2bfcee5f6ec3e900fb60f1c055530e70aeda2d"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145427_SITTH8_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145427/suppl/GSM9145427_SITTH8_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145427_SITTH8_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTH8 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145427/suppl/GSM9145427_SITTH8_matrix.mtx.gz",
+          "sha256": "f24283398add3135d16132e525b76ea5e697b4c761e7bcd787ae81928f3a24fc"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145428_SITTH9_barcodes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145428/suppl/GSM9145428_SITTH9_barcodes.tsv.gz",
+          "sha256": "56128743b019fcf310303564a271257718f077fb75c9e5330377f9595ff704d4"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145428_SITTH9_genes.tsv.gz",
+          "description": "CellRanger per-library file, SITTH9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145428/suppl/GSM9145428_SITTH9_genes.tsv.gz",
+          "sha256": "d7f171a8d3315e54f439ff1adcac505ece42a7eab4157421a79fc9e8020adcc2"
+        },
+        {
+          "path": "cachero_2026/geo/GSM9145428_SITTH9_matrix.mtx.gz",
+          "description": "CellRanger per-library file, SITTH9 (unfiltered; combined by combine_matrices.py).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9145nnn/GSM9145428/suppl/GSM9145428_SITTH9_matrix.mtx.gz",
+          "sha256": "a54dcb0451a2265bb2a45358c7618ec0a75d8ef483110c1358cbc468edd9d141"
+        }
+      ]
+    },
+    {
+      "id": "github:FlyNeuroAtlas/DevSeqVNC",
+      "type": "author_files",
+      "label": "DevSeqVNC (authors' GitHub repository)",
+      "description": "Authors' per-cell metadata (metadata/ RDS files) with the cell type, hemilineage, birth time, neurotransmitter, amine, precursor and glia labels, at commit bed37b484f2e.",
+      "url": "https://github.com/FlyNeuroAtlas/DevSeqVNC",
+      "accessed_at": "2026-12-07",
+      "files": [
+        {
+          "path": "cachero_2026/meta/VNC_glia_metadata.rds",
+          "description": "Authors' per-cell metadata (VNC_glia_metadata.rds, DevSeqVNC metadata/), read by export_metadata.R.",
+          "url": "https://github.com/FlyNeuroAtlas/DevSeqVNC/raw/bed37b484f2e/metadata/VNC_glia_metadata.rds",
+          "sha256": "e8bbea082e83b18b277800af6771dad32e1d4062590b8d01d1faa6e76643c269"
+        },
+        {
+          "path": "cachero_2026/meta/VNC_metadata.rds",
+          "description": "Authors' per-cell metadata (VNC_metadata.rds, DevSeqVNC metadata/), read by export_metadata.R.",
+          "url": "https://github.com/FlyNeuroAtlas/DevSeqVNC/raw/bed37b484f2e/metadata/VNC_metadata.rds",
+          "sha256": "68accfd1142a608a73b0fde3ce6ce9d46a0c507f5afd842b590f5b8162dd6e36"
+        },
+        {
+          "path": "cachero_2026/meta/VNC_neurons_metadata.rds",
+          "description": "Authors' per-cell metadata (VNC_neurons_metadata.rds, DevSeqVNC metadata/), read by export_metadata.R.",
+          "url": "https://github.com/FlyNeuroAtlas/DevSeqVNC/raw/bed37b484f2e/metadata/VNC_neurons_metadata.rds",
+          "sha256": "d2ef67d152476838517946bf9d6ef44563b7b9a52d9c788d56302bafaa4bf907"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-3."
+    },
+    {
+      "id": "r",
+      "type": "language",
+      "label": "R",
+      "version": "4.6.1",
+      "description": "Base R readRDS of the authors' metadata RDS files (export_metadata.R)."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-08",
+      "description": "FBbt / FBdv / FBcv lookup during mapping (OLS MCP) and term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-08",
+      "description": "Gene ids mapped to current FlyBase genes (update_gene_ids.py)."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-08",
+      "description": "Series and Sample SOFT metadata (build_samples_from_geo.py); per-library matrices downloaded from the GEO FTP site."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, GitHub, FlyBase), sample and cluster builds, FBbt type mappings, marker checks, expression and builds. No subagents."
+    }
+  ]
+}
