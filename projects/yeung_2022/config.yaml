@@ -1,0 +1,68 @@
+# Yeung et al. 2022 (Commun Biol 5:1370; FBrf0255275): 10x scRNA-seq of dissected adult
+# compound eyes of Canton-S, 1-, 3- and 7-day-old males and 1-day-old females (40 eyes per
+# sample). GEO GSE214510 (per-sample CellRanger matrices); the authors' Seurat objects, one
+# per sample, are on Zenodo (10.5281/zenodo.23356581, deposited by the authors, CC BY 4.0).
+# Each sample was analysed separately (non-eye cells removed: fne, moody, repo), its clusters
+# typed from markers. Not in the old FlyBase/SCEA load. Curator decisions 2026-12-09: all
+# four samples; clusters at the rhodopsin subtype level where the authors' code
+# (github kygithubtokenaccount/Adult-Eye-scRNA-seq-R-codes, 2_Seurat_code.R) can be
+# applied to the deposited objects, else the deposited cell types.
+project: yeung_2022
+
+source:
+  doi: 10.1038/s42003-022-04337-1
+  pmid: "36517671"
+  pmcid: PMC9751288
+  fbrf: FBrf0255275
+  title: Single cell RNA sequencing of the adult Drosophila eye reveals distinct clusters and novel marker genes for all major cell types
+  journal: Communications Biology
+  year: 2022
+  first_author: Yeung
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE214510
+  bioproject: PRJNA885783
+  platform: GPL25244            # Illumina NovaSeq 6000
+  licence: CC-BY-4.0
+  assay_type: FBcv:0009000      # single-cell RNA-seq
+
+sample_build:
+  # GSM titles are "Canton-S, adult eye, <n>-Day old, <Sex>, scRNA-seq": one 10x library
+  # per sample, so Sample:Assay 1:1. GEO records no sex characteristic; the title gives it
+  # (also the Samples' set, so their names differ).
+  title_pattern: 'regex:Canton-S, adult eye, (?P<timepoint>\d+-Day) old, (?P<set>(?P<sex>Male|Female)), scRNA-seq'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  # Canton-S (GEO strain; methods) = FlyBase strain FBsn0000274, as for the other Canton-S
+  # studies (no stock centre line given).
+  strain: [FBsn0000274]
+  # GEO "age: <n> day(s) after eclosion" -> FBdv day <n> of adulthood (as for Davie 2018);
+  # tissue the dissected compound eye.
+  age_map:
+    "1 day after eclosion":
+      stage:  { fbdv_id: FBdv:00007076, label: day 1 of adulthood }
+      tissue: { fbbt_id: FBbt:00004508, label: eye }
+    "3 days after eclosion":
+      stage:  { fbdv_id: FBdv:00007078, label: day 3 of adulthood }
+      tissue: { fbbt_id: FBbt:00004508, label: eye }
+    "7 days after eclosion":
+      stage:  { fbdv_id: FBdv:00007082, label: day 7 of adulthood }
+      tissue: { fbbt_id: FBbt:00004508, label: eye }
+  # One Clustering per author object (each sample analysed separately).
+  clusterings:
+    - { id: male_1d, name: "Yeung 2022 1-day male adult eye cell types", sample_ids: [Male_1-Day] }
+    - { id: male_3d, name: "Yeung 2022 3-day male adult eye cell types", sample_ids: [Male_3-Day] }
+    - { id: male_7d, name: "Yeung 2022 7-day male adult eye cell types", sample_ids: [Male_7-Day] }
+    - { id: female_1d, name: "Yeung 2022 1-day female adult eye cell types", sample_ids: [Female_1-Day] }
+
+# Clusters (projects/yeung_2022/build_clusters.py, from export_seurat.R's per-cell
+# metadata): the authors' cell types, R7 and R8 split by rhodopsin where their code's
+# cluster numbers apply to the deposited object.
+annotations:
+  review_columns: [clustering, source_cluster_id, type]
+
+unidentified:
+  rule: none

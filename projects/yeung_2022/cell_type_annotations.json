@@ -1,0 +1,366 @@
+{
+  "source": {
+    "doi": "10.1038/s42003-022-04337-1",
+    "title": "Single cell RNA sequencing of the adult Drosophila eye reveals distinct clusters and novel marker genes for all major cell types"
+  },
+  "dataset": {
+    "accession": "GSE214510",
+    "label_source": "the authors' Seurat objects (Zenodo 10.5281/zenodo.23356581): the active identity (cell type), with R7 / R8 split by rhodopsin from the authors' code (2_Seurat_code.R) for the male samples",
+    "label_level": "author cell type / rhodopsin subtype",
+    "validate_against": "paper, Fig. 1-3 and Tables 2-3"
+  },
+  "annotations": [
+    {
+      "label": "male_1d_R1-6",
+      "type": "R1-R6 photoreceptor",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "R1-6",
+      "cell_number": 4079,
+      "cells_by_sample": {
+        "Male_1-Day": 4079
+      }
+    },
+    {
+      "label": "male_1d_Cone",
+      "type": "cone cell",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Cone",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "Male_1-Day": 28
+      }
+    },
+    {
+      "label": "male_1d_1_Pigment",
+      "type": "primary pigment cell",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "1_Pigment",
+      "cell_number": 122,
+      "cells_by_sample": {
+        "Male_1-Day": 122
+      }
+    },
+    {
+      "label": "male_1d_2,3_Pigments",
+      "type": "secondary and tertiary pigment cell",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "2,3_Pigments",
+      "cell_number": 4374,
+      "cells_by_sample": {
+        "Male_1-Day": 4374
+      }
+    },
+    {
+      "label": "male_1d_Rh3",
+      "type": "R7 photoreceptor expressing Rh3",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Rh3",
+      "cell_number": 911,
+      "cells_by_sample": {
+        "Male_1-Day": 911
+      }
+    },
+    {
+      "label": "male_1d_Rh4",
+      "type": "R7 photoreceptor expressing Rh4",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Rh4",
+      "cell_number": 632,
+      "cells_by_sample": {
+        "Male_1-Day": 632
+      }
+    },
+    {
+      "label": "male_1d_Rh5",
+      "type": "R8 photoreceptor expressing Rh5",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Rh5",
+      "cell_number": 113,
+      "cells_by_sample": {
+        "Male_1-Day": 113
+      }
+    },
+    {
+      "label": "male_1d_Rh6",
+      "type": "R8 photoreceptor expressing Rh6",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Rh6",
+      "cell_number": 678,
+      "cells_by_sample": {
+        "Male_1-Day": 678
+      }
+    },
+    {
+      "label": "male_1d_DRA",
+      "type": "dorsal rim area R7 and R8 photoreceptor",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "DRA",
+      "cell_number": 56,
+      "cells_by_sample": {
+        "Male_1-Day": 56
+      }
+    },
+    {
+      "label": "male_1d_Dorsal_3rd_R7",
+      "type": "dorsal third R7 photoreceptor (expressing Rh3 and Rh4)",
+      "clustering": "male_1d",
+      "clustering_name": "Yeung 2022 1-day male adult eye cell types",
+      "source_cluster_id": "Dorsal_3rd_R7",
+      "cell_number": 171,
+      "cells_by_sample": {
+        "Male_1-Day": 171
+      }
+    },
+    {
+      "label": "male_3d_R1-6",
+      "type": "R1-R6 photoreceptor",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "R1-6",
+      "cell_number": 3538,
+      "cells_by_sample": {
+        "Male_3-Day": 3538
+      }
+    },
+    {
+      "label": "male_3d_Cone",
+      "type": "cone cell",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Cone",
+      "cell_number": 56,
+      "cells_by_sample": {
+        "Male_3-Day": 56
+      }
+    },
+    {
+      "label": "male_3d_1_Pigment",
+      "type": "primary pigment cell",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "1_Pigment",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "Male_3-Day": 44
+      }
+    },
+    {
+      "label": "male_3d_2,3_Pigments",
+      "type": "secondary and tertiary pigment cell",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "2,3_Pigments",
+      "cell_number": 1551,
+      "cells_by_sample": {
+        "Male_3-Day": 1551
+      }
+    },
+    {
+      "label": "male_3d_Rh3",
+      "type": "R7 photoreceptor expressing Rh3",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Rh3",
+      "cell_number": 642,
+      "cells_by_sample": {
+        "Male_3-Day": 642
+      }
+    },
+    {
+      "label": "male_3d_Rh4",
+      "type": "R7 photoreceptor expressing Rh4",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Rh4",
+      "cell_number": 519,
+      "cells_by_sample": {
+        "Male_3-Day": 519
+      }
+    },
+    {
+      "label": "male_3d_Rh5",
+      "type": "R8 photoreceptor expressing Rh5",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Rh5",
+      "cell_number": 58,
+      "cells_by_sample": {
+        "Male_3-Day": 58
+      }
+    },
+    {
+      "label": "male_3d_Rh6",
+      "type": "R8 photoreceptor expressing Rh6",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Rh6",
+      "cell_number": 517,
+      "cells_by_sample": {
+        "Male_3-Day": 517
+      }
+    },
+    {
+      "label": "male_3d_DRA",
+      "type": "dorsal rim area R7 and R8 photoreceptor",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "DRA",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "Male_3-Day": 24
+      }
+    },
+    {
+      "label": "male_3d_Dorsal_3rd_R7",
+      "type": "dorsal third R7 photoreceptor (expressing Rh3 and Rh4)",
+      "clustering": "male_3d",
+      "clustering_name": "Yeung 2022 3-day male adult eye cell types",
+      "source_cluster_id": "Dorsal_3rd_R7",
+      "cell_number": 66,
+      "cells_by_sample": {
+        "Male_3-Day": 66
+      }
+    },
+    {
+      "label": "male_7d_R1-6",
+      "type": "R1-R6 photoreceptor",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "R1-6",
+      "cell_number": 2460,
+      "cells_by_sample": {
+        "Male_7-Day": 2460
+      }
+    },
+    {
+      "label": "male_7d_Cone",
+      "type": "cone cell",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "Cone",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "Male_7-Day": 24
+      }
+    },
+    {
+      "label": "male_7d_1_Pigment",
+      "type": "primary pigment cell",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "1_Pigment",
+      "cell_number": 48,
+      "cells_by_sample": {
+        "Male_7-Day": 48
+      }
+    },
+    {
+      "label": "male_7d_2,3_Pigments",
+      "type": "secondary and tertiary pigment cell",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "2,3_Pigments",
+      "cell_number": 1046,
+      "cells_by_sample": {
+        "Male_7-Day": 1046
+      }
+    },
+    {
+      "label": "male_7d_Rh3",
+      "type": "R7 photoreceptor expressing Rh3 (including dorsal rim area cells)",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "Rh3",
+      "cell_number": 525,
+      "cells_by_sample": {
+        "Male_7-Day": 525
+      }
+    },
+    {
+      "label": "male_7d_Rh4",
+      "type": "R7 photoreceptor expressing Rh4 (including dorsal third R7s)",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "Rh4",
+      "cell_number": 428,
+      "cells_by_sample": {
+        "Male_7-Day": 428
+      }
+    },
+    {
+      "label": "male_7d_Rh5",
+      "type": "R8 photoreceptor expressing Rh5",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "Rh5",
+      "cell_number": 63,
+      "cells_by_sample": {
+        "Male_7-Day": 63
+      }
+    },
+    {
+      "label": "male_7d_Rh6",
+      "type": "R8 photoreceptor expressing Rh6",
+      "clustering": "male_7d",
+      "clustering_name": "Yeung 2022 7-day male adult eye cell types",
+      "source_cluster_id": "Rh6",
+      "cell_number": 441,
+      "cells_by_sample": {
+        "Male_7-Day": 441
+      }
+    },
+    {
+      "label": "female_1d_R1-6",
+      "type": "R1-R6 photoreceptor",
+      "clustering": "female_1d",
+      "clustering_name": "Yeung 2022 1-day female adult eye cell types",
+      "source_cluster_id": "R1-6",
+      "cell_number": 3306,
+      "cells_by_sample": {
+        "Female_1-Day": 3306
+      }
+    },
+    {
+      "label": "female_1d_R7",
+      "type": "R7 photoreceptor",
+      "clustering": "female_1d",
+      "clustering_name": "Yeung 2022 1-day female adult eye cell types",
+      "source_cluster_id": "R7",
+      "cell_number": 961,
+      "cells_by_sample": {
+        "Female_1-Day": 961
+      }
+    },
+    {
+      "label": "female_1d_R8",
+      "type": "R8 photoreceptor",
+      "clustering": "female_1d",
+      "clustering_name": "Yeung 2022 1-day female adult eye cell types",
+      "source_cluster_id": "R8",
+      "cell_number": 385,
+      "cells_by_sample": {
+        "Female_1-Day": 385
+      }
+    },
+    {
+      "label": "female_1d_2,3_Pigments",
+      "type": "secondary and tertiary pigment cell",
+      "clustering": "female_1d",
+      "clustering_name": "Yeung 2022 1-day female adult eye cell types",
+      "source_cluster_id": "2,3_Pigments",
+      "cell_number": 1218,
+      "cells_by_sample": {
+        "Female_1-Day": 1218
+      }
+    }
+  ]
+}
