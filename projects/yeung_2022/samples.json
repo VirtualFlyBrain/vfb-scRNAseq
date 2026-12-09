@@ -1,0 +1,205 @@
+{
+  "dataset": {
+    "vfbseq_id": "VFBseq_00004612",
+    "accession": "GSE214510",
+    "site": "GEO"
+  },
+  "samples": [
+    {
+      "vfbseq_id": "VFBseq_00004613",
+      "sample_id": "Female_1-Day",
+      "set": "Female",
+      "timepoint": "1-Day",
+      "tissue_raw": "Adult compound eye",
+      "age_raw": "1 day after eclosion",
+      "stock": null,
+      "strain": [
+        "FBsn0000274"
+      ],
+      "sex": "female",
+      "stage": {
+        "fbdv_id": "FBdv:00007076",
+        "label": "day 1 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00004508",
+        "label": "eye"
+      },
+      "associated_dataset": "VFBseq_00004612",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004614"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00004615",
+      "sample_id": "Male_1-Day",
+      "set": "Male",
+      "timepoint": "1-Day",
+      "tissue_raw": "Adult compound eye",
+      "age_raw": "1 day after eclosion",
+      "stock": null,
+      "strain": [
+        "FBsn0000274"
+      ],
+      "sex": "male",
+      "stage": {
+        "fbdv_id": "FBdv:00007076",
+        "label": "day 1 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00004508",
+        "label": "eye"
+      },
+      "associated_dataset": "VFBseq_00004612",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004616"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00004617",
+      "sample_id": "Male_3-Day",
+      "set": "Male",
+      "timepoint": "3-Day",
+      "tissue_raw": "Adult compound eye",
+      "age_raw": "3 days after eclosion",
+      "stock": null,
+      "strain": [
+        "FBsn0000274"
+      ],
+      "sex": "male",
+      "stage": {
+        "fbdv_id": "FBdv:00007078",
+        "label": "day 3 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00004508",
+        "label": "eye"
+      },
+      "associated_dataset": "VFBseq_00004612",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004618"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00004619",
+      "sample_id": "Male_7-Day",
+      "set": "Male",
+      "timepoint": "7-Day",
+      "tissue_raw": "Adult compound eye",
+      "age_raw": "7 days after eclosion",
+      "stock": null,
+      "strain": [
+        "FBsn0000274"
+      ],
+      "sex": "male",
+      "stage": {
+        "fbdv_id": "FBdv:00007082",
+        "label": "day 7 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00004508",
+        "label": "eye"
+      },
+      "associated_dataset": "VFBseq_00004612",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004620"
+      ],
+      "n_assays": 1
+    }
+  ],
+  "assays": [
+    {
+      "vfbseq_id": "VFBseq_00004614",
+      "library_id": "Canton-S, adult eye, 1-Day old, Female, scRNA-seq",
+      "accession": "GSM6607493",
+      "sra": "SRX17760878",
+      "biosample": "SAMN31104513",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004613",
+      "associated_dataset": "VFBseq_00004612"
+    },
+    {
+      "vfbseq_id": "VFBseq_00004616",
+      "library_id": "Canton-S, adult eye, 1-Day old, Male, scRNA-seq",
+      "accession": "GSM6607490",
+      "sra": "SRX17760875",
+      "biosample": "SAMN31104516",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004615",
+      "associated_dataset": "VFBseq_00004612"
+    },
+    {
+      "vfbseq_id": "VFBseq_00004618",
+      "library_id": "Canton-S, adult eye, 3-Day old, Male, scRNA-seq",
+      "accession": "GSM6607491",
+      "sra": "SRX17760876",
+      "biosample": "SAMN31104515",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004617",
+      "associated_dataset": "VFBseq_00004612"
+    },
+    {
+      "vfbseq_id": "VFBseq_00004620",
+      "library_id": "Canton-S, adult eye, 7-Day old, Male, scRNA-seq",
+      "accession": "GSM6607492",
+      "sra": "SRX17760877",
+      "biosample": "SAMN31104514",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004619",
+      "associated_dataset": "VFBseq_00004612"
+    }
+  ],
+  "clusterings": [
+    {
+      "vfbseq_id": "VFBseq_00004621",
+      "subset": "male_1d",
+      "associated_dataset": "VFBseq_00004612",
+      "name": "Yeung 2022 1-day male adult eye cell types",
+      "samples": [
+        "VFBseq_00004615"
+      ]
+    },
+    {
+      "vfbseq_id": "VFBseq_00004622",
+      "subset": "male_3d",
+      "associated_dataset": "VFBseq_00004612",
+      "name": "Yeung 2022 3-day male adult eye cell types",
+      "samples": [
+        "VFBseq_00004617"
+      ]
+    },
+    {
+      "vfbseq_id": "VFBseq_00004623",
+      "subset": "male_7d",
+      "associated_dataset": "VFBseq_00004612",
+      "name": "Yeung 2022 7-day male adult eye cell types",
+      "samples": [
+        "VFBseq_00004619"
+      ]
+    },
+    {
+      "vfbseq_id": "VFBseq_00004624",
+      "subset": "female_1d",
+      "associated_dataset": "VFBseq_00004612",
+      "name": "Yeung 2022 1-day female adult eye cell types",
+      "samples": [
+        "VFBseq_00004613"
+      ]
+    }
+  ]
+}

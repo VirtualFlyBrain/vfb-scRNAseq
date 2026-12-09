@@ -234,6 +234,16 @@ def test_geo_title_regex_without_biorep_group():
     assert (p["sample_id"], p["timepoint"], p["biorep"]) == ("24h", "24h", None)
 
 
+def test_geo_title_regex_sex_group():
+    """A `sex` group gives the Sample's sex (Yeung 2022: GEO records none); nested in `set`
+    it also names the Sample, without repeating in the sample id."""
+    mod = _script("build_samples_from_geo")
+    p = mod.title_parser(r"regex:eye, (?P<timepoint>\d+-Day) old, (?P<set>(?P<sex>Male|Female))")(
+        "eye, 1-Day old, Female")
+    assert (p["sample_id"], p["set"], p["sex"]) == ("Female_1-Day", "Female", "Female")
+    assert mod.normalize_sex(p["sex"]) == "female"
+
+
 def test_update_gene_ids_annotation_id_features(tmp_path, monkeypatch):
     """`features_keyed_by: annotation_id`: the prefix is stripped, the gene Chado records
     for the annotation id becomes the input FBgn, the feature name stays the symbol."""

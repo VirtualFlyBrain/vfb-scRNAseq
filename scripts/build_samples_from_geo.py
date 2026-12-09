@@ -71,7 +71,9 @@ def title_parser(pattern: str | None) -> Callable[[str], dict | None]:
       optionally ``biorep`` (left out when there is one sample per timepoint), ``set``
       (strain/genotype group) and ``techrep``. Without ``techrep`` each GSM is its own
       biological sample (one library per sample). Any further named groups (e.g.
-      ``tissue``) also go into the sample id, after ``set``. GSMs whose title does not match
+      ``tissue``) also go into the sample id, after ``set``; a ``sex`` group (Male / Female)
+      gives the Sample's sex when GEO records none (not part of the sample id: nest it in
+      ``set``, ``(?P<set>(?P<sex>Male|Female))``, to name Samples by sex too). GSMs whose title does not match
       are not part of this dataset's scope and are skipped.
     """
     if pattern in (None, "set_timepoint_biorep_techrep"):
@@ -85,12 +87,13 @@ def title_parser(pattern: str | None) -> Callable[[str], dict | None]:
         if not m:
             return None
         g = m.groupdict()
-        extra = [v for k, v in g.items() if k not in ("set", "timepoint", "biorep", "techrep")]
+        extra = [v for k, v in g.items() if k not in ("set", "timepoint", "biorep", "techrep", "sex")]
         return {
             "set": g.get("set"),
             "timepoint": g["timepoint"],
             "biorep": g.get("biorep"),
             "techrep": g.get("techrep"),
+            "sex": g.get("sex"),
             "sample_id": "_".join(v for v in (g.get("set"), *extra, g["timepoint"], g.get("biorep")) if v),
         }
     return parse
@@ -178,7 +181,8 @@ def main() -> None:
         # present, leave unset and prompt the curator to check the paper.
         # `sample_build.sex: mixed` = curator-confirmed pooled-sex sample: left unset
         # (the schema sex slot is single-valued male/female), without the warning.
-        geo_sex = normalize_sex(gsm0.sex_hint)
+        # A title's `sex` group (title_pattern) counts as the GEO value.
+        geo_sex = normalize_sex(gsm0.sex_hint) or normalize_sex(members[0][0].get("sex"))
         cfg_sex = normalize_sex(sb.get("sex"))
         cfg_mixed = str(sb.get("sex", "")).strip().lower() == "mixed"
         sex = geo_sex or cfg_sex
