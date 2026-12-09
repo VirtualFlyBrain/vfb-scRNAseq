@@ -1,0 +1,348 @@
+{
+  "source": {
+    "doi": "10.1038/s41467-018-07540-z",
+    "title": "Single cell RNA-sequencing identifies a metabolic aspect of apoptosis in Rbf mutant"
+  },
+  "dataset": {
+    "accession": "GSE115476",
+    "label_source": "the authors' per-cell populations (ArrayExpress E-MTAB-7195 Cells_and_population.txt), named as in the paper",
+    "label_level": "author cluster",
+    "validate_against": "paper, Fig. 1 and Supplementary Table 1"
+  },
+  "annotations": [
+    {
+      "label": "ANT",
+      "type": "antenna",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "ANT",
+      "cell_number": 481,
+      "cells_by_sample": {
+        "WT_replicate_1": 9,
+        "WT_replicate_2": 11,
+        "WT_replicate_3": 31,
+        "WT_replicate_4": 38,
+        "WT_replicate_5": 10,
+        "WT_replicate_6": 4,
+        "WT_replicate_7": 128,
+        "WT_replicate_8": 53,
+        "WT_replicate_9": 27,
+        "WT_replicate_10": 118,
+        "WT_replicate_11": 52
+      }
+    },
+    {
+      "label": "DPE",
+      "type": "dorsal peripodial epithelium",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "DPE",
+      "cell_number": 526,
+      "cells_by_sample": {
+        "WT_replicate_1": 9,
+        "WT_replicate_2": 25,
+        "WT_replicate_3": 20,
+        "WT_replicate_4": 32,
+        "WT_replicate_5": 17,
+        "WT_replicate_6": 19,
+        "WT_replicate_7": 85,
+        "WT_replicate_8": 75,
+        "WT_replicate_9": 47,
+        "WT_replicate_10": 109,
+        "WT_replicate_11": 88
+      }
+    },
+    {
+      "label": "EAB",
+      "type": "eye-antennal border",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "EAB",
+      "cell_number": 790,
+      "cells_by_sample": {
+        "WT_replicate_1": 12,
+        "WT_replicate_2": 22,
+        "WT_replicate_3": 54,
+        "WT_replicate_4": 51,
+        "WT_replicate_5": 25,
+        "WT_replicate_6": 3,
+        "WT_replicate_7": 234,
+        "WT_replicate_8": 78,
+        "WT_replicate_9": 48,
+        "WT_replicate_10": 223,
+        "WT_replicate_11": 40
+      }
+    },
+    {
+      "label": "EPR",
+      "type": "early photoreceptor",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "EPR",
+      "cell_number": 1055,
+      "cells_by_sample": {
+        "WT_replicate_1": 27,
+        "WT_replicate_2": 56,
+        "WT_replicate_3": 60,
+        "WT_replicate_4": 58,
+        "WT_replicate_5": 66,
+        "WT_replicate_6": 33,
+        "WT_replicate_7": 176,
+        "WT_replicate_8": 116,
+        "WT_replicate_9": 70,
+        "WT_replicate_10": 174,
+        "WT_replicate_11": 219
+      }
+    },
+    {
+      "label": "HEMO",
+      "type": "hemocyte",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "HEMO",
+      "cell_number": 60,
+      "cells_by_sample": {
+        "WT_replicate_1": 1,
+        "WT_replicate_3": 7,
+        "WT_replicate_4": 1,
+        "WT_replicate_5": 2,
+        "WT_replicate_6": 2,
+        "WT_replicate_7": 7,
+        "WT_replicate_8": 1,
+        "WT_replicate_9": 2,
+        "WT_replicate_10": 34,
+        "WT_replicate_11": 3
+      }
+    },
+    {
+      "label": "INT",
+      "type": "interommatidial cell",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "INT",
+      "cell_number": 1882,
+      "cells_by_sample": {
+        "WT_replicate_1": 83,
+        "WT_replicate_2": 91,
+        "WT_replicate_3": 114,
+        "WT_replicate_4": 92,
+        "WT_replicate_5": 102,
+        "WT_replicate_6": 23,
+        "WT_replicate_7": 343,
+        "WT_replicate_8": 195,
+        "WT_replicate_9": 157,
+        "WT_replicate_10": 528,
+        "WT_replicate_11": 154
+      }
+    },
+    {
+      "label": "LPR",
+      "type": "late photoreceptor",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "LPR",
+      "cell_number": 800,
+      "cells_by_sample": {
+        "WT_replicate_1": 19,
+        "WT_replicate_2": 44,
+        "WT_replicate_3": 54,
+        "WT_replicate_4": 51,
+        "WT_replicate_5": 50,
+        "WT_replicate_6": 14,
+        "WT_replicate_7": 109,
+        "WT_replicate_8": 86,
+        "WT_replicate_9": 42,
+        "WT_replicate_10": 134,
+        "WT_replicate_11": 197
+      }
+    },
+    {
+      "label": "MF",
+      "type": "morphogenetic furrow",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "MF",
+      "cell_number": 1088,
+      "cells_by_sample": {
+        "WT_replicate_1": 35,
+        "WT_replicate_2": 55,
+        "WT_replicate_3": 38,
+        "WT_replicate_4": 88,
+        "WT_replicate_5": 37,
+        "WT_replicate_6": 31,
+        "WT_replicate_7": 201,
+        "WT_replicate_8": 93,
+        "WT_replicate_9": 92,
+        "WT_replicate_10": 295,
+        "WT_replicate_11": 123
+      }
+    },
+    {
+      "label": "OCx",
+      "type": "ocellar complex",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "OCx",
+      "cell_number": 694,
+      "cells_by_sample": {
+        "WT_replicate_1": 15,
+        "WT_replicate_2": 32,
+        "WT_replicate_3": 36,
+        "WT_replicate_4": 46,
+        "WT_replicate_5": 35,
+        "WT_replicate_6": 8,
+        "WT_replicate_7": 141,
+        "WT_replicate_8": 87,
+        "WT_replicate_9": 63,
+        "WT_replicate_10": 136,
+        "WT_replicate_11": 95
+      }
+    },
+    {
+      "label": "PG",
+      "type": "perineurial glia",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "PG",
+      "cell_number": 597,
+      "cells_by_sample": {
+        "WT_replicate_1": 3,
+        "WT_replicate_2": 27,
+        "WT_replicate_3": 18,
+        "WT_replicate_4": 47,
+        "WT_replicate_5": 46,
+        "WT_replicate_6": 51,
+        "WT_replicate_7": 66,
+        "WT_replicate_8": 62,
+        "WT_replicate_9": 56,
+        "WT_replicate_10": 139,
+        "WT_replicate_11": 82
+      }
+    },
+    {
+      "label": "PPN",
+      "type": "pre-proneural",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "PPN",
+      "cell_number": 696,
+      "cells_by_sample": {
+        "WT_replicate_1": 6,
+        "WT_replicate_2": 24,
+        "WT_replicate_3": 81,
+        "WT_replicate_4": 113,
+        "WT_replicate_5": 53,
+        "WT_replicate_6": 10,
+        "WT_replicate_7": 242,
+        "WT_replicate_8": 36,
+        "WT_replicate_9": 23,
+        "WT_replicate_10": 95,
+        "WT_replicate_11": 13
+      }
+    },
+    {
+      "label": "SMW",
+      "type": "second mitotic wave",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "SMW",
+      "cell_number": 203,
+      "cells_by_sample": {
+        "WT_replicate_1": 2,
+        "WT_replicate_2": 21,
+        "WT_replicate_3": 18,
+        "WT_replicate_4": 16,
+        "WT_replicate_5": 14,
+        "WT_replicate_6": 4,
+        "WT_replicate_7": 39,
+        "WT_replicate_8": 18,
+        "WT_replicate_9": 16,
+        "WT_replicate_10": 40,
+        "WT_replicate_11": 15
+      }
+    },
+    {
+      "label": "UND",
+      "type": "undifferentiated",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "UND",
+      "cell_number": 837,
+      "cells_by_sample": {
+        "WT_replicate_1": 38,
+        "WT_replicate_2": 16,
+        "WT_replicate_3": 74,
+        "WT_replicate_4": 58,
+        "WT_replicate_5": 22,
+        "WT_replicate_6": 10,
+        "WT_replicate_7": 406,
+        "WT_replicate_8": 77,
+        "WT_replicate_9": 35,
+        "WT_replicate_10": 86,
+        "WT_replicate_11": 15
+      }
+    },
+    {
+      "label": "VPE",
+      "type": "ventral peripodial epithelium",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "VPE",
+      "cell_number": 1085,
+      "cells_by_sample": {
+        "WT_replicate_1": 20,
+        "WT_replicate_2": 39,
+        "WT_replicate_3": 64,
+        "WT_replicate_4": 64,
+        "WT_replicate_5": 44,
+        "WT_replicate_6": 19,
+        "WT_replicate_7": 182,
+        "WT_replicate_8": 125,
+        "WT_replicate_9": 77,
+        "WT_replicate_10": 281,
+        "WT_replicate_11": 170
+      }
+    },
+    {
+      "label": "WG+SPG",
+      "type": "wrapping glia and subperineurial glia",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "WG+SPG",
+      "cell_number": 476,
+      "cells_by_sample": {
+        "WT_replicate_1": 3,
+        "WT_replicate_2": 14,
+        "WT_replicate_3": 16,
+        "WT_replicate_4": 33,
+        "WT_replicate_5": 39,
+        "WT_replicate_6": 19,
+        "WT_replicate_7": 73,
+        "WT_replicate_8": 32,
+        "WT_replicate_9": 49,
+        "WT_replicate_10": 130,
+        "WT_replicate_11": 68
+      }
+    },
+    {
+      "label": "other",
+      "type": "unassigned",
+      "clustering": "eye_disc",
+      "clustering_name": "Ariss 2018 third instar eye disc cell populations",
+      "source_cluster_id": "other",
+      "cell_number": 146,
+      "cells_by_sample": {
+        "WT_replicate_2": 2,
+        "WT_replicate_3": 7,
+        "WT_replicate_4": 7,
+        "WT_replicate_5": 84,
+        "WT_replicate_6": 27,
+        "WT_replicate_7": 7,
+        "WT_replicate_8": 1,
+        "WT_replicate_9": 2,
+        "WT_replicate_10": 9
+      },
+      "unannotated": true
+    }
+  ]
+}

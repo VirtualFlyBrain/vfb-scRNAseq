@@ -1,0 +1,63 @@
+# Ariss et al. 2018 (Nat Commun 9:5024; FBrf0240781): Drop-seq of wild-type wandering third
+# instar eye discs, 11 biological replicates of 50 discs each ("dissected at the optic stalk
+# and eye-antennal domain"), 11,416 cells in 15 named populations plus "other". GEO GSE115476
+# (raw DGE counts per replicate); the same libraries are in ArrayExpress E-MTAB-7195, whose
+# Cells_and_population.txt is the authors' per-cell population table. Not in the old
+# FlyBase/SCEA load. Curator decisions 2026-12-09: the wild-type atlas only (not the joint
+# wild-type + Rbf mutant clustering, E-MTAB-7194, or the 3 Rbf replicates); tissue
+# eye-antennal disc (the authors' populations include antenna cells, ANT).
+project: ariss_2018
+
+source:
+  doi: 10.1038/s41467-018-07540-z
+  pmid: "30479347"
+  pmcid: PMC6258665
+  fbrf: FBrf0240781
+  title: Single cell RNA-sequencing identifies a metabolic aspect of apoptosis in Rbf mutant
+  journal: Nature Communications
+  year: 2018
+  first_author: Ariss
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE115476
+  bioproject: PRJNA475131
+  sra_study: SRP150005
+  platform: GPL19132            # Illumina NextSeq 500
+  licence: CC-BY-4.0
+  assay_type: FBcv:0009000      # single-cell RNA-seq
+
+sample_build:
+  # GSM titles are "WT replicate <n>" (DMS<n> in the supplementary file names and in the
+  # ArrayExpress copy): each one Drop-seq library from its own dissection of 50 eye discs,
+  # so Sample:Assay 1:1. The "Rbf replicate <n>" GSMs (Rbf[120a] mutants) are out of scope.
+  title_pattern: 'regex:(?P<set>WT) (?P<timepoint>replicate) (?P<biorep>\d+)'
+  assay_method: { fbcv_id: FBcv:0009006, label: DROP-Seq }
+  assay_label: { unit: Drop-seq library }
+  # Larvae not sexed (GEO records none; ArrayExpress "not available").
+  sex: mixed
+  # Methods: "Wild-type stock used for scRNA-seq and genetic experiments: y, v; attp2
+  # (Bloomington#36303)" = FBst0036303, which has no FlyBase strain
+  # (scripts/flybase_stock_strains.py, 2026-12-09), so the stock alone is linked.
+  stock: [FBst0036303]
+  # GEO "developmental stage: wandering third instar larvae". Tissue: the eye-antennal disc
+  # (curator 2026-12-09), as the dissection kept part of the antennal domain.
+  age: wandering third instar larvae
+  age_map:
+    "wandering third instar larvae":
+      stage:  { fbdv_id: FBdv:00005341, label: wandering third instar larval stage }
+      tissue: { fbbt_id: FBbt:00001766, label: eye-antennal disc }
+  clusterings:
+    - { id: eye_disc, name: "Ariss 2018 third instar eye disc cell populations", all_samples: true }
+
+# Clusters (projects/ariss_2018/build_clusters.py, from E-MTAB-7195's Cells_and_population.txt):
+# one entry per author population, named as in the paper; "other" (cells in no population)
+# is held.
+annotations:
+  review_columns: [clustering, source_cluster_id, type]
+
+unidentified:
+  rule: none
+  hold_reasons: {unassigned: unassigned}
