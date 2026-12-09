@@ -1,0 +1,103 @@
+{
+  "dataset": {
+    "vfbseq_id": "VFBseq_00004657",
+    "accession": "GSE207799",
+    "site": "GEO"
+  },
+  "samples": [
+    {
+      "vfbseq_id": "VFBseq_00004658",
+      "sample_id": "sated_1",
+      "timepoint": "sated",
+      "biorep": "1",
+      "tissue_raw": "Brain",
+      "age_raw": "3 days",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0283998"
+      ],
+      "sex": null,
+      "stage": {
+        "fbdv_id": "FBdv:00007078",
+        "label": "day 3 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00047887",
+        "label": "adult central brain"
+      },
+      "associated_dataset": "VFBseq_00004657",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004659"
+      ],
+      "n_assays": 1
+    },
+    {
+      "vfbseq_id": "VFBseq_00004660",
+      "sample_id": "sated_2",
+      "timepoint": "sated",
+      "biorep": "2",
+      "tissue_raw": "Brain",
+      "age_raw": "3 days",
+      "stock": null,
+      "strain": null,
+      "genotype_includes": [
+        "FBal0283998"
+      ],
+      "sex": null,
+      "stage": {
+        "fbdv_id": "FBdv:00007078",
+        "label": "day 3 of adulthood"
+      },
+      "sample_tissue": {
+        "fbbt_id": "FBbt:00047887",
+        "label": "adult central brain"
+      },
+      "associated_dataset": "VFBseq_00004657",
+      "assay_vfbseq_ids": [
+        "VFBseq_00004661"
+      ],
+      "n_assays": 1
+    }
+  ],
+  "assays": [
+    {
+      "vfbseq_id": "VFBseq_00004659",
+      "library_id": "Flybrain_sated_1",
+      "accession": "GSM6318432",
+      "sra": "SRX16102677",
+      "biosample": "SAMN29614923",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004658",
+      "associated_dataset": "VFBseq_00004657"
+    },
+    {
+      "vfbseq_id": "VFBseq_00004661",
+      "library_id": "Flybrain_sated_2",
+      "accession": "GSM6318433",
+      "sra": "SRX16102678",
+      "biosample": "SAMN29614922",
+      "method": {
+        "fbcv_id": "FBcv:0009008",
+        "label": "10x sequencing"
+      },
+      "sample_vfbseq_id": "VFBseq_00004660",
+      "associated_dataset": "VFBseq_00004657"
+    }
+  ],
+  "clusterings": [
+    {
+      "vfbseq_id": "VFBseq_00004662",
+      "subset": "main",
+      "associated_dataset": "VFBseq_00004657",
+      "name": "Park 2022 adult central brain cell types (sated)",
+      "samples": [
+        "VFBseq_00004658",
+        "VFBseq_00004660"
+      ]
+    }
+  ]
+}
