@@ -1,0 +1,755 @@
+[
+  {
+    "type": "Publication",
+    "id": "FlyBase:FBrf0255275",
+    "neo_label": [
+      "pub"
+    ]
+  },
+  {
+    "type": "Dataset",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "name": "scRNAseq data from Yeung (2022)",
+    "title": "Single cell RNA sequencing of the adult Drosophila eye reveals distinct clusters and novel marker genes for all major cell types",
+    "accession": "GSE214510",
+    "neo_label": [
+      "DataSet",
+      "scRNAseq_DataSet",
+      "hasScRNAseq"
+    ],
+    "site": "vfb:GEO",
+    "licence": "vfb:VFBlicense_CC_BY_4_0",
+    "assay_type": "FBcv:0009000",
+    "total_gene_count": 10723,
+    "filtered_gene_count": 4578,
+    "publication": "FlyBase:FBrf0255275"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004613",
+    "name": "Adult compound eye, 1 day after eclosion, Female (Yeung 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004614"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00004508"
+    ],
+    "stage": "FBdv:00007076",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007011"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004615",
+    "name": "Adult compound eye, 1 day after eclosion, Male (Yeung 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004616"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00004508"
+    ],
+    "stage": "FBdv:00007076",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007004"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004617",
+    "name": "Adult compound eye, 3 days after eclosion, Male (Yeung 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004618"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00004508"
+    ],
+    "stage": "FBdv:00007078",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007004"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004619",
+    "name": "Adult compound eye, 7 days after eclosion, Male (Yeung 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004620"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00004508"
+    ],
+    "stage": "FBdv:00007082",
+    "strain": [
+      "FlyBase:FBsn0000274"
+    ],
+    "sex": "FBbt:00007004"
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004614",
+    "name": "Adult compound eye, 1 day after eclosion, Female, 10x library (Yeung 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004613"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6607493"
+    ],
+    "sra_xref": [
+      "SRX17760878"
+    ],
+    "biosample_xref": [
+      "SAMN31104513"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004616",
+    "name": "Adult compound eye, 1 day after eclosion, Male, 10x library (Yeung 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004615"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6607490"
+    ],
+    "sra_xref": [
+      "SRX17760875"
+    ],
+    "biosample_xref": [
+      "SAMN31104516"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004618",
+    "name": "Adult compound eye, 3 days after eclosion, Male, 10x library (Yeung 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004617"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6607491"
+    ],
+    "sra_xref": [
+      "SRX17760876"
+    ],
+    "biosample_xref": [
+      "SAMN31104515"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004620",
+    "name": "Adult compound eye, 7 days after eclosion, Male, 10x library (Yeung 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004619"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6607492"
+    ],
+    "sra_xref": [
+      "SRX17760877"
+    ],
+    "biosample_xref": [
+      "SAMN31104514"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "name": "Yeung 2022 1-day male adult eye cell types",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004615"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "name": "Yeung 2022 3-day male adult eye cell types",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004617"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "name": "Yeung 2022 7-day male adult eye cell types",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004619"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004624",
+    "name": "Yeung 2022 1-day female adult eye cell types",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004613"
+    ]
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004625",
+    "name": "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 4079,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00006007"
+    ],
+    "total_gene_count": 9301,
+    "filtered_gene_count": 2243
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004626",
+    "name": "cone cell cluster Cone (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004193"
+    ],
+    "total_gene_count": 5792,
+    "filtered_gene_count": 1788
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004627",
+    "name": "primary pigment cell cluster 1_Pigment (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 122,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004231"
+    ],
+    "total_gene_count": 7321,
+    "filtered_gene_count": 792
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004628",
+    "name": "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 4374,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004230"
+    ],
+    "total_gene_count": 9280,
+    "filtered_gene_count": 989
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004629",
+    "name": "R7 photoreceptor expressing Rh3 cluster Rh3 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 911,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000006"
+    ],
+    "total_gene_count": 8532,
+    "filtered_gene_count": 2775
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004630",
+    "name": "R7 photoreceptor expressing Rh4 cluster Rh4 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 632,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000005"
+    ],
+    "total_gene_count": 8332,
+    "filtered_gene_count": 2873
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004631",
+    "name": "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 113,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000004"
+    ],
+    "total_gene_count": 6995,
+    "filtered_gene_count": 2303
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004632",
+    "name": "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 678,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000003"
+    ],
+    "total_gene_count": 8290,
+    "filtered_gene_count": 2513
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004633",
+    "name": "dorsal rim area R7 and R8 photoreceptor cluster DRA (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 56,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004207"
+    ],
+    "total_gene_count": 6698,
+    "filtered_gene_count": 3173
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004634",
+    "name": "dorsal third R7 photoreceptor (expressing Rh3 and Rh4) cluster Dorsal_3rd_R7 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004621",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 171,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000005"
+    ],
+    "total_gene_count": 7452,
+    "filtered_gene_count": 2980
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004635",
+    "name": "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 3538,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00006007"
+    ],
+    "total_gene_count": 8514,
+    "filtered_gene_count": 1480
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004636",
+    "name": "cone cell cluster Cone (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 56,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004193"
+    ],
+    "total_gene_count": 5813,
+    "filtered_gene_count": 809
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004637",
+    "name": "primary pigment cell cluster 1_Pigment (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004231"
+    ],
+    "total_gene_count": 6675,
+    "filtered_gene_count": 2672
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004638",
+    "name": "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 1551,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004230"
+    ],
+    "total_gene_count": 8371,
+    "filtered_gene_count": 1044
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004639",
+    "name": "R7 photoreceptor expressing Rh3 cluster Rh3 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 642,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000006"
+    ],
+    "total_gene_count": 7801,
+    "filtered_gene_count": 1923
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004640",
+    "name": "R7 photoreceptor expressing Rh4 cluster Rh4 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 519,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000005"
+    ],
+    "total_gene_count": 7492,
+    "filtered_gene_count": 2083
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004641",
+    "name": "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 58,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000004"
+    ],
+    "total_gene_count": 5752,
+    "filtered_gene_count": 1749
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004642",
+    "name": "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 517,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000003"
+    ],
+    "total_gene_count": 7491,
+    "filtered_gene_count": 1652
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004643",
+    "name": "dorsal rim area R7 and R8 photoreceptor cluster DRA (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004207"
+    ],
+    "total_gene_count": 5415,
+    "filtered_gene_count": 2715
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004644",
+    "name": "dorsal third R7 photoreceptor (expressing Rh3 and Rh4) cluster Dorsal_3rd_R7 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004622",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 66,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000005"
+    ],
+    "total_gene_count": 6046,
+    "filtered_gene_count": 1868
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004645",
+    "name": "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 2460,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00006007"
+    ],
+    "total_gene_count": 7949,
+    "filtered_gene_count": 892
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004646",
+    "name": "cone cell cluster Cone (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004193"
+    ],
+    "total_gene_count": 4562,
+    "filtered_gene_count": 1168
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004647",
+    "name": "primary pigment cell cluster 1_Pigment (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004231"
+    ],
+    "total_gene_count": 5834,
+    "filtered_gene_count": 1047
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004648",
+    "name": "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 1046,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004230"
+    ],
+    "total_gene_count": 7885,
+    "filtered_gene_count": 855
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004649",
+    "name": "R7 photoreceptor expressing Rh3 (including dorsal rim area cells) cluster Rh3 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 525,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000006"
+    ],
+    "total_gene_count": 7064,
+    "filtered_gene_count": 1098
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004650",
+    "name": "R7 photoreceptor expressing Rh4 (including dorsal third R7s) cluster Rh4 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 428,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000005"
+    ],
+    "total_gene_count": 7036,
+    "filtered_gene_count": 1087
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004651",
+    "name": "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 63,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000004"
+    ],
+    "total_gene_count": 5066,
+    "filtered_gene_count": 1043
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004652",
+    "name": "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004623",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 441,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:02000003"
+    ],
+    "total_gene_count": 6944,
+    "filtered_gene_count": 1032
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004653",
+    "name": "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004624",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 3306,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00006007"
+    ],
+    "total_gene_count": 8896,
+    "filtered_gene_count": 2183
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004654",
+    "name": "R7 photoreceptor cluster R7 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004624",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 961,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004225"
+    ],
+    "total_gene_count": 8320,
+    "filtered_gene_count": 2850
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004655",
+    "name": "R8 photoreceptor cluster R8 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004624",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 385,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004227"
+    ],
+    "total_gene_count": 7658,
+    "filtered_gene_count": 2785
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004656",
+    "name": "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004624",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004612",
+    "cell_number": 1218,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00004230"
+    ],
+    "total_gene_count": 8456,
+    "filtered_gene_count": 1203
+  }
+]

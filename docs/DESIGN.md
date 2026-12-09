@@ -2446,3 +2446,41 @@ Curator decisions 2026-12-09.
   in VPE, *elav* in the photoreceptors.
 - **Build:** `build_rdf.py`: 1 Dataset, 11 Samples, 11 Assays, 1 Clustering, 15 Clusters;
   `verify_mappings.py` OK (10 FBbt terms). Recorded in `provenance.json`.
+
+## Yeung 2022 (adult compound eye)
+
+Commun Biol 2022, PMID 36517671, FBrf0255275; GEO GSE214510 (`yeung_2022`). 10x
+scRNA-seq of dissected compound eyes of Canton-S adults: 1-, 3- and 7-day-old males and
+1-day-old females, one library of 40 eyes each; CC-BY-4.0. Not in the old FlyBase/SCEA
+load. Each sample was analysed separately; the authors' Seurat objects (one per sample)
+are on Zenodo (10.5281/zenodo.23356581), their code on GitHub
+(kygithubtokenaccount/Adult-Eye-scRNA-seq-R-codes). Curator decisions 2026-12-09.
+
+- **Samples (stage 1):** 4 Samples / 4 Assays; *day <n> of adulthood*, *eye*, Canton-S
+  (FBsn0000274). GEO has no sex characteristic: the GSM title gives it
+  (`title_pattern`'s `sex` group, added to `build_samples_from_geo.py` for this).
+- **Clusters (stage 1):** `export_seurat.R` exports each object (base R) and
+  `build_clusters.py` takes each cell's active identity (the authors' cell type), splitting
+  R7 and R8 by rhodopsin (Rh3 / Rh4 / DRA / dorsal-third R7; Rh5 / Rh6) with the cluster
+  numbers of `2_Seurat_code.R`. That code matches the 1- and 3-day objects exactly; the
+  7-day object holds only the resolution-0.8 clusters, so DRA and dorsal-third R7 are not
+  split off there (in Rh3 and Rh4); the female object has its own clusters and only four
+  types (R1-6, R7, R8, 2,3_Pigments), so R7 and R8 are not split. One Clustering per
+  sample, Clusters named `<clustering>_<type>`: 32, 29,084 cells, none held.
+- **FBbt mapping (stage 2):** per author type (`type_mapping/`), copied to each cluster.
+  Exact: outer photoreceptor (R1-6), R7, R8, pale / yellow R7 (Rh3 / Rh4), pale / yellow
+  R8 (Rh5 / Rh6), cone cell, primary pigment cell; 7-day Rh3 (with DRA cells) pale R7 at
+  medium confidence. Broad: DRA to dorsal margin photoreceptor cell (the paper reads it as
+  DRA R7s and R8s), dorsal-third R7 to yellow R7, 2,3_Pigments to pigment cell. Reviewed.
+- **Expression (stage 3):** from GEO's CellRanger 6 filtered matrices (raw counts, FBgn
+  ids), the four libraries side by side (`combine_matrices.py`; every clustered cell is in
+  them; cells the authors removed are unassigned). Not the objects' counts: those are
+  SoupX-corrected and non-integer, and correction only trims the ambient photoreceptor
+  signal (*ninaE* in 1-day male 2,3_Pigments: 98% of cells raw, 86% corrected). 13,885
+  current, 77 secondary, 1 split, 1 withdrawn; 1 merge (CG11566 + stg1, zero everywhere).
+  CPM, extent > 0.2: 57,667 rows over 32 clusters. Markers: each *Rh* gene at 98-100% in
+  its own clusters (*Rh3* also in DRA and dorsal-third R7, *Rh4* in dorsal-third R7);
+  *hth* only in DRA; *ct* in Cone (and 3-day 1_Pigment). Ambient *ninaE* is in every
+  cluster.
+- **Build:** `build_rdf.py`: 1 Dataset, 4 Samples, 4 Assays, 4 Clusterings, 32 Clusters;
+  `verify_mappings.py` OK (11 FBbt terms). Recorded in `provenance.json`.

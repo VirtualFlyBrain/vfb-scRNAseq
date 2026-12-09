@@ -1,0 +1,363 @@
+{
+  "project": "yeung_2022",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "summary": "Yeung et al. 2022 (Commun Biol), 10x scRNA-seq of dissected adult compound eyes of Canton-S, 1-, 3- and 7-day-old males and 1-day-old females, from GEO GSE214510 (CellRanger matrices per library) and the authors' per-sample Seurat objects on Zenodo. Not in the old FlyBase/SCEA load. 4 Samples / Assays (one 10x library each). One Clustering per sample of the authors' cell types, R7 / R8 split by rhodopsin where their code applies: 32 Clusters, none held. Summary expression as CPM from the GEO counts (13,961 genes x 29,084 cells; 57,667 cluster x gene rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Licence CC-BY-4.0 (Communications Biology). Not in the old FlyBase/SCEA load. All four samples, including the 1-day female."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Clusters at the rhodopsin subtype level where the authors' code (2_Seurat_code.R) applies to the deposited objects (1- and 3-day males: Rh3 / Rh4 / DRA / dorsal-third R7, Rh5 / Rh6 R8; 7-day male: Rh3 / Rh4 / Rh5 / Rh6, DRA and dorsal-third R7 not split off), else the deposited cell types (1-day female)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Sample stage day <n> of adulthood (GEO age), tissue eye, strain Canton-S (FBsn0000274); sex from the GSM title."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "DRA maps to dorsal margin photoreceptor cell (FBbt:00004207, broad: the paper reads the cluster as DRA R7s and R8s), not to the R7 and R8 terms together. Mapping reviewed and merged (#164)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Samples from GEO: each GSM one Sample with one 10x library; sex from the title regex's sex group."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Clusters: export_seurat.R exports each Zenodo object with base R; build_clusters.py takes each cell's active identity and applies the code's cluster numbers for the rhodopsin split. Labels <clustering>_<type>; source_cluster_id the authors' name."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Expression from GEO's per-library CellRanger 6.0.1 filtered matrices (raw UMI counts, FBgn ids), side by side (combine_matrices.py; all 29,084 clustered cells present, 10,992 other barcodes unassigned), not the objects' SoupX-corrected non-integer counts. Gene ids mapped to current FlyBase genes. CPM over each cell's own counts; level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-09",
+      "check": "The authors' code's cluster numbers against the deposited objects' seurat_clusters.",
+      "result": "1- and 3-day male objects match exactly; the 7-day object holds the resolution-0.8 clusters only (no resolution-2 DRA / dorsal-third split); the female object's clusters do not match the code (4 types)."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "Object cells and genes against the GEO matrices.",
+      "result": "Every object cell is in its library's barcodes (11,164 / 16,275; 7,015 / 8,701; 5,035 / 6,335; 5,870 / 8,765); the same 13,964 genes."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "Ambient RNA, raw vs SoupX counts (1-day male).",
+      "result": "Fraction of cells with ninaE: 2,3_Pigments 0.98 raw vs 0.86 corrected; Rh3 in Rh6 R8s 0.48 vs 0.39. Correction changes little, so the raw counts are used as for the other datasets."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "check_merged_genes.py.",
+      "result": "1 FlyBase merge (CG11566 + stg1 -> FBgn0288700), zero in every cell; summed."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "11 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "Rh3, Rh4, Rh5, Rh6 each at 98-100% in their own clusters (Rh3 also in DRA and dorsal-third R7, Rh4 in dorsal-third R7); hth only in DRA; ct in Cone (and 3-day 1_Pigment); ninaE in every cluster (ambient)."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "b9c747a",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS4 API (verify_mappings.py); local fbbt.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1038/s42003-022-04337-1",
+      "type": "publication",
+      "label": "Single cell RNA sequencing of the adult Drosophila eye reveals distinct clusters and novel marker genes for all major cell types",
+      "xrefs": [
+        "PMID:36517671",
+        "PMCID:PMC9751288",
+        "FlyBase:FBrf0255275"
+      ],
+      "description": "Yeung et al. 2022, Commun Biol. Full text read for the samples, the cell types and their markers.",
+      "url": "https://doi.org/10.1038/s42003-022-04337-1",
+      "accessed_at": "2026-12-09",
+      "files": []
+    },
+    {
+      "id": "GSE214510",
+      "type": "dataset",
+      "label": "Single Cell RNA Sequencing of the Adult Drosophila Eye Reveals Distinct Clusters and Novel Marker Genes for All Major Cell Types",
+      "xrefs": [
+        "BioProject:PRJNA885783"
+      ],
+      "description": "GEO series: four 10x libraries. Sample metadata read live (SOFT); the per-library matrices are the expression input.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214510",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "yeung_2022/geo/GSM6607490_A1D_M_matrix.mtx.gz",
+          "description": "CellRanger 6.0.1 filtered matrix (A1D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607490/suppl/GSM6607490_A1D_M_matrix.mtx.gz",
+          "sha256": "f559d911446f3974782581de6829779e2c19883e65ce1875563e3529b9162718"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607490_A1D_M_barcodes.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered barcodes (A1D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607490/suppl/GSM6607490_A1D_M_barcodes.tsv.gz",
+          "sha256": "3534cb4e900129f76f772b18c5bca475d128b55db47db36ef3aa06b9a791fbfe"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607490_A1D_M_features.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered features (A1D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607490/suppl/GSM6607490_A1D_M_features.tsv.gz",
+          "sha256": "fde06cb84b894392a0257210ebd13bcddebff6ef93e785898ee84860949ac7a9"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607491_A3D_M_matrix.mtx.gz",
+          "description": "CellRanger 6.0.1 filtered matrix (A3D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607491/suppl/GSM6607491_A3D_M_matrix.mtx.gz",
+          "sha256": "c314260945483d8bd682b562ec06f2408ceb7935beadfed13f8ff18e7bc722ab"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607491_A3D_M_barcodes.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered barcodes (A3D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607491/suppl/GSM6607491_A3D_M_barcodes.tsv.gz",
+          "sha256": "bda9af3c57aef647f0f6436cd504cb60cfb68f599af5d2bfd43486756cf22106"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607491_A3D_M_features.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered features (A3D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607491/suppl/GSM6607491_A3D_M_features.tsv.gz",
+          "sha256": "d98c6aff1a6a71aef5238e23535d1f56fc2f329f59389127713d4ac01c067b0a"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607492_A7D_M_matrix.mtx.gz",
+          "description": "CellRanger 6.0.1 filtered matrix (A7D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607492/suppl/GSM6607492_A7D_M_matrix.mtx.gz",
+          "sha256": "a14c10cc68a2ecf3c366325ff8ed796da40e97d9c92a65b843dc7d62867cbd3e"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607492_A7D_M_barcodes.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered barcodes (A7D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607492/suppl/GSM6607492_A7D_M_barcodes.tsv.gz",
+          "sha256": "ebf418d4a25add13c8a2ae86003cd01bf12560eea7a8cabdc86d769d25b38a83"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607492_A7D_M_features.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered features (A7D_M).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607492/suppl/GSM6607492_A7D_M_features.tsv.gz",
+          "sha256": "34c946dfa361c34ed384d2b7f6246808d2a6a27498be29e5314a76d8ba197319"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607493_A1D_F_matrix.mtx.gz",
+          "description": "CellRanger 6.0.1 filtered matrix (A1D_F).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607493/suppl/GSM6607493_A1D_F_matrix.mtx.gz",
+          "sha256": "8bd49b9af20c29ce640abec70cb929a3663aca724607d40e18d7c0f15c772949"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607493_A1D_F_barcodes.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered barcodes (A1D_F).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607493/suppl/GSM6607493_A1D_F_barcodes.tsv.gz",
+          "sha256": "9f3820dd4e5e8ecd2d793f227621a9226e7ff6fe1ae86ddd87eaf60caf686188"
+        },
+        {
+          "path": "yeung_2022/geo/GSM6607493_A1D_F_features.tsv.gz",
+          "description": "CellRanger 6.0.1 filtered features (A1D_F).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6607nnn/GSM6607493/suppl/GSM6607493_A1D_F_features.tsv.gz",
+          "sha256": "7e46995bd472a1c2fbdfcbfccce4e064e5ae9599aa9dd8be85ebd57c59124c86"
+        },
+        {
+          "path": "yeung_2022/combined/matrix.mtx.gz",
+          "description": "The four libraries side by side (combine_matrices.py); expression input.",
+          "sha256": "c44b209ae5bb23d381af18d33a03a6e10b80de742e7431d805189fee0cc10af6"
+        },
+        {
+          "path": "yeung_2022/combined/features.tsv.gz",
+          "description": "FBgn, gene symbol of the combined matrix (CellRanger reference).",
+          "sha256": "e72b1638aaf185d35be8014f14db442afa3fe33964e9fadc4c419cf2889aa6f3"
+        },
+        {
+          "path": "yeung_2022/combined/barcodes.tsv.gz",
+          "description": "Cells of the combined matrix (<clustering>_<barcode>).",
+          "sha256": "1662820f2bd06ad290a7d0ade509c0244946aae886562ceeee31582c97153f7c"
+        }
+      ]
+    },
+    {
+      "id": "10.5281/zenodo.23356581",
+      "type": "dataset",
+      "label": "Yeung et al. 2022 adult eye Seurat objects",
+      "description": "The authors' Seurat objects, one per sample (CC BY 4.0).",
+      "url": "https://doi.org/10.5281/zenodo.23356581",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "yeung_2022/zenodo/Adult_1D_Male_CommBio.rds",
+          "description": "The authors' Seurat object for one sample (meta.data, active identity); cluster source.",
+          "url": "https://zenodo.org/records/23356581/files/Adult_1D_Male_CommBio.rds",
+          "sha256": "a5b26f83ec7619b26b2ef2c561285c414e6917101880dcfa1f0e269d9b718286"
+        },
+        {
+          "path": "yeung_2022/zenodo/Adult_3D_Male_CommBio.rds",
+          "description": "The authors' Seurat object for one sample (meta.data, active identity); cluster source.",
+          "url": "https://zenodo.org/records/23356581/files/Adult_3D_Male_CommBio.rds",
+          "sha256": "468ae574cd4a5f6c54efeff8dcb3c60c430aad3cea1e024f111c669059a59675"
+        },
+        {
+          "path": "yeung_2022/zenodo/Adult_7D_Male_CommBio.rds",
+          "description": "The authors' Seurat object for one sample (meta.data, active identity); cluster source.",
+          "url": "https://zenodo.org/records/23356581/files/Adult_7D_Male_CommBio.rds",
+          "sha256": "605f03af27b679993a82605075842f4c06d1e32053a206c546731092f8bee685"
+        },
+        {
+          "path": "yeung_2022/zenodo/Adult_1D_Female_CommBio.rds",
+          "description": "The authors' Seurat object for one sample (meta.data, active identity); cluster source.",
+          "url": "https://zenodo.org/records/23356581/files/Adult_1D_Female_CommBio.rds",
+          "sha256": "589577af675bdee5c4640d23d34a9b862666af787b750921401aed053e16dd96"
+        },
+        {
+          "path": "yeung_2022/memberships.tsv.gz",
+          "description": "Cell -> cluster (build_clusters.py); expression membership file.",
+          "sha256": "60559f995629adce20ca9643e6d0bb8da06acdbad80b58d10c3894cc34713cba"
+        }
+      ]
+    },
+    {
+      "id": "github-adult-eye-scrna-seq-r-codes",
+      "type": "author_files",
+      "label": "Adult-Eye-scRNA-seq-R-codes",
+      "description": "The authors' R code; 2_Seurat_code.R gives the cluster numbers of the rhodopsin subtypes.",
+      "url": "https://github.com/kygithubtokenaccount/Adult-Eye-scRNA-seq-R-codes",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "yeung_2022/2_Seurat_code.R",
+          "description": "Seurat analysis per sample.",
+          "sha256": "3a147768071395a55897b6adc664f74b0ccb7535041ff155e4301f9acdb912a9"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-3."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-09",
+      "description": "FBbt / FBdv / FBcv term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-09",
+      "description": "Gene ids mapped to current FlyBase genes (update_gene_ids.py); the strain looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-09",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py); CellRanger matrices downloaded."
+    },
+    {
+      "id": "zenodo",
+      "type": "service",
+      "label": "Zenodo",
+      "url": "https://zenodo.org",
+      "accessed_at": "2026-12-09",
+      "description": "The authors' Seurat objects."
+    },
+    {
+      "id": "pmc-efetch",
+      "type": "service",
+      "label": "NCBI PMC (E-utilities efetch)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+      "accessed_at": "2026-12-09",
+      "description": "Paper full text (JATS XML)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, Zenodo, the authors' code), export_seurat.R, sample and cluster builds, FBbt mappings, combine_matrices.py, checks, expression and builds."
+    }
+  ]
+}

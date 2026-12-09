@@ -171,6 +171,11 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   ArrayExpress E-MTAB-7195): Drop-seq, 11 replicates. One Clustering of the authors'
   per-cell populations: 15 loaded, 'other' held; expression from GEO's per-replicate DGE
   counts.
+- `projects/yeung_2022/` — Yeung et al. 2022, adult compound eye (PMID 36517671;
+  [GSE214510](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214510)): 10x, 1-, 3-
+  and 7-day males and 1-day females, one library each. One Clustering per sample of the
+  authors' cell types (Seurat objects on Zenodo), R7 / R8 split by rhodopsin where their
+  code applies: 32 loaded; expression from GEO's per-library CellRanger matrices.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -229,6 +234,7 @@ projects/park_2025/                      # AD Fly Cell Atlas head + body (author
 projects/lee_2025/                       # adult central brain cell types (authors' Seurat object + matrices on Zenodo)
 projects/cachero_2026/                   # pupal VNC hemilineages and glia (authors' metadata on GitHub + GEO matrices)
 projects/ariss_2018/                     # larval eye disc (GEO DGE counts + authors' per-cell populations on ArrayExpress)
+projects/yeung_2022/                     # adult compound eye (authors' Seurat objects on Zenodo + GEO matrices)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)

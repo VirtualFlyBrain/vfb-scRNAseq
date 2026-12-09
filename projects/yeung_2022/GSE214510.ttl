@@ -1,0 +1,459 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00004625 a FBcv:0009003 ;
+    rdfs:label "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 4079 ;
+    neo_custom:filtered_gene_count 2243 ;
+    neo_custom:total_gene_count 9301 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:00006007 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004626 a FBcv:0009003 ;
+    rdfs:label "cone cell cluster Cone (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 1788 ;
+    neo_custom:total_gene_count 5792 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:00004193 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004627 a FBcv:0009003 ;
+    rdfs:label "primary pigment cell cluster 1_Pigment (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 122 ;
+    neo_custom:filtered_gene_count 792 ;
+    neo_custom:total_gene_count 7321 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:00004231 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004628 a FBcv:0009003 ;
+    rdfs:label "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 4374 ;
+    neo_custom:filtered_gene_count 989 ;
+    neo_custom:total_gene_count 9280 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:00004230 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004629 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh3 cluster Rh3 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 911 ;
+    neo_custom:filtered_gene_count 2775 ;
+    neo_custom:total_gene_count 8532 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:02000006 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004630 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh4 cluster Rh4 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 632 ;
+    neo_custom:filtered_gene_count 2873 ;
+    neo_custom:total_gene_count 8332 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:02000005 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004631 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 2303 ;
+    neo_custom:total_gene_count 6995 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:02000004 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004632 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 678 ;
+    neo_custom:filtered_gene_count 2513 ;
+    neo_custom:total_gene_count 8290 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:02000003 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004633 a FBcv:0009003 ;
+    rdfs:label "dorsal rim area R7 and R8 photoreceptor cluster DRA (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 56 ;
+    neo_custom:filtered_gene_count 3173 ;
+    neo_custom:total_gene_count 6698 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:00004207 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004634 a FBcv:0009003 ;
+    rdfs:label "dorsal third R7 photoreceptor (expressing Rh3 and Rh4) cluster Dorsal_3rd_R7 (Yeung 2022 1-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 171 ;
+    neo_custom:filtered_gene_count 2980 ;
+    neo_custom:total_gene_count 7452 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004621 ;
+    RO:0002473 FBbt:02000005 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004635 a FBcv:0009003 ;
+    rdfs:label "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 3538 ;
+    neo_custom:filtered_gene_count 1480 ;
+    neo_custom:total_gene_count 8514 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:00006007 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004636 a FBcv:0009003 ;
+    rdfs:label "cone cell cluster Cone (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 56 ;
+    neo_custom:filtered_gene_count 809 ;
+    neo_custom:total_gene_count 5813 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:00004193 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004637 a FBcv:0009003 ;
+    rdfs:label "primary pigment cell cluster 1_Pigment (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 2672 ;
+    neo_custom:total_gene_count 6675 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:00004231 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004638 a FBcv:0009003 ;
+    rdfs:label "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 1551 ;
+    neo_custom:filtered_gene_count 1044 ;
+    neo_custom:total_gene_count 8371 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:00004230 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004639 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh3 cluster Rh3 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 642 ;
+    neo_custom:filtered_gene_count 1923 ;
+    neo_custom:total_gene_count 7801 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:02000006 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004640 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh4 cluster Rh4 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 519 ;
+    neo_custom:filtered_gene_count 2083 ;
+    neo_custom:total_gene_count 7492 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:02000005 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004641 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 58 ;
+    neo_custom:filtered_gene_count 1749 ;
+    neo_custom:total_gene_count 5752 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:02000004 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004642 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 517 ;
+    neo_custom:filtered_gene_count 1652 ;
+    neo_custom:total_gene_count 7491 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:02000003 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004643 a FBcv:0009003 ;
+    rdfs:label "dorsal rim area R7 and R8 photoreceptor cluster DRA (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 2715 ;
+    neo_custom:total_gene_count 5415 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:00004207 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004644 a FBcv:0009003 ;
+    rdfs:label "dorsal third R7 photoreceptor (expressing Rh3 and Rh4) cluster Dorsal_3rd_R7 (Yeung 2022 3-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 66 ;
+    neo_custom:filtered_gene_count 1868 ;
+    neo_custom:total_gene_count 6046 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004622 ;
+    RO:0002473 FBbt:02000005 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004645 a FBcv:0009003 ;
+    rdfs:label "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 2460 ;
+    neo_custom:filtered_gene_count 892 ;
+    neo_custom:total_gene_count 7949 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:00006007 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004646 a FBcv:0009003 ;
+    rdfs:label "cone cell cluster Cone (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 1168 ;
+    neo_custom:total_gene_count 4562 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:00004193 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004647 a FBcv:0009003 ;
+    rdfs:label "primary pigment cell cluster 1_Pigment (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 1047 ;
+    neo_custom:total_gene_count 5834 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:00004231 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004648 a FBcv:0009003 ;
+    rdfs:label "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 1046 ;
+    neo_custom:filtered_gene_count 855 ;
+    neo_custom:total_gene_count 7885 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:00004230 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004649 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh3 (including dorsal rim area cells) cluster Rh3 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 525 ;
+    neo_custom:filtered_gene_count 1098 ;
+    neo_custom:total_gene_count 7064 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:02000006 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004650 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor expressing Rh4 (including dorsal third R7s) cluster Rh4 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 428 ;
+    neo_custom:filtered_gene_count 1087 ;
+    neo_custom:total_gene_count 7036 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:02000005 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004651 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh5 cluster Rh5 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 63 ;
+    neo_custom:filtered_gene_count 1043 ;
+    neo_custom:total_gene_count 5066 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:02000004 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004652 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor expressing Rh6 cluster Rh6 (Yeung 2022 7-day male adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 441 ;
+    neo_custom:filtered_gene_count 1032 ;
+    neo_custom:total_gene_count 6944 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004623 ;
+    RO:0002473 FBbt:02000003 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004653 a FBcv:0009003 ;
+    rdfs:label "R1-R6 photoreceptor cluster R1-6 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 3306 ;
+    neo_custom:filtered_gene_count 2183 ;
+    neo_custom:total_gene_count 8896 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004624 ;
+    RO:0002473 FBbt:00006007 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004654 a FBcv:0009003 ;
+    rdfs:label "R7 photoreceptor cluster R7 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 961 ;
+    neo_custom:filtered_gene_count 2850 ;
+    neo_custom:total_gene_count 8320 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004624 ;
+    RO:0002473 FBbt:00004225 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004655 a FBcv:0009003 ;
+    rdfs:label "R8 photoreceptor cluster R8 (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 385 ;
+    neo_custom:filtered_gene_count 2785 ;
+    neo_custom:total_gene_count 7658 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004624 ;
+    RO:0002473 FBbt:00004227 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004656 a FBcv:0009003 ;
+    rdfs:label "secondary and tertiary pigment cell cluster 2,3_Pigments (Yeung 2022 1-day female adult eye cell types) (Yeung 2022)" ;
+    neo_custom:cell_count 1218 ;
+    neo_custom:filtered_gene_count 1203 ;
+    neo_custom:total_gene_count 8456 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004624 ;
+    RO:0002473 FBbt:00004230 ;
+    dcterms:source VFBseq:00004612 .
+
+FlyBase:FBrf0255275 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00004614 a FBcv:0003025 ;
+    rdfs:label "Adult compound eye, 1 day after eclosion, Female, 10x library (Yeung 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004613 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6607493",
+        "SAMN31104513",
+        "SRX17760878" .
+
+VFBseq:00004616 a FBcv:0003025 ;
+    rdfs:label "Adult compound eye, 1 day after eclosion, Male, 10x library (Yeung 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004615 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6607490",
+        "SAMN31104516",
+        "SRX17760875" .
+
+VFBseq:00004618 a FBcv:0003025 ;
+    rdfs:label "Adult compound eye, 3 days after eclosion, Male, 10x library (Yeung 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004617 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6607491",
+        "SAMN31104515",
+        "SRX17760876" .
+
+VFBseq:00004620 a FBcv:0003025 ;
+    rdfs:label "Adult compound eye, 7 days after eclosion, Male, 10x library (Yeung 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004619 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6607492",
+        "SAMN31104514",
+        "SRX17760877" .
+
+VFBseq:00004613 a FBcv:0003024 ;
+    rdfs:label "Adult compound eye, 1 day after eclosion, Female (Yeung 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007011 ;
+    RO:0002131 FBbt:00004508 ;
+    RO:0002352 VFBseq:00004614 ;
+    RO:0002490 FBdv:00007076 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0095000 FlyBase:FBsn0000274 .
+
+VFBseq:00004615 a FBcv:0003024 ;
+    rdfs:label "Adult compound eye, 1 day after eclosion, Male (Yeung 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00004508 ;
+    RO:0002352 VFBseq:00004616 ;
+    RO:0002490 FBdv:00007076 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0095000 FlyBase:FBsn0000274 .
+
+VFBseq:00004617 a FBcv:0003024 ;
+    rdfs:label "Adult compound eye, 3 days after eclosion, Male (Yeung 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00004508 ;
+    RO:0002352 VFBseq:00004618 ;
+    RO:0002490 FBdv:00007078 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0095000 FlyBase:FBsn0000274 .
+
+VFBseq:00004619 a FBcv:0003024 ;
+    rdfs:label "Adult compound eye, 7 days after eclosion, Male (Yeung 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00004508 ;
+    RO:0002352 VFBseq:00004620 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004612 ;
+    BAO:0095000 FlyBase:FBsn0000274 .
+
+VFBseq:00004624 a FBcv:0009002 ;
+    rdfs:label "Yeung 2022 1-day female adult eye cell types" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004613 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004623 a FBcv:0009002 ;
+    rdfs:label "Yeung 2022 7-day male adult eye cell types" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004619 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004621 a FBcv:0009002 ;
+    rdfs:label "Yeung 2022 1-day male adult eye cell types" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004615 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004622 a FBcv:0009002 ;
+    rdfs:label "Yeung 2022 3-day male adult eye cell types" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004617 ;
+    dcterms:source VFBseq:00004612 .
+
+VFBseq:00004612 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Yeung (2022)" ;
+    neo_custom:accession "GSE214510" ;
+    neo_custom:filtered_gene_count 4578 ;
+    neo_custom:total_gene_count 10723 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Single cell RNA sequencing of the adult Drosophila eye reveals distinct clusters and novel marker genes for all major cell types" ;
+    OBI:0000312 FBcv:0009000 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0255275 ;
+    oboInOwl:hasDbXref vfb:GEO .
+
