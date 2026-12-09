@@ -1,0 +1,410 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00004597 a FBcv:0009003 ;
+    rdfs:label "antenna cluster ANT (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 481 ;
+    neo_custom:filtered_gene_count 785 ;
+    neo_custom:total_gene_count 12690 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058170 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004598 a FBcv:0009003 ;
+    rdfs:label "dorsal peripodial epithelium cluster DPE (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 526 ;
+    neo_custom:filtered_gene_count 805 ;
+    neo_custom:total_gene_count 13281 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058139 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004599 a FBcv:0009003 ;
+    rdfs:label "eye-antennal border cluster EAB (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 790 ;
+    neo_custom:filtered_gene_count 794 ;
+    neo_custom:total_gene_count 13855 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058170 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004600 a FBcv:0009003 ;
+    rdfs:label "early photoreceptor cluster EPR (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 1055 ;
+    neo_custom:filtered_gene_count 1003 ;
+    neo_custom:total_gene_count 14818 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00048002 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004601 a FBcv:0009003 ;
+    rdfs:label "hemocyte cluster HEMO (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 60 ;
+    neo_custom:filtered_gene_count 733 ;
+    neo_custom:total_gene_count 8061 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00001684 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004602 a FBcv:0009003 ;
+    rdfs:label "interommatidial cell cluster INT (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 1882 ;
+    neo_custom:filtered_gene_count 616 ;
+    neo_custom:total_gene_count 15145 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00007369 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004603 a FBcv:0009003 ;
+    rdfs:label "late photoreceptor cluster LPR (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 800 ;
+    neo_custom:filtered_gene_count 1315 ;
+    neo_custom:total_gene_count 14789 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00048002 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004604 a FBcv:0009003 ;
+    rdfs:label "morphogenetic furrow cluster MF (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 1088 ;
+    neo_custom:filtered_gene_count 721 ;
+    neo_custom:total_gene_count 14464 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058170 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004605 a FBcv:0009003 ;
+    rdfs:label "ocellar complex cluster OCx (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 694 ;
+    neo_custom:filtered_gene_count 843 ;
+    neo_custom:total_gene_count 14073 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058141 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004606 a FBcv:0009003 ;
+    rdfs:label "perineurial glia cluster PG (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 597 ;
+    neo_custom:filtered_gene_count 641 ;
+    neo_custom:total_gene_count 13212 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00049611 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004607 a FBcv:0009003 ;
+    rdfs:label "pre-proneural cluster PPN (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 696 ;
+    neo_custom:filtered_gene_count 763 ;
+    neo_custom:total_gene_count 12736 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00059300 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004608 a FBcv:0009003 ;
+    rdfs:label "second mitotic wave cluster SMW (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 203 ;
+    neo_custom:filtered_gene_count 1119 ;
+    neo_custom:total_gene_count 11176 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00007369 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004609 a FBcv:0009003 ;
+    rdfs:label "undifferentiated cluster UND (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 837 ;
+    neo_custom:filtered_gene_count 474 ;
+    neo_custom:total_gene_count 12121 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00059300 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004610 a FBcv:0009003 ;
+    rdfs:label "ventral peripodial epithelium cluster VPE (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 1085 ;
+    neo_custom:filtered_gene_count 839 ;
+    neo_custom:total_gene_count 14773 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00058140 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004611 a FBcv:0009003 ;
+    rdfs:label "wrapping glia and subperineurial glia cluster WG+SPG (Ariss 2018 third instar eye disc cell populations) (Ariss 2018)" ;
+    neo_custom:cell_count 476 ;
+    neo_custom:filtered_gene_count 675 ;
+    neo_custom:total_gene_count 12551 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004596 ;
+    RO:0002473 FBbt:00049610 ;
+    dcterms:source VFBseq:00004573 .
+
+FlyBase:FBrf0240781 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00004575 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 1, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004574 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178860",
+        "SAMN09380093",
+        "SRX4180391" .
+
+VFBseq:00004577 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 10, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004576 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178869",
+        "SAMN09380112",
+        "SRX4180400" .
+
+VFBseq:00004579 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 11, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004578 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178870",
+        "SAMN09380111",
+        "SRX4180401" .
+
+VFBseq:00004581 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 2, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004580 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178861",
+        "SAMN09380092",
+        "SRX4180392" .
+
+VFBseq:00004583 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 3, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004582 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178862",
+        "SAMN09380091",
+        "SRX4180393" .
+
+VFBseq:00004585 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 4, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004584 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178863",
+        "SAMN09380090",
+        "SRX4180394" .
+
+VFBseq:00004587 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 5, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004586 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178864",
+        "SAMN09380089",
+        "SRX4180395" .
+
+VFBseq:00004589 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 6, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004588 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178865",
+        "SAMN09380088",
+        "SRX4180396" .
+
+VFBseq:00004591 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 7, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004590 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178866",
+        "SAMN09380087",
+        "SRX4180397" .
+
+VFBseq:00004593 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 8, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004592 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178867",
+        "SAMN09380086",
+        "SRX4180398" .
+
+VFBseq:00004595 a FBcv:0003025 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 9, Drop-seq library (Ariss 2018)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004594 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0000212 FBcv:0009006 ;
+    oboInOwl:hasDbXref "GSM3178868",
+        "SAMN09380113",
+        "SRX4180399" .
+
+VFBseq:00004574 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 1 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004575 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004576 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 10 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004577 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004578 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 11 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004579 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004580 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 2 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004581 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004582 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 3 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004583 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004584 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 4 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004585 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004586 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 5 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004587 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004588 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 6 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004589 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004590 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 7 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004591 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004592 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 8 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004593 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004594 a FBcv:0003024 ;
+    rdfs:label "eye disc, wandering third instar larvae, WT rep 9 (Ariss 2018)" ;
+    neo_property:nodeLabel "Sample" ;
+    RO:0002131 FBbt:00001766 ;
+    RO:0002352 VFBseq:00004595 ;
+    RO:0002490 FBdv:00005341 ;
+    dcterms:source VFBseq:00004573 ;
+    BAO:0095000 FlyBase:FBst0036303 .
+
+VFBseq:00004596 a FBcv:0009002 ;
+    rdfs:label "Ariss 2018 third instar eye disc cell populations" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004574,
+        VFBseq:00004576,
+        VFBseq:00004578,
+        VFBseq:00004580,
+        VFBseq:00004582,
+        VFBseq:00004584,
+        VFBseq:00004586,
+        VFBseq:00004588,
+        VFBseq:00004590,
+        VFBseq:00004592,
+        VFBseq:00004594 ;
+    dcterms:source VFBseq:00004573 .
+
+VFBseq:00004573 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Ariss (2018)" ;
+    neo_custom:accession "GSE115476" ;
+    neo_custom:filtered_gene_count 2076 ;
+    neo_custom:total_gene_count 16517 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Single cell RNA-sequencing identifies a metabolic aspect of apoptosis in Rbf mutant" ;
+    OBI:0000312 FBcv:0009000 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0240781 ;
+    oboInOwl:hasDbXref vfb:GEO .
+
