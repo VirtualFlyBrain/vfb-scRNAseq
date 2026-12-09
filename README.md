@@ -166,6 +166,11 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   6-48 h APF, both sexes, 24 libraries. Five Clusterings of the authors' per-cell labels
   (hemilineage x birth time, neurotransmitter, amines, precursors, glia): 112 loaded, 4
   held; expression from GEO's per-library matrices.
+- `projects/ariss_2018/` — Ariss et al. 2018, wild-type third instar eye disc (PMID
+  30479347; [GSE115476](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115476),
+  ArrayExpress E-MTAB-7195): Drop-seq, 11 replicates. One Clustering of the authors'
+  per-cell populations: 15 loaded, 'other' held; expression from GEO's per-replicate DGE
+  counts.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -223,6 +228,7 @@ projects/palmateer_2023/                 # pupal fru P1 neurons (authors' Seurat
 projects/park_2025/                      # AD Fly Cell Atlas head + body (authors' AnnData on GEO; controls only)
 projects/lee_2025/                       # adult central brain cell types (authors' Seurat object + matrices on Zenodo)
 projects/cachero_2026/                   # pupal VNC hemilineages and glia (authors' metadata on GitHub + GEO matrices)
+projects/ariss_2018/                     # larval eye disc (GEO DGE counts + authors' per-cell populations on ArrayExpress)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)

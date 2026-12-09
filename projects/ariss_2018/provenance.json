@@ -1,0 +1,285 @@
+{
+  "project": "ariss_2018",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "summary": "Ariss et al. 2018 (Nat Commun), Drop-seq of wild-type wandering third instar eye discs, from GEO GSE115476 (raw DGE counts per replicate) and the authors' per-cell population table in ArrayExpress E-MTAB-7195. Not in the old FlyBase/SCEA load. 11 Samples / Assays (one Drop-seq library per replicate of 50 discs). One Clustering, one Cluster per author population: 16 (15 named, 'other' held). Summary expression as CPM from the GEO counts (16,618 genes x 11,415 cells; 12,126 cluster x gene rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Licence CC-BY-4.0 (Nature Communications). Not in the old FlyBase/SCEA load. Chosen as the next dataset because the authors' per-cell labels are public (E-MTAB-7195 Cells_and_population.txt)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "The wild-type atlas only: not the joint wild-type + Rbf mutant clustering (E-MTAB-7194) or the 3 Rbf[120a] replicates."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Sample tissue eye-antennal disc (FBbt:00001766), not eye disc: the dissection kept part of the antennal domain and the authors have an antenna population (ANT). Stage wandering third instar larval stage (GEO). Sex mixed (not sexed). Stock y, v; attP2 (Bloomington 36303, FBst0036303; no FlyBase strain), named in the paper's methods."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "New FBbt terms requested for the MF, PPN, ANT and (optionally) EAB populations (FlyBase/drosophila-anatomy-developmental-ontology#2265; checks/pending_fbbt_requests.json); until released they broad-match epithelial cell of eye-antennal disc (MF, EAB, ANT) and eye disc visual progenitor cell (PPN). Mapping reviewed and merged (#161)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Samples from GEO: each 'WT replicate <n>' GSM one Sample with one Drop-seq library (DMS<n> in the file names and in ArrayExpress)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Clusters: build_clusters.py reads the authors' per-cell populations (Cells_and_population.txt, 11,416 cells) and names each from the paper; 'other' (cells in no population) held as unassigned."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Expression from GEO's per-replicate DGE matrices (raw UMI counts, Drop-seq_tools DigitalExpression, Ensembl 90 genes), the author cells side by side (combine_matrices.py; 11,415 of 11,416, one DMS2 cell is not in GEO). The DGEs carry gene symbols only; each is given its FBgn from the authors' annotation (Ensembl 90 GTF, every symbol unique there), then mapped to current FlyBase genes; the 5 transgene features (GFP, LacZ, miniWhite, FLP, Gal4) are dropped. CPM over each cell's own counts; level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-09",
+      "check": "Author cells against the GEO DGE matrices.",
+      "result": "11,415 of 11,416 cells found (DMS2_TATATAGGAAAG missing); the Expression Atlas reprocessing of E-MTAB-7195 has only 8,820 of them, so it is not used."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "Gene symbols resolved by symbol in Chado vs by the Ensembl 90 GTF.",
+      "result": "By symbol: 35 ambiguous and 946 by synonym only. By the GTF: all 16,636 gene symbols resolve to one FBgn; then 16,379 current, 247 secondary, 9 split and 1 withdrawn (FB2026_03)."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "check_merged_genes.py.",
+      "result": "8 FlyBase merges among the input ids; none with identical inputs, summed."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "10 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-09",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "Dll only in ANT; Lim1 only in EAB; Hml and He only in HEMO; repo and moody only in WG+SPG; PCNA only in SMW; ImpL2 highest in VPE (84%); mirr in DPE and OCx; oc highest in OCx; elav in EPR and LPR (and MF, SMW); dac in MF, PPN, SMW. sens, ato, h and the PG marker CG3168 are below the cutoff everywhere (low Drop-seq capture)."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "ea58f41",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS4 API (verify_mappings.py); local fbbt.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1038/s41467-018-07540-z",
+      "type": "publication",
+      "label": "Single cell RNA-sequencing identifies a metabolic aspect of apoptosis in Rbf mutant",
+      "xrefs": [
+        "PMID:30479347",
+        "PMCID:PMC6258665",
+        "FlyBase:FBrf0240781"
+      ],
+      "description": "Ariss et al. 2018, Nat Commun. Full text read for the samples (stock, stage, dissection, replicates) and the populations' names and markers.",
+      "url": "https://doi.org/10.1038/s41467-018-07540-z",
+      "accessed_at": "2026-12-09",
+      "files": []
+    },
+    {
+      "id": "GSE115476",
+      "type": "dataset",
+      "label": "Profiling the wild type (WT) and Rb mutant Drosophila eye disc using Drop-seq (single cell RNA-seq)",
+      "xrefs": [
+        "BioProject:PRJNA475131",
+        "SRA:SRP150005"
+      ],
+      "description": "GEO series: 11 wild-type and 3 Rbf Drop-seq libraries. Sample metadata read live (SOFT); the wild-type DGE matrices are the expression input.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115476",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "ariss_2018/geo/GSE115476_RAW.tar",
+          "description": "Per-replicate DGE matrices (GSM*_DMS<n>.expr.txt.gz, gene symbol x cell, raw UMI counts).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115476/suppl/GSE115476_RAW.tar",
+          "sha256": "6fffd97d7b98e12f537696db0492749d04c9fe0b6fef5b78509ccdf9344e04dd"
+        },
+        {
+          "path": "ariss_2018/combined/matrix.mtx.gz",
+          "description": "The author cells of the eleven wild-type replicates side by side (combine_matrices.py); expression input.",
+          "sha256": "76b42f561a49b1c5ae5fda694516bba60112214ba153a392d135f87ad4b32394"
+        },
+        {
+          "path": "ariss_2018/combined/features.tsv.gz",
+          "description": "FBgn (Ensembl 90) and gene symbol of the combined matrix.",
+          "sha256": "ecb72c4882d781d50cfd439d45bbb7503b973897dd0c73e8b1fd756100694706"
+        },
+        {
+          "path": "ariss_2018/combined/barcodes.tsv.gz",
+          "description": "Cells of the combined matrix (DMS<n>_<barcode>).",
+          "sha256": "f477595b907836615c6177d20ae515b1948b77300d212a20cb0d750cea4ad1fc"
+        }
+      ]
+    },
+    {
+      "id": "E-MTAB-7195",
+      "type": "dataset",
+      "label": "Single-cell RNA-seq on Drosophila melanogaster wild type third instar eye discs",
+      "xrefs": [
+        "ENA:ERP110903"
+      ],
+      "description": "ArrayExpress copy of the eleven wild-type libraries, with the authors' per-cell population table.",
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-7195",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "ariss_2018/Cells_and_population.txt",
+          "description": "Authors' population per cell (Sample_Cell, Population; 11,416 cells); cluster source.",
+          "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/195/E-MTAB-7195/Files/Cells_and_population.txt",
+          "sha256": "55a075b671a9461fb5e6b8551ebb64bcc3ef385155a4f0fccfb358178df438bf"
+        },
+        {
+          "path": "ariss_2018/E-MTAB-7195.sdrf.txt",
+          "description": "Sample and data relationship file (DMS<n> -> ENA run, stock, stage).",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/sc_experiments/E-MTAB-7195/E-MTAB-7195.sdrf.txt",
+          "sha256": "c78fc9de78cf69d18a0c219feb0397c214425fcbd4923eb70fefa4ac2d9a210c"
+        },
+        {
+          "path": "ariss_2018/memberships.tsv.gz",
+          "description": "Cell -> population (build_clusters.py); expression membership file.",
+          "sha256": "df7c810b37f4fffc0204205c358760a6336e262f5cdc2c2d30625a416d76c0d0"
+        }
+      ]
+    },
+    {
+      "id": "ensembl-90-dmel-gtf",
+      "type": "dataset",
+      "label": "Ensembl release 90 Drosophila melanogaster gene annotation (BDGP6)",
+      "description": "The authors' gene annotation; gene symbol -> FBgn for the DGE matrices.",
+      "url": "https://ftp.ensembl.org/pub/release-90/gtf/drosophila_melanogaster/Drosophila_melanogaster.BDGP6.90.gtf.gz",
+      "accessed_at": "2026-12-09",
+      "files": [
+        {
+          "path": "ariss_2018/Drosophila_melanogaster.BDGP6.90.gtf.gz",
+          "description": "GTF (gene records: gene_id, gene_name).",
+          "url": "https://ftp.ensembl.org/pub/release-90/gtf/drosophila_melanogaster/Drosophila_melanogaster.BDGP6.90.gtf.gz",
+          "sha256": "5acba69aff543f85595c6b923fc2f47699e89fb7622676d7a5d36ade8f76a5a8"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-3."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-09",
+      "description": "FBbt / FBdv / FBcv term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-09",
+      "description": "Gene ids mapped to current FlyBase genes (update_gene_ids.py); the paper's stock and strain looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-09",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py); DGE matrices downloaded."
+    },
+    {
+      "id": "ebi-arrayexpress",
+      "type": "service",
+      "label": "EBI ArrayExpress / BioStudies",
+      "url": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "accessed_at": "2026-12-09",
+      "description": "Authors' per-cell population table and SDRF."
+    },
+    {
+      "id": "pmc-efetch",
+      "type": "service",
+      "label": "NCBI PMC (E-utilities efetch)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+      "accessed_at": "2026-12-09",
+      "description": "Paper full text (JATS XML)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, ArrayExpress, FlyBase), sample and cluster builds, combine_matrices.py, FBbt mappings, the FBbt term request, checks, expression and builds. Subagents were used only to survey candidate datasets for public per-cell labels, before this one was chosen."
+    }
+  ]
+}

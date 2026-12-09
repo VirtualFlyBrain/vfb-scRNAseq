@@ -61,3 +61,21 @@ annotations:
 unidentified:
   rule: none
   hold_reasons: {unassigned: unassigned}
+
+# FBbt mappings are made per author population in mapping/ (one clustering).
+
+# Summary expression (scripts/build_expression.py) from the GEO DGE matrices (raw UMI
+# counts), the eleven replicates side by side (combine_matrices.py; cells named
+# DMS<n>_<barcode>, as in build_clusters.py's memberships). The DGEs carry gene symbols
+# only; combine_matrices.py gives each the FBgn of the authors' annotation (Ensembl 90 GTF),
+# which resolves every gene symbol (by symbol in Chado, 35 were ambiguous).
+expression:
+  matrix_file: ariss_2018/combined/matrix.mtx.gz
+  features_file: ariss_2018/combined/features.tsv.gz
+  barcodes_file: ariss_2018/combined/barcodes.tsv.gz
+  membership_file: ariss_2018/memberships.tsv.gz
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  gene_id_map: gene_id_map.tsv

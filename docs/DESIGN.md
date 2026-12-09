@@ -2412,3 +2412,37 @@ per-cell metadata are on GitHub (FlyNeuroAtlas/DevSeqVNC, `metadata/`). Curator 
 - **Build:** `build_rdf.py`: 1 Dataset, 24 Samples, 24 Assays, 5 Clusterings, 112
   Clusters; `verify_mappings.py` OK (77 FBbt terms). Recorded in `provenance.json`.
 
+## Ariss 2018 (wild-type third instar eye disc)
+
+Nat Commun 2018, PMID 30479347, FBrf0240781; GEO GSE115476, ArrayExpress E-MTAB-7195
+(`ariss_2018`). Drop-seq of wandering third instar eye discs, 11 wild-type replicates of
+50 discs each; CC-BY-4.0. Not in the old FlyBase/SCEA load. The authors' per-cell
+populations are in E-MTAB-7195 (`Cells_and_population.txt`); GEO has the raw DGE counts.
+Curator decisions 2026-12-09.
+
+- **Samples (stage 1):** 11 Samples / 11 Assays ("WT replicate <n>" = DMS<n>); *wandering
+  third instar larval stage*, *eye-antennal disc* (the dissection kept part of the antennal
+  domain; the authors have an antenna population), sex mixed, stock FBst0036303 (y, v;
+  attP2; no FlyBase strain). Out of scope: the 3 Rbf mutant replicates and the joint
+  wild-type + Rbf clustering (E-MTAB-7194).
+- **Clusters (stage 1):** `build_clusters.py`: one Clustering, one Cluster per author
+  population (15, named as in the paper), 'other' (146 cells in no population) held.
+- **FBbt mapping (stage 2):** per population in `mapping/`. Exact: the dorsal / ventral
+  peripodial epithelium and ocellar complex precursor cell terms (defined from this paper),
+  embryonic/larval hemocyte, interommatidial precursor cell (INT), and the migratory optic
+  stalk surface glial cell for the authors' undifferentiated, dividing 'perineurial glia'.
+  Broad: photoreceptors (early / late) to eye photoreceptor precursor cell, SMW to
+  interommatidial precursor cell, WG+SPG to larval retinal basal glial cell, PPN and UND to
+  eye disc visual progenitor cell, MF / EAB / ANT to epithelial cell of eye-antennal disc.
+  New terms requested for MF, PPN, ANT and EAB cells (FBbt#2265, in
+  `checks/pending_fbbt_requests.json`): re-mapped once released.
+- **Expression (stage 3):** `combine_matrices.py` puts the author cells of the eleven GEO
+  DGE matrices side by side (11,415 of 11,416; one DMS2 cell is not in GEO). The DGEs
+  carry symbols only; each takes the FBgn of the authors' annotation (Ensembl 90 GTF, every
+  symbol unique; by symbol in Chado 35 were ambiguous). Then 16,379 current, 247 secondary,
+  9 split and 1 withdrawn, 8 merges (summed); 5 transgene features dropped. CPM, extent >
+  0.2: 12,126 rows over 15 clusters. Markers: *Dll* only in ANT, *Lim1* only in EAB, *Hml*
+  / *He* only in HEMO, *repo* / *moody* only in WG+SPG, *PCNA* only in SMW, *ImpL2* highest
+  in VPE, *elav* in the photoreceptors.
+- **Build:** `build_rdf.py`: 1 Dataset, 11 Samples, 11 Assays, 1 Clustering, 15 Clusters;
+  `verify_mappings.py` OK (10 FBbt terms). Recorded in `provenance.json`.
