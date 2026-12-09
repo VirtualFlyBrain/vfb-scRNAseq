@@ -1,0 +1,29 @@
+{
+  "cluster_label": "ellipsoid body small-field ring neuron",
+  "working_definition": "The authors' SF-EB cluster (GABAergic class): ellipsoid body small-field ring neurons, identified by cv-c, Dh31 and Octbeta2R without 5-HT7 (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "ellipsoid body ring neuron",
+    "small field neuron of the central complex",
+    "ellipsoid body small field"
+  ],
+  "best_match": {
+    "fbbt_term": "adult ellipsoid body ring neuron",
+    "fbbt_id": "FBbt:00003649",
+    "fbbt_definition": "Large field neuron that forms ring-shaped arborizations in the ellipsoid body that circle the ellipsoid body canal (Hanesch et al., 1989). These arborizations may form complete or partial rings (Hanesch et al., 1989). There are two main subtypes, which can be distinguished by their extent of arborization outside of the ellipsoid body and their developmental origin (Hanesch et al., 1989; Omoto et al., 2018).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors call these ring neurons (GABAergic, with the ring neuron markers less 5-HT7), a subset they distinguish from the large-field ones; FBbt has no subdivision of this kind. Medium: FBbt places ring neurons under large field neurons of the central complex.",
+  "other_candidates": [
+    {
+      "fbbt_term": "small field neuron of the central complex",
+      "fbbt_id": "FBbt:00007514",
+      "fbbt_definition": "A small field neuron that innervates the adult central complex. The majority of small field neurons of the central complex are intrinsic to it, and they typically connect one central complex domain to another. Some also connect subdomains within a single central complex domain.",
+      "reason_rejected": "Mostly columnar neurons; the authors call these ring neurons, with ring neuron markers."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00003649 adult ellipsoid body ring neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

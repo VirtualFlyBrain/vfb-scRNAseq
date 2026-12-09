@@ -1,0 +1,29 @@
+{
+  "cluster_label": "41_mFB",
+  "working_definition": "The authors' mFB cluster (GABAergic class): medial fan-shaped body neurons, identified by cv-c and Dh31 without sNPF or Octbeta2R (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "medial fan-shaped body",
+    "fan-shaped body neuron",
+    "central complex neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult central complex neuron",
+    "fbbt_id": "FBbt:00049819",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that has synaptic IO in region some adult central complex (FBbt:00003632).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "FBbt has no term for fan-shaped body neurons in general or for a medial FB class; neurons with synaptic IO in the fan-shaped body are adult central complex neurons, broad match. Medium: the authors do not say whether these are tangential neurons.",
+  "other_candidates": [
+    {
+      "fbbt_term": "fan-shaped body tangential neuron",
+      "fbbt_id": "FBbt:00003657",
+      "fbbt_definition": "Neuron with a large arborization field that fills a layer of the fan-shaped body (FB) in both the transverse and longitudinal directions (Hanesch et al., 1989; Hulse et al., 2021). Their arbors do not usually show a separation into columns (Hanesch et al., 1989). As a population, these neurons arborize in all FB layers, but most cells target one layer (Hanesch et al., 1989; Hulse et al., 2021). They generally receive input in other regions and have presynaptic sites in the FB, but some are intrinsic to the FB (Hulse et al., 2021).",
+      "reason_rejected": "The authors do not say these are tangential neurons."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049819 adult central complex neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

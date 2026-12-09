@@ -1,0 +1,34 @@
+{
+  "cluster_label": "0_Other-ACh-DA",
+  "working_definition": "The authors' Other-ACh-DA cluster ('other' class) with cholinergic and dopaminergic markers (Park et al. 2022, Fig. 1F).",
+  "searches_performed": [
+    "cholinergic neuron",
+    "dopaminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult neuron",
+    "fbbt_id": "FBbt:00047095",
+    "fbbt_definition": "A neuron that is part of the adult nervous system. These can be born during the postembryonic phase of neurogenesis (Lacin and Truman, 2016) or they can develop from larval neurons during the pupal stage (Veverytsa and Allan, 2013).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "A remainder cluster named for two transmitter markers: the common parent of the two classes, adult neuron, broad (as Yeung 2022's DRA, curator 2026-12-09, rather than both classes).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult cholinergic neuron",
+      "fbbt_id": "FBbt:00058205",
+      "fbbt_definition": "Any cholinergic neuron of the adult.",
+      "reason_rejected": "Only one of the two markers named."
+    },
+    {
+      "fbbt_term": "adult dopaminergic neuron",
+      "fbbt_id": "FBbt:00058206",
+      "fbbt_definition": "Any dopaminergic neuron of the adult.",
+      "reason_rejected": "Only one of the two markers named."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00047095 adult neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
