@@ -5,28 +5,25 @@
     "dorsal rim area",
     "DRA photoreceptor",
     "dorsal margin photoreceptor cell R7",
-    "dorsal margin photoreceptor cell R8"
+    "dorsal margin photoreceptor cell R8",
+    "dorsal margin photoreceptor cell"
   ],
   "best_match": {
-    "fbbt_term": "dorsal margin photoreceptor cell R7",
-    "fbbt_id": "FBbt:00004449",
-    "fbbt_definition": "R7 photoreceptor of the dorsal rim area of the retina. It expresses the UV-detecting Rhodopsin 3 and extends to medulla layer M6, where it synapses to Dm-DRA1, but not Dm8 (Sancer et al., 2019).",
-    "match_type": "exact match",
-    "skos_mapping": "skos:exactMatch",
-    "confidence": "medium"
+    "fbbt_term": "dorsal margin photoreceptor cell",
+    "fbbt_id": "FBbt:00004207",
+    "fbbt_definition": "Any eye photoreceptor cell (FBbt:00006009) that is part of some dorsal margin ommatidium (FBbt:02000000).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
   },
-  "additional_matches": [
-    {
-      "fbbt_term": "dorsal margin photoreceptor cell R8",
-      "fbbt_id": "FBbt:00004209",
-      "fbbt_definition": "R8 photoreceptor of the dorsal rim area of the retina. It expresses the UV-detecting Rhodopsin 3 and extends to medulla layer M6, where it synapses to Dm-DRA2 (Sancer et al., 2019). In expression and morphology it is more similar to R7 cells than other R8 cells (Sancer et al., 2019).",
-      "match_type": "exact match",
-      "skos_mapping": "skos:exactMatch",
-      "confidence": "medium"
-    }
-  ],
-  "justification": "Both DRA R7s and R8s express Rh3 and hth; the paper takes this cluster to hold both, so it maps to both dorsal margin terms. Medium: whether R8s are in it rests on the paper's reading (the authors' code labels it R7).",
+  "justification": "Rh3- and hth-positive photoreceptors of the dorsal rim area: the paper reads the cluster as DRA R7s and R8s, so it maps to their common parent, dorsal margin photoreceptor cell (broad match).",
   "other_candidates": [
+    {
+      "fbbt_term": "dorsal margin photoreceptor cell R7",
+      "fbbt_id": "FBbt:00004449",
+      "fbbt_definition": "R7 photoreceptor of the dorsal rim area of the retina. It expresses the UV-detecting Rhodopsin 3 and extends to medulla layer M6, where it synapses to Dm-DRA1, but not Dm8 (Sancer et al., 2019).",
+      "reason_rejected": "The paper reads the cluster as holding DRA R8s as well as R7s."
+    },
     {
       "fbbt_term": "photoreceptor cell R7",
       "fbbt_id": "FBbt:00004225",
@@ -34,7 +31,7 @@
       "reason_rejected": "Parent of only one of the two cell types in the cluster."
     }
   ],
-  "recommendation": "Exact match to FBbt:00004449 dorsal margin photoreceptor cell R7, plus FBbt:00004209 dorsal margin photoreceptor cell R8.",
+  "recommendation": "Broad match to FBbt:00004207 dorsal margin photoreceptor cell.",
   "new_term_needed": false,
   "verification_needed": false
 }
