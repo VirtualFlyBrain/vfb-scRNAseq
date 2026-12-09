@@ -1,0 +1,40 @@
+{
+  "cluster_label": "male_1d_DRA",
+  "working_definition": "The authors' DRA cluster (1- and 3-day males): Rh3-positive photoreceptors that also express homothorax, read in the paper as dorsal rim area R7s and R8s (the code and the deposited identity type it as R7) (Yeung et al. 2022, Supplementary Fig. 4).",
+  "searches_performed": [
+    "dorsal rim area",
+    "DRA photoreceptor",
+    "dorsal margin photoreceptor cell R7",
+    "dorsal margin photoreceptor cell R8"
+  ],
+  "best_match": {
+    "fbbt_term": "dorsal margin photoreceptor cell R7",
+    "fbbt_id": "FBbt:00004449",
+    "fbbt_definition": "R7 photoreceptor of the dorsal rim area of the retina. It expresses the UV-detecting Rhodopsin 3 and extends to medulla layer M6, where it synapses to Dm-DRA1, but not Dm8 (Sancer et al., 2019).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "additional_matches": [
+    {
+      "fbbt_term": "dorsal margin photoreceptor cell R8",
+      "fbbt_id": "FBbt:00004209",
+      "fbbt_definition": "R8 photoreceptor of the dorsal rim area of the retina. It expresses the UV-detecting Rhodopsin 3 and extends to medulla layer M6, where it synapses to Dm-DRA2 (Sancer et al., 2019). In expression and morphology it is more similar to R7 cells than other R8 cells (Sancer et al., 2019).",
+      "match_type": "exact match",
+      "skos_mapping": "skos:exactMatch",
+      "confidence": "medium"
+    }
+  ],
+  "justification": "Both DRA R7s and R8s express Rh3 and hth; the paper takes this cluster to hold both, so it maps to both dorsal margin terms. Medium: whether R8s are in it rests on the paper's reading (the authors' code labels it R7).",
+  "other_candidates": [
+    {
+      "fbbt_term": "photoreceptor cell R7",
+      "fbbt_id": "FBbt:00004225",
+      "fbbt_definition": "Inner photoreceptor cell of the ommatidium whose rhabdomere is located distally, directly above that of R8 (Wernet and Desplan, 2004). It has a single axon that extends through a single column of the lamina without making synapses (Fischbach and Dittrich, 1989). This axon crosses the first optic chiasm and extends through a single column of the medulla where it makes pre-synaptic contacts, mainly in medulla layers M1 and M5 (Takemura et al., 2008), before terminating in M6 (Gao et al., 2008; Sancer et al., 2019). It forms reciprocal inhibitory histaminergic synapses with the R8 photoreceptor of the same optic column (Schnaitmann et al., 2018), with a large proportion in the first optic chiasm (Kind et al., 2021).",
+      "reason_rejected": "Parent of only one of the two cell types in the cluster."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00004449 dorsal margin photoreceptor cell R7, plus FBbt:00004209 dorsal margin photoreceptor cell R8.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
