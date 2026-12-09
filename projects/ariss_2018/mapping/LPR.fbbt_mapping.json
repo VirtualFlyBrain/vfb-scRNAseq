@@ -1,0 +1,36 @@
+{
+  "cluster_label": "LPR",
+  "working_definition": "The authors' late photoreceptor population (LPR) of the wild-type third instar eye disc: more mature differentiating photoreceptors posterior to the morphogenetic furrow (elav, futsch, Appl), after the transcriptional switch the authors relate to axonogenesis. The cone cell marker cut is also detected throughout it, as cone precursors were not separated from photoreceptors (Ariss et al. 2018, Fig. 3a, Fig. 4).",
+  "searches_performed": [
+    "late photoreceptor",
+    "photoreceptor precursor",
+    "eye photoreceptor cell",
+    "cone cell"
+  ],
+  "best_match": {
+    "fbbt_term": "eye photoreceptor precursor cell",
+    "fbbt_id": "FBbt:00048002",
+    "fbbt_definition": "Immature neuron of the eye disc that will develop into one of the photoreceptors (R1-R8) of the adult eye.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors type this population as photoreceptors (late); in the larval eye disc they are immature, so eye photoreceptor precursor cell. The early / late split is not in FBbt, so broad match. The authors' note that cone precursors are likely included does not change their typing (composed primarily of).",
+  "other_candidates": [
+    {
+      "fbbt_term": "eye photoreceptor cell",
+      "fbbt_id": "FBbt:00006009",
+      "fbbt_definition": "Photoreceptor cell that forms the core of each ommatidium in the adult eye. Eight of these photoreceptors are arranged in each ommatidial core, bundled like the staves of a barrel. Each has a photosensitive rhabdomere that projects into the barrel cavity and adjacent supporting membrane, the stalk (Wolff and Ready, 1993). Each extends an axon into the optic lobe. Activation of the photoreceptor by light results in depolarization and in histamine release at the synapses of these axons (Sarthy, 1991).",
+      "reason_rejected": "Mature (adult) photoreceptor; the larval cells are immature."
+    },
+    {
+      "fbbt_term": "cone cell",
+      "fbbt_id": "FBbt:00004193",
+      "fbbt_definition": "A cell type of the ommatidium. Each ommatidium contains four cone cells. The four cell bodies form a plate that is the floor of the pseudocone and the roof of the rhabdomere chamber. The surface facing the pseudocone is covered with small papillae that secrete lens materials. The lower surface, facing the photoreceptors, makes numerous hemi-desmosomes with the extracellular cap above the rhabdomeres. Each cone cell extends a thin process, the inter-retinular fiber, between the photoreceptors to the base of the ommatidium where it makes a foot. The four cone cell feet make a plug at the base of the rhabdomere chamber. Cone cells contain coarse ommochrome pigment granules.",
+      "reason_rejected": "The authors type the population as photoreceptors; cone precursors are only possibly included."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00048002 eye photoreceptor precursor cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

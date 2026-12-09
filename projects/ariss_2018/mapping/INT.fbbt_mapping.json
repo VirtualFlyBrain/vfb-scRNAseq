@@ -1,0 +1,30 @@
+{
+  "cluster_label": "INT",
+  "working_definition": "The authors' interommatidial cell population (INT) of the wild-type third instar eye disc: quiescent cells posterior to the morphogenetic furrow that have not joined the photoreceptor clusters, expressing posterior markers (ed, Mmp2) but no neuronal genes and low cell-cycle genes, after the second mitotic wave (Ariss et al. 2018, Fig. 3a-c).",
+  "searches_performed": [
+    "interommatidial cell",
+    "interommatidial precursor cell",
+    "pigment cell precursor",
+    "uncommitted cell eye disc"
+  ],
+  "best_match": {
+    "fbbt_term": "interommatidial precursor cell",
+    "fbbt_id": "FBbt:00007369",
+    "fbbt_definition": "Precursor of the interommatidial cells (secondary and tertiary pigment cells). From approximately 27 hours after puparium formation (APF), 25% of these cells undergo programmed cell death and the rest differentiate. This produces a structured hexagonal lattice of six secondary pigment cells and three tertiary pigment cells surrounding each ommatidium. This lattice also incorporates three interommatidial bristles and is mature by 48 hours APF.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' 'interommatidial cells' in the larval disc are the uncommitted cells that will become the interommatidial cells, so the stage-appropriate (precursor) term. The FBbt term notes two usages; the larval uncommitted pool may also give rise to cone and primary pigment cells, which the authors do not separate.",
+  "other_candidates": [
+    {
+      "fbbt_term": "interommatidial cell",
+      "fbbt_id": "FBbt:00007250",
+      "fbbt_definition": "Cell which is part of the boundary between ommatidia.",
+      "reason_rejected": "Differentiated (pupal / adult) cell; the larval cells are its precursors."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00007369 interommatidial precursor cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

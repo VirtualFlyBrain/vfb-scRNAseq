@@ -1,0 +1,30 @@
+{
+  "cluster_label": "PPN",
+  "working_definition": "The authors' pre-proneural population (PPN) of the wild-type third instar eye disc: cells of the domain immediately anterior to the morphogenetic furrow, identified by hairy and dachshund expression (Ariss et al. 2018, Fig. 1a, Fig. 3a).",
+  "searches_performed": [
+    "pre-proneural",
+    "preproneural",
+    "eye disc anterior to the morphogenetic furrow",
+    "eye disc visual progenitor cell"
+  ],
+  "best_match": {
+    "fbbt_term": "eye disc visual progenitor cell",
+    "fbbt_id": "FBbt:00059300",
+    "fbbt_definition": "A cell of the eye disc that is located anteriorly to the morphogenetic furrow, and that will become either a photoreceptor precursor cell or an interommatidial precursor cell after the morphogenetic wave (Gonzalez-Blas et al., 2020).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "PPN cells lie just anterior to the morphogenetic furrow and are the next to enter it; FBbt's term for eye disc cells anterior to the furrow is the visual progenitor cell (defined from Bravo Gonzalez-Blas et al. 2020). The PPN is one domain of that region, so broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "epithelial cell of eye-antennal disc",
+      "fbbt_id": "FBbt:00058170",
+      "fbbt_definition": "Any epithelial cell (FBbt:00000124) that is part of some eye-antennal disc epithelium proper (FBbt:00058158).",
+      "reason_rejected": "More general; the visual progenitor term covers the region anterior to the furrow."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00059300 eye disc visual progenitor cell; check that the term (from a different study) is meant to cover the PPN domain.",
+  "new_term_needed": false,
+  "verification_needed": true
+}

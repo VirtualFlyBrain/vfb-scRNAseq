@@ -1,0 +1,35 @@
+{
+  "cluster_label": "HEMO",
+  "working_definition": "The authors' hemocyte population (HEMO) found with the dissected wild-type third instar eye discs: a rare population present in 10 of the 11 replicates (Ariss et al. 2018).",
+  "searches_performed": [
+    "hemocyte",
+    "larval hemocyte",
+    "hemocyte of eye disc"
+  ],
+  "best_match": {
+    "fbbt_term": "embryonic/larval hemocyte",
+    "fbbt_id": "FBbt:00001684",
+    "fbbt_definition": "Blood cell of the embryo or larva that is involved in the cellular immune response.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors call these cells hemocytes; the sample is third instar larval, so the stage-specific hemocyte term. FBbt has disc-associated hemocyte terms for the wing and leg discs only, not the eye-antennal disc.",
+  "other_candidates": [
+    {
+      "fbbt_term": "hemocyte",
+      "fbbt_id": "FBbt:00005063",
+      "fbbt_definition": "Blood cell of the circulatory system that is involved in the cellular immune response. It expresses Hemese, a pan-hemocyte marker (Tattikota et al., 2020).",
+      "reason_rejected": "Parent; the larval term is stage-appropriate."
+    },
+    {
+      "fbbt_term": "hemocyte of wing disc",
+      "fbbt_id": "FBbt:00059298",
+      "fbbt_definition": "Larval sessile hemocyte that is attached to a wing disc (Floc'hlay et al., 2023).",
+      "reason_rejected": "Wing disc, not eye-antennal disc."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00001684 embryonic/larval hemocyte.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

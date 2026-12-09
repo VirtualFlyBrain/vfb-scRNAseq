@@ -1,0 +1,29 @@
+{
+  "cluster_label": "SMW",
+  "working_definition": "The authors' second mitotic wave population (SMW) of the wild-type third instar eye disc: interommatidial cells posterior to the morphogenetic furrow undergoing their one synchronous round of division, with high cell-cycle gene expression (Claspin, PCNA, Mcm7, dap, stg) (Ariss et al. 2018, Fig. 3c).",
+  "searches_performed": [
+    "second mitotic wave",
+    "interommatidial precursor cell",
+    "interommatidial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "interommatidial precursor cell",
+    "fbbt_id": "FBbt:00007369",
+    "fbbt_definition": "Precursor of the interommatidial cells (secondary and tertiary pigment cells). From approximately 27 hours after puparium formation (APF), 25% of these cells undergo programmed cell death and the rest differentiate. This produces a structured hexagonal lattice of six secondary pigment cells and three tertiary pigment cells surrounding each ommatidium. This lattice also incorporates three interommatidial bristles and is mature by 48 hours APF.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors describe SMW cells as the dividing interommatidial cells (the INT population being the quiescent ones). FBbt has no term for cells in the second mitotic wave, so the interommatidial precursor cell, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "interommatidial cell",
+      "fbbt_id": "FBbt:00007250",
+      "fbbt_definition": "Cell which is part of the boundary between ommatidia.",
+      "reason_rejected": "Differentiated (pupal / adult) cell; the larval cells are its precursors."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00007369 interommatidial precursor cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

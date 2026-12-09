@@ -1,0 +1,30 @@
+{
+  "cluster_label": "MF",
+  "working_definition": "The authors' morphogenetic furrow population (MF) of the wild-type third instar eye disc: cells in the furrow, distinguished by high Notch signalling (several E(spl) genes) and dachshund (Ariss et al. 2018, Fig. 1b, Fig. 3a).",
+  "searches_performed": [
+    "morphogenetic furrow",
+    "eye disc morphogenetic furrow",
+    "morphogenetic furrow cell",
+    "epithelial cell of eye-antennal disc"
+  ],
+  "best_match": {
+    "fbbt_term": "epithelial cell of eye-antennal disc",
+    "fbbt_id": "FBbt:00058170",
+    "fbbt_definition": "Any epithelial cell (FBbt:00000124) that is part of some eye-antennal disc epithelium proper (FBbt:00058158).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "FBbt has the furrow itself (eye disc morphogenetic furrow, FBbt:00001769) but no cell type for cells in it. The cells are disc proper epithelial cells of the eye-antennal disc, so that term, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "eye disc visual progenitor cell",
+      "fbbt_id": "FBbt:00059300",
+      "fbbt_definition": "A cell of the eye disc that is located anteriorly to the morphogenetic furrow, and that will become either a photoreceptor precursor cell or an interommatidial precursor cell after the morphogenetic wave (Gonzalez-Blas et al., 2020).",
+      "reason_rejected": "Defined as anterior to the furrow, not in it."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058170 epithelial cell of eye-antennal disc. FBbt has no morphogenetic furrow cell term.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
