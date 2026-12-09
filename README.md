@@ -161,6 +161,11 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   Clustering with the authors' final cell type labels (identities of their Seurat object
   on Zenodo): 114 types loaded, 20 untyped clusters held; expression from their
   CellRanger 7.1.0 matrices on Zenodo.
+- `projects/cachero_2026/` — Cachero et al. 2026, developmental atlas of the ventral
+  nerve cord (PMID 42486976; [GSE304221](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304221)):
+  6-48 h APF, both sexes, 24 libraries. Five Clusterings of the authors' per-cell labels
+  (hemilineage x birth time, neurotransmitter, amines, precursors, glia): 112 loaded, 4
+  held; expression from GEO's per-library matrices.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -217,6 +222,7 @@ projects/kurmangaliyev_2019/             # pupal T4/T5 neurons (GEO matrices + a
 projects/palmateer_2023/                 # pupal fru P1 neurons (authors' Seurat objects on GEO, read with base R)
 projects/park_2025/                      # AD Fly Cell Atlas head + body (authors' AnnData on GEO; controls only)
 projects/lee_2025/                       # adult central brain cell types (authors' Seurat object + matrices on Zenodo)
+projects/cachero_2026/                   # pupal VNC hemilineages and glia (authors' metadata on GitHub + GEO matrices)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)

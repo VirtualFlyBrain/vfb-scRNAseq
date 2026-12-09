@@ -2372,3 +2372,43 @@ Zenodo (10.5281/zenodo.15016454). Curator decisions 2026-12-07.
 - **Build:** `build_rdf.py`: 1 Dataset, 6 Samples, 6 Assays, 1 Clustering, 114 Clusters;
   publication FBrf0262217 from `source.fbrf`; `verify_mappings.py` OK (31 FBbt terms).
   Recorded in `provenance.json`.
+
+## Cachero 2026 (developmental VNC atlas, DevSeqVNC)
+
+Nature 2026, PMID 42486976, FBrf0266327 (in FlyBase from the release after FB2026_03);
+GEO GSE304221 (`cachero_2026`). 10x scRNA-seq of the ventral nerve cord at 6, 24, 36 and
+48 h APF, both sexes; CC-BY-4.0. Each library pools animals of 2-3 stages, both sexes and
+several crosses (a DGRP line x a driver/reporter stock), separated per cell by SNP
+demultiplexing. The authors integrated all stages and annotated each cell once; their
+per-cell metadata are on GitHub (FlyNeuroAtlas/DevSeqVNC, `metadata/`). Curator decisions
+2026-12-07/08.
+
+- **Samples:** 24 Samples / 24 Assays, one per 10x library; *P-stage* (the narrowest
+  stage common to every library), *ventral nerve cord*, sex mixed, genotypes not linked
+  (they vary within a library). GSM9145415 (SITTD8) has no cells in the authors' analysis.
+- **Clusters (stage 1):** `export_metadata.R` reads the metadata RDS files with base R;
+  `build_clusters.py` makes one Clustering per annotation set: hemilineage x birth time
+  (primary / early secondary / secondary), fast neurotransmitter, amines, precursors (NB /
+  GMC / earlyNeuron) and glia. Held: hemilineage Unclassified and 27X (no FBbt term),
+  hemilineage neurons with no birth time, unassigned glia (86,669 cells).
+- **FBbt mapping (stage 2):** once per type in `type_mapping/`. Secondary hemilineage
+  clusters to the hemilineage (or single-hemilineage lineage) secondary neuron terms;
+  primary clusters to the NB-named hemilineage primary terms where FBbt has them, else the
+  lineage primary neuron term (broad); 15B primary (all motor neurons, per the authors) to
+  *motor neuron*; classes to the generic terms (broad). MAP glia to *perineurial glial
+  cell* (CG6126; "midline-associated perineurial glia" in Lago-Baldaia et al. 2023,
+  preprint v1). 112 loaded (42 exact, 70 broad). New primary hemilineage terms
+  (FBbt#2262) are tracked in `checks/pending_fbbt_requests.json`: 19 primary clusters are
+  re-mapped once FBbt releases them, before publishing.
+- **Expression (stage 3):** GEO's per-library CellRanger matrices are unfiltered (every
+  barcode); `combine_matrices.py` keeps the authors' 372,561 cells (all genes, so CPM uses
+  each cell's full library) from the 23 libraries with cells, named `<library>_<barcode>`.
+  Features by FBgn: 17,787 current, 80 secondary, 3 merges (summed; inputs differ);
+  FBti/FBtr/TE/transgene features dropped. CPM, extent > 0.2: 17,864 genes; 112 clusters,
+  612,217 rows. Markers: *VGlut1*, *Gad1*, *ChAT* in the neurotransmitter clusters; *ple*/
+  *DAT*, *SerT*, *Tdc2*, *Hdc* in the amine clusters; *alrm* in astrocytes, *moody* in
+  subperineurial and *CG6126* only in MAP glia; *dpn* in NB; *Imp* high in primary and
+  *dati* in secondary neurons.
+- **Build:** `build_rdf.py`: 1 Dataset, 24 Samples, 24 Assays, 5 Clusterings, 112
+  Clusters; `verify_mappings.py` OK (77 FBbt terms). Recorded in `provenance.json`.
+

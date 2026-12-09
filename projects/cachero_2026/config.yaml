@@ -79,3 +79,19 @@ unidentified:
 # hemilineage primary terms (EXACT synonyms "hemilineage <H> primary neuron") where FBbt
 # has them, else the lineage's primary neuron term (broad). Classes (neurotransmitter,
 # amine, precursor, glia) to the generic FBbt terms (broad; no pupal VNC terms).
+
+# Expression from GEO's per-library CellRanger matrices (GSM<n>_<lib>_*; unfiltered,
+# FBgn features), combined by combine_matrices.py into one matrix of the authors' cells
+# (cells <lib>_<barcode>, as in the memberships; SITTD8 has none).
+expression:
+  matrix_file: cachero_2026/combined/matrix.mtx.gz
+  features_file: cachero_2026/combined/features.tsv.gz
+  barcodes_file: cachero_2026/combined/barcodes.tsv.gz
+  membership_file: cachero_2026/memberships.tsv.gz
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  # current FlyBase gene ids (scripts/update_gene_ids.py): retired ids -> current gene
+  # (merges summed per cell), split/withdrawn ids and non-gene features (FBti) dropped
+  gene_id_map: gene_id_map.tsv
