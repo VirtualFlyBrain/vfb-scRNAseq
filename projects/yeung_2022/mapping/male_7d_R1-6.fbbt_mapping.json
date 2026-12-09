@@ -1,0 +1,29 @@
+{
+  "cluster_label": "male_7d_R1-6",
+  "working_definition": "The authors' R1-6 cluster(s) of the adult eye: outer photoreceptors R1-R6, identified by ninaE (Rh1) (Yeung et al. 2022, Fig. 1).",
+  "searches_performed": [
+    "R1-R6",
+    "outer photoreceptor cell",
+    "ninaE photoreceptor"
+  ],
+  "best_match": {
+    "fbbt_term": "outer photoreceptor cell",
+    "fbbt_id": "FBbt:00006007",
+    "fbbt_definition": "An eye photoreceptor cell whose rhabdomere is part of the outer trapezoid of rhabdomeres of each ommatidium. There are six of these per ommatidium. Each has a single axon that projects along a single lamina optic cartridge within which it makes extensive synaptic connections before terminating in the proximal lamina. It is strongly presynaptic to lamina monopolar neurons L1 and L2 and the lamina intrinsic (amacrine) neuron (Rivera-Alba et al., 2011).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "R1-R6 are the six outer photoreceptors of each ommatidium; FBbt's outer photoreceptor cell is exactly this set (the paper does not resolve R1 to R6 individually).",
+  "other_candidates": [
+    {
+      "fbbt_term": "photoreceptor cell R1",
+      "fbbt_id": "FBbt:00004213",
+      "fbbt_definition": "Outer photoreceptor cell of the adult eye whose rhabdomere is located at the right angle vertex of the longer of the two parallel sides of the trapezoid of rhabdomeres in each ommatidium. It has a single axon that projects along a single lamina optic cartridge (Fischbach and Dittrich, 1989; Wolff and Ready, 1993).",
+      "reason_rejected": "Single outer photoreceptor (R1); the cluster is all six, unresolved."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00006007 outer photoreceptor cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

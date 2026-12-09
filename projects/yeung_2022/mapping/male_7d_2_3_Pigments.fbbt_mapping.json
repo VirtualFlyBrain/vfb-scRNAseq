@@ -1,0 +1,41 @@
+{
+  "cluster_label": "male_7d_2,3_Pigments",
+  "working_definition": "The authors' 2,3_Pigments cluster(s): secondary and tertiary pigment cells, together, identified by Pdh and w (Yeung et al. 2022, Fig. 1).",
+  "searches_performed": [
+    "secondary pigment cell",
+    "tertiary pigment cell",
+    "interommatidial pigment cell"
+  ],
+  "best_match": {
+    "fbbt_term": "pigment cell",
+    "fbbt_id": "FBbt:00004230",
+    "fbbt_definition": "Glial cell of the retina (Edwards and Meinertzhagen, 2010; Liu et al., 2015) that produces screening pigments (Tomlinson, 2012). These pigments form layers around the retina and each ommatidium to prevent lateral transfer of light, ensuring photoreceptors of one ommatidium are activated only by light entering through one lens (Tomlinson, 2012). These cells also have metabolic interactions with photoreceptor neurons, providing alanine (Edwards and Meinertzhagen, 2010) and removing lipids (Liu et al., 2015).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "A grouped call of two types: their most specific common parent, pigment cell (both are also interommatidial cells, which include bristle cells).",
+  "other_candidates": [
+    {
+      "fbbt_term": "secondary pigment cell",
+      "fbbt_id": "FBbt:00004232",
+      "fbbt_definition": "Interommatidial pigment cell that lies between the edges of adjacent ommatidia. It contains the red screening pigment pteridine, as well as ommochrome granules. Together with tertiary pigment cells, it secretes the lens between the facets.",
+      "reason_rejected": "Member of the grouped call."
+    },
+    {
+      "fbbt_term": "tertiary pigment cell",
+      "fbbt_id": "FBbt:00004233",
+      "fbbt_definition": "Interommatidial pigment cell that lies between the vertices of adjacent ommatidia. Except at the margins of the eye, vertices alternate between those with tertiary pigment cells and those with bristles. Vertices at the margins all have tertiary pigment cells. These cells contain the red screening pigment pteridine, as well as ommochrome granules. Together with secondary pigment cells, it secretes the lens between the facets.",
+      "reason_rejected": "Member of the grouped call."
+    },
+    {
+      "fbbt_term": "interommatidial cell",
+      "fbbt_id": "FBbt:00007250",
+      "fbbt_definition": "Cell which is part of the boundary between ommatidia.",
+      "reason_rejected": "Also a common parent, but includes the interommatidial bristle cells."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00004230 pigment cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

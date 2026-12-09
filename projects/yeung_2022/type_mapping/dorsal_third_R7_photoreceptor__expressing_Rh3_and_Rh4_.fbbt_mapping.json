@@ -1,0 +1,29 @@
+{
+  "cluster_label": "dorsal third R7 photoreceptor (expressing Rh3 and Rh4)",
+  "working_definition": "The authors' dorsal-third R7 cluster (1- and 3-day males): yellow R7s of the dorsal third of the eye, which express both Rh3 and Rh4 (Yeung et al. 2022, Fig. 3i-k).",
+  "searches_performed": [
+    "dorsal third R7",
+    "yellow R7",
+    "Rh3 Rh4 R7"
+  ],
+  "best_match": {
+    "fbbt_term": "photoreceptor cell R7 of yellow ommatidium",
+    "fbbt_id": "FBbt:02000005",
+    "fbbt_definition": "Photoreceptor cell R7 that is part of a yellow ommatidium and expresses Rhodopsin 4 (Wernet and Desplan, 2004). It outputs to transmedullary neuron Tm5a (Gao et al., 2008; Karuppudurai et al., 2014) and to Dm8 neurons in medulla layer M6 (Gao et al., 2008; Sancer et al., 2019). It receives synaptic input from photoreceptor cell R8 of the same column (Takemura et al., 2008; Takemura et al., 2015), mostly in M3 (Takemura et al., 2008).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "Dorsal-third R7s are yellow R7s that co-express Rh3 with Rh4; FBbt has no term for this regional subset.",
+  "other_candidates": [
+    {
+      "fbbt_term": "photoreceptor cell R7 of pale ommatidium",
+      "fbbt_id": "FBbt:02000006",
+      "fbbt_definition": "Photoreceptor cell R7 that is part of a pale ommatidium and expresses Rhodopsin 3 (Wernet and Desplan, 2004). It outputs to Dm8 neurons in medulla layer M6 (Gao et al., 2008; Sancer et al., 2019). It receives synaptic input from photoreceptor cell R8 of the same column (Takemura et al., 2008; Takemura et al., 2015), mostly in M3 (Takemura et al., 2008).",
+      "reason_rejected": "Pale R7s express Rh3 only; these are yellow R7s."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:02000005 photoreceptor cell R7 of yellow ommatidium.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
