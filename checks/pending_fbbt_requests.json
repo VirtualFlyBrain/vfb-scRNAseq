@@ -310,5 +310,25 @@
     "reason": "Cachero 2026 primary hemilineage clusters currently mapped broad to the lineage primary terms. On release: 00A, 04B, 08A, 08B, 09A, 09B, 11A, 11B, 12A, 12B, 13A, 13B, 19A, 19B primary -> new Notch ON/OFF primary terms FBbt:00053735-50 (exact); 05B, 07B, 10B, 16B, 18B primary -> exact on their lineage primary terms (Notch OFF other_type added). FBbt PR #2264. Also swap the Cachero DOI for FBrf0266327 in FBbt (#2263). Update provenance FBbt release before publishing (added 2026-12-08)",
     "opened": "2026-12-08",
     "status": "pending"
+  },
+  {
+    "fbbt_issue": "FlyBase/drosophila-anatomy-developmental-ontology#2265",
+    "labels": [
+      "eye disc morphogenetic furrow cell",
+      "eye disc pre-proneural cell",
+      "epithelial cell of antennal disc",
+      "eye-antennal border cell"
+    ],
+    "clusters": {
+      "ariss_2018": [
+        "MF",
+        "PPN",
+        "ANT",
+        "EAB"
+      ]
+    },
+    "reason": "Ariss 2018 eye disc populations MF, EAB, ANT mapped broad to epithelial cell of eye-antennal disc (FBbt:00058170) and PPN broad to eye disc visual progenitor cell (FBbt:00059300); re-map to the new terms once released (eye-antennal border cell optional in the request)",
+    "opened": "2026-12-09",
+    "status": "pending"
   }
 ]

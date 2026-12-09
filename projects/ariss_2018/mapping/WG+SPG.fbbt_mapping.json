@@ -1,0 +1,43 @@
+{
+  "cluster_label": "WG+SPG",
+  "working_definition": "The authors' wrapping glia and subperineurial glia population (WG+SPG) of the wild-type third instar eye disc: differentiated, non-dividing repo+ glia, assigned from wrapping glia markers (Gli, nrv2, sty, NK7.1, CG9336) and the subperineurial (carpet) glia marker moody (Ariss et al. 2018, Fig. 3a, 3d).",
+  "searches_performed": [
+    "wrapping glia eye disc",
+    "carpet glia",
+    "subperineurial glia",
+    "retinal basal glia",
+    "glial cell of eye-antennal disc"
+  ],
+  "best_match": {
+    "fbbt_term": "larval retinal basal glial cell",
+    "fbbt_id": "FBbt:00049610",
+    "fbbt_definition": "Glial cell of the basal layer of the eye disc that migrates from the optic stalk during larval development (Choi and Benzer, 1994; Chang et al., 2018). This migration follows photoreceptor cell differentiation (Hummel et al., 2002).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "A grouped call of two types: the eye disc wrapping glia (FBbt:00100521) and the carpet (subperineurial) glia (FBbt:00100529). Both are larval retinal basal glial cells (and glial cells of the eye-antennal disc); retinal basal glial cell is the more specific of the two common parents, so broad match, members listed.",
+  "other_candidates": [
+    {
+      "fbbt_term": "embryonic/larval wrapping glial cell of the eye disc",
+      "fbbt_id": "FBbt:00100521",
+      "fbbt_definition": "Glial cell found among photoreceptor cell axons in the eye disc that wraps these axons as they extend to the optic stalk (Hummel et al., 2002; Edwards and Meinertzhagen, 2010). The wrapping glial cells are, in turn, surrounded and wrapped by surface glial cells (Hummel et al., 2002). These cells develop from precursors that migrate from the optic stalk into the eye disc and differentiate upon coming into contact with photoreceptor axons (Choi and Benzer, 1994; Hummel et al., 2002; Silies et al., 2007; Edwards and Meinertzhagen, 2010). Wrapping glial cells (of the eye disc) are associated with Bolwig's nerve, but do not wrap it (Silies et al., 2007).",
+      "reason_rejected": "Member of the grouped call (WG)."
+    },
+    {
+      "fbbt_term": "embryonic/larval carpet glial cell",
+      "fbbt_id": "FBbt:00100529",
+      "fbbt_definition": "Very large glial cell of the basal embryonic/larval eye disc that also extends through the optic stalk (Edwards and Meinertzhagen, 2010). There are two per eye disc, each covering approximately half of the differentiated part of the disc, with their nuclei generally being found at the posterior end of the imaginal disc, but always posterior to the differentiating neurons (Silies et al., 2007). The glial substrate formed by the carpet glia separates the basal-most migrating glia from the more apical ones (Silies et al., 2007). These cells migrate inwards to give rise to the adult carpet glial cells.",
+      "reason_rejected": "Member of the grouped call (SPG)."
+    },
+    {
+      "fbbt_term": "glial cell of eye-antennal disc",
+      "fbbt_id": "FBbt:00059299",
+      "fbbt_definition": "Any glial cell that is found in an eye-antennal disc (Gonzalez-Blas et al., 2020).",
+      "reason_rejected": "The other common parent; also includes marginal glia."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049610 larval retinal basal glial cell (common parent of the eye disc wrapping glia and carpet glia).",
+  "new_term_needed": false,
+  "verification_needed": false
+}

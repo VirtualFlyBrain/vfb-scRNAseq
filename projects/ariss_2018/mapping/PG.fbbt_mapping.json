@@ -1,0 +1,37 @@
+{
+  "cluster_label": "PG",
+  "working_definition": "The authors' perineurial glia population (PG) of the wild-type third instar eye disc: undifferentiated, dividing (BrdU+, Claspin, stg, PCNA) repo+ glia in the posterior eye disc, expressing CG3168, which migrate towards the eye and differentiate into wrapping glia on contact with photoreceptor axons (Ariss et al. 2018, Fig. 1b, Fig. 3c-d).",
+  "searches_performed": [
+    "perineurial glia",
+    "embryonic/larval perineurial glial cell",
+    "glial cell of eye-antennal disc",
+    "retinal basal glia",
+    "migratory optic stalk surface glial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "embryonic/larval migratory optic stalk surface glial cell",
+    "fbbt_id": "FBbt:00049611",
+    "fbbt_definition": "Larval glial cell belonging to a subpopulation of surface glial cells of the optic stalk that migrate to the eye disc (Silies et al., 2007; Tsao et al., 2016). Upon contact with photoreceptor axons, they are induced to differentiate into wrapping glia (Franzdottir et al., 2009; Tsao et al., 2016).",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "medium"
+  },
+  "justification": "The authors' eye disc 'perineurial glia' are the undifferentiated, migrating glia that become wrapping glia on contact with photoreceptor axons: the FBbt definition of this term (the migratory retinal basal glia, a type of surface glia). Same cells, different label, so exact match. The generic larval perineurial glial cell term is defined by the perineurial sheath and does not say they are in the eye disc.",
+  "other_candidates": [
+    {
+      "fbbt_term": "embryonic/larval perineurial glial cell",
+      "fbbt_id": "FBbt:00058252",
+      "fbbt_definition": "Any glial cell (FBbt:00005144) that is part of some larval nervous system (FBbt:00001911) and is part of some perineurial glial sheath (FBbt:00007089).",
+      "reason_rejected": "Matches the authors' name, but not the eye disc cells they describe (undifferentiated, migrating, become wrapping glia)."
+    },
+    {
+      "fbbt_term": "glial cell of eye-antennal disc",
+      "fbbt_id": "FBbt:00059299",
+      "fbbt_definition": "Any glial cell that is found in an eye-antennal disc (Gonzalez-Blas et al., 2020).",
+      "reason_rejected": "More general."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00049611 embryonic/larval migratory optic stalk surface glial cell (the authors' 'perineurial glia').",
+  "new_term_needed": false,
+  "verification_needed": true
+}
