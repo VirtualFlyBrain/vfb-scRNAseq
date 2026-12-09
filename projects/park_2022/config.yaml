@@ -1,0 +1,59 @@
+# Park et al. 2022 (Curr Biol 32:3952; FBrf0254641): 10x scRNA-seq of dissociated central
+# brains of 3-day-old mixed-sex (1:1) 0273-GAL4 > UAS-mCherry flies, water-sated, 6 h and
+# 12 h water-deprived and rehydrated, 2 replicates of 24 brains each (GEO GSE207799). The
+# authors' Seurat object (GEO supplementary Thirst2_SCT_trimPlus.Robj) integrates all eight
+# libraries: 7 classes, sub-clustered into 184 types (`celltype_ann`). Not in the old
+# FlyBase/SCEA load. Curator decisions 2026-12-09: sated samples only (as Park 2025's
+# controls); every author type loaded, the numbered cholinergic / GABAergic /
+# glutamatergic subclusters broad-mapped.
+project: park_2022
+
+source:
+  doi: 10.1016/j.cub.2022.07.038
+  pmid: "35963239"
+  pmcid: PMC9616736
+  fbrf: FBrf0254641
+  title: Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila
+  journal: Current Biology
+  year: 2022
+  first_author: Park
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE207799
+  bioproject: PRJNA857081
+  platform: GPL25244            # Illumina NovaSeq 6000
+  licence: CC-BY-4.0            # paper CC BY 4.0 (PMC)
+  assay_type: FBcv:0009000      # single-cell RNA-seq
+
+sample_build:
+  # GSM titles are "Flybrain_<condition>_<rep>"; sated only (curator 2026-12-09): the
+  # deprived and rehydrated GSMs do not match and are out of scope. One 10x library per
+  # GSM, so Sample:Assay 1:1.
+  title_pattern: 'regex:Flybrain_(?P<timepoint>sated)_(?P<biorep>\d)'
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: 10x library }
+  # GEO has no age: the paper's methods use 3-day-old flies for single-cell
+  # transcriptomics; "24 central brains from an equal number of male and female flies".
+  age: "3 days"
+  sex: mixed
+  age_map:
+    "3 days":
+      stage:  { fbdv_id: FBdv:00007078, label: day 3 of adulthood }
+      tissue: { fbbt_id: FBbt:00047887, label: adult central brain }
+  # Genotype (a cross): w;; 0273-GAL4 / UAS-mCD8::mCherry (GEO). 0273-GAL4 is the
+  # PBac{IT.GAL4}0273-G4 insertion (FBti0152522; FlyBase curates it for the paper), allele
+  # Scer\GAL4[0273-G4]. The UAS-mCherry is a lab stock with no construct named: left out.
+  genotype_includes: [FBal0283998]
+  clusterings:
+    - { id: main, name: "Park 2022 adult central brain cell types (sated)", sample_ids: [sated_1, sated_2] }
+
+# Clusters (projects/park_2022/build_clusters.py, from the object's per-cell metadata):
+# one per author `celltype_ann` type, counting the sated cells only.
+annotations:
+  review_columns: [source_cluster_id, type, author_class]
+
+unidentified:
+  rule: none

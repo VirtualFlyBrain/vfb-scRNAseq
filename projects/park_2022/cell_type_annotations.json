@@ -1,0 +1,2404 @@
+{
+  "source": {
+    "doi": "10.1016/j.cub.2022.07.038",
+    "title": "Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila"
+  },
+  "dataset": {
+    "accession": "GSE207799",
+    "label_source": "the authors' Seurat object (GEO GSE207799 supplementary Thirst2_SCT_trimPlus.Robj): `celltype_ann`, sated cells only",
+    "label_level": "author sub-cluster within 7 classes",
+    "validate_against": "paper, Fig. 1F, Fig. S1 and STAR Methods (Annotation)"
+  },
+  "annotations": [
+    {
+      "label": "0_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_ACh",
+      "cell_number": 494,
+      "cells_by_sample": {
+        "sated_1": 228,
+        "sated_2": 266
+      }
+    },
+    {
+      "label": "1_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_ACh",
+      "cell_number": 447,
+      "cells_by_sample": {
+        "sated_1": 175,
+        "sated_2": 272
+      }
+    },
+    {
+      "label": "2_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_ACh",
+      "cell_number": 736,
+      "cells_by_sample": {
+        "sated_1": 451,
+        "sated_2": 285
+      }
+    },
+    {
+      "label": "3_OlfactoryPNs",
+      "type": "olfactory projection neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "3_OlfactoryPNs",
+      "cell_number": 508,
+      "cells_by_sample": {
+        "sated_1": 339,
+        "sated_2": 169
+      }
+    },
+    {
+      "label": "4_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_ACh",
+      "cell_number": 1132,
+      "cells_by_sample": {
+        "sated_1": 533,
+        "sated_2": 599
+      }
+    },
+    {
+      "label": "5_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_ACh",
+      "cell_number": 507,
+      "cells_by_sample": {
+        "sated_1": 256,
+        "sated_2": 251
+      }
+    },
+    {
+      "label": "8_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_ACh",
+      "cell_number": 224,
+      "cells_by_sample": {
+        "sated_1": 88,
+        "sated_2": 136
+      }
+    },
+    {
+      "label": "9_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_ACh",
+      "cell_number": 449,
+      "cells_by_sample": {
+        "sated_1": 212,
+        "sated_2": 237
+      }
+    },
+    {
+      "label": "10_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_ACh",
+      "cell_number": 245,
+      "cells_by_sample": {
+        "sated_1": 114,
+        "sated_2": 131
+      }
+    },
+    {
+      "label": "11_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "11_ACh",
+      "cell_number": 246,
+      "cells_by_sample": {
+        "sated_1": 115,
+        "sated_2": 131
+      }
+    },
+    {
+      "label": "14_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "14_ACh",
+      "cell_number": 356,
+      "cells_by_sample": {
+        "sated_1": 170,
+        "sated_2": 186
+      }
+    },
+    {
+      "label": "15_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "15_ACh",
+      "cell_number": 173,
+      "cells_by_sample": {
+        "sated_1": 72,
+        "sated_2": 101
+      }
+    },
+    {
+      "label": "16_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "16_ACh",
+      "cell_number": 165,
+      "cells_by_sample": {
+        "sated_1": 75,
+        "sated_2": 90
+      }
+    },
+    {
+      "label": "17_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "17_ACh",
+      "cell_number": 164,
+      "cells_by_sample": {
+        "sated_1": 72,
+        "sated_2": 92
+      }
+    },
+    {
+      "label": "19_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "19_ACh",
+      "cell_number": 135,
+      "cells_by_sample": {
+        "sated_1": 58,
+        "sated_2": 77
+      }
+    },
+    {
+      "label": "20_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "20_ACh",
+      "cell_number": 142,
+      "cells_by_sample": {
+        "sated_1": 60,
+        "sated_2": 82
+      }
+    },
+    {
+      "label": "22_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "22_ACh",
+      "cell_number": 120,
+      "cells_by_sample": {
+        "sated_1": 58,
+        "sated_2": 62
+      }
+    },
+    {
+      "label": "24_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "24_ACh",
+      "cell_number": 92,
+      "cells_by_sample": {
+        "sated_1": 40,
+        "sated_2": 52
+      }
+    },
+    {
+      "label": "25_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "25_ACh",
+      "cell_number": 107,
+      "cells_by_sample": {
+        "sated_1": 56,
+        "sated_2": 51
+      }
+    },
+    {
+      "label": "26_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "26_ACh",
+      "cell_number": 96,
+      "cells_by_sample": {
+        "sated_1": 42,
+        "sated_2": 54
+      }
+    },
+    {
+      "label": "27_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "27_ACh",
+      "cell_number": 87,
+      "cells_by_sample": {
+        "sated_1": 42,
+        "sated_2": 45
+      }
+    },
+    {
+      "label": "28_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "28_ACh",
+      "cell_number": 87,
+      "cells_by_sample": {
+        "sated_1": 40,
+        "sated_2": 47
+      }
+    },
+    {
+      "label": "29_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "29_ACh",
+      "cell_number": 85,
+      "cells_by_sample": {
+        "sated_1": 48,
+        "sated_2": 37
+      }
+    },
+    {
+      "label": "31_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "31_ACh",
+      "cell_number": 81,
+      "cells_by_sample": {
+        "sated_1": 41,
+        "sated_2": 40
+      }
+    },
+    {
+      "label": "32_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "32_ACh",
+      "cell_number": 79,
+      "cells_by_sample": {
+        "sated_1": 34,
+        "sated_2": 45
+      }
+    },
+    {
+      "label": "35_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "35_ACh",
+      "cell_number": 108,
+      "cells_by_sample": {
+        "sated_1": 69,
+        "sated_2": 39
+      }
+    },
+    {
+      "label": "37_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "37_ACh",
+      "cell_number": 57,
+      "cells_by_sample": {
+        "sated_1": 29,
+        "sated_2": 28
+      }
+    },
+    {
+      "label": "39_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "39_ACh",
+      "cell_number": 83,
+      "cells_by_sample": {
+        "sated_1": 59,
+        "sated_2": 24
+      }
+    },
+    {
+      "label": "40_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "40_ACh",
+      "cell_number": 69,
+      "cells_by_sample": {
+        "sated_1": 43,
+        "sated_2": 26
+      }
+    },
+    {
+      "label": "41_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "41_ACh",
+      "cell_number": 35,
+      "cells_by_sample": {
+        "sated_1": 17,
+        "sated_2": 18
+      }
+    },
+    {
+      "label": "42_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "42_ACh",
+      "cell_number": 38,
+      "cells_by_sample": {
+        "sated_1": 22,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "43_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "43_ACh",
+      "cell_number": 32,
+      "cells_by_sample": {
+        "sated_1": 19,
+        "sated_2": 13
+      }
+    },
+    {
+      "label": "44_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "44_ACh",
+      "cell_number": 57,
+      "cells_by_sample": {
+        "sated_1": 37,
+        "sated_2": 20
+      }
+    },
+    {
+      "label": "45_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "45_ACh",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 14
+      }
+    },
+    {
+      "label": "46_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "46_ACh",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "sated_1": 11,
+        "sated_2": 17
+      }
+    },
+    {
+      "label": "47_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "47_ACh",
+      "cell_number": 19,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 13
+      }
+    },
+    {
+      "label": "48_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "48_ACh",
+      "cell_number": 21,
+      "cells_by_sample": {
+        "sated_1": 8,
+        "sated_2": 13
+      }
+    },
+    {
+      "label": "49_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "49_ACh",
+      "cell_number": 21,
+      "cells_by_sample": {
+        "sated_1": 11,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "50_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "50_ACh",
+      "cell_number": 21,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "51_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "51_ACh",
+      "cell_number": 10,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "52_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "52_ACh",
+      "cell_number": 14,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "53_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "53_ACh",
+      "cell_number": 18,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 12
+      }
+    },
+    {
+      "label": "54_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "54_ACh",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "55_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "55_ACh",
+      "cell_number": 12,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "56_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "56_ACh",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "57_ACh",
+      "type": "cholinergic neuron",
+      "author_class": "ACh",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "57_ACh",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "0_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_GABA",
+      "cell_number": 221,
+      "cells_by_sample": {
+        "sated_1": 97,
+        "sated_2": 124
+      }
+    },
+    {
+      "label": "1_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_GABA",
+      "cell_number": 199,
+      "cells_by_sample": {
+        "sated_1": 99,
+        "sated_2": 100
+      }
+    },
+    {
+      "label": "2_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_GABA",
+      "cell_number": 104,
+      "cells_by_sample": {
+        "sated_1": 51,
+        "sated_2": 53
+      }
+    },
+    {
+      "label": "3_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "3_GABA",
+      "cell_number": 107,
+      "cells_by_sample": {
+        "sated_1": 44,
+        "sated_2": 63
+      }
+    },
+    {
+      "label": "4_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_GABA",
+      "cell_number": 113,
+      "cells_by_sample": {
+        "sated_1": 54,
+        "sated_2": 59
+      }
+    },
+    {
+      "label": "5_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_GABA",
+      "cell_number": 85,
+      "cells_by_sample": {
+        "sated_1": 39,
+        "sated_2": 46
+      }
+    },
+    {
+      "label": "6_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_GABA",
+      "cell_number": 77,
+      "cells_by_sample": {
+        "sated_1": 34,
+        "sated_2": 43
+      }
+    },
+    {
+      "label": "7_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "7_GABA",
+      "cell_number": 87,
+      "cells_by_sample": {
+        "sated_1": 53,
+        "sated_2": 34
+      }
+    },
+    {
+      "label": "8_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_GABA",
+      "cell_number": 69,
+      "cells_by_sample": {
+        "sated_1": 31,
+        "sated_2": 38
+      }
+    },
+    {
+      "label": "9_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_GABA",
+      "cell_number": 71,
+      "cells_by_sample": {
+        "sated_1": 37,
+        "sated_2": 34
+      }
+    },
+    {
+      "label": "10_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_GABA",
+      "cell_number": 118,
+      "cells_by_sample": {
+        "sated_1": 54,
+        "sated_2": 64
+      }
+    },
+    {
+      "label": "13_LF-EB",
+      "type": "ellipsoid body large-field ring neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "13_LF-EB",
+      "cell_number": 58,
+      "cells_by_sample": {
+        "sated_1": 27,
+        "sated_2": 31
+      }
+    },
+    {
+      "label": "14_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "14_GABA",
+      "cell_number": 47,
+      "cells_by_sample": {
+        "sated_1": 24,
+        "sated_2": 23
+      }
+    },
+    {
+      "label": "15_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "15_GABA",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "sated_1": 22,
+        "sated_2": 22
+      }
+    },
+    {
+      "label": "16_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "16_GABA",
+      "cell_number": 40,
+      "cells_by_sample": {
+        "sated_1": 22,
+        "sated_2": 18
+      }
+    },
+    {
+      "label": "17_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "17_GABA",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "sated_1": 19,
+        "sated_2": 25
+      }
+    },
+    {
+      "label": "18_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "18_GABA",
+      "cell_number": 41,
+      "cells_by_sample": {
+        "sated_1": 15,
+        "sated_2": 26
+      }
+    },
+    {
+      "label": "19_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "19_GABA",
+      "cell_number": 38,
+      "cells_by_sample": {
+        "sated_1": 15,
+        "sated_2": 23
+      }
+    },
+    {
+      "label": "20_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "20_GABA",
+      "cell_number": 36,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 24
+      }
+    },
+    {
+      "label": "21_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "21_GABA",
+      "cell_number": 48,
+      "cells_by_sample": {
+        "sated_1": 28,
+        "sated_2": 20
+      }
+    },
+    {
+      "label": "22_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "22_GABA",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "sated_1": 14,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "23_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "23_GABA",
+      "cell_number": 29,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 17
+      }
+    },
+    {
+      "label": "24_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "24_GABA",
+      "cell_number": 39,
+      "cells_by_sample": {
+        "sated_1": 22,
+        "sated_2": 17
+      }
+    },
+    {
+      "label": "25_dFB/vFB",
+      "type": "dorsal and ventral fan-shaped body neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "25_dFB/vFB",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "26_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "26_GABA",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "sated_1": 9,
+        "sated_2": 15
+      }
+    },
+    {
+      "label": "27_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "27_GABA",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "sated_1": 13,
+        "sated_2": 15
+      }
+    },
+    {
+      "label": "28_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "28_GABA",
+      "cell_number": 34,
+      "cells_by_sample": {
+        "sated_1": 25,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "29_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "29_GABA",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "sated_1": 17,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "30_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "30_GABA",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 9,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "31_SF-EB",
+      "type": "ellipsoid body small-field ring neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "31_SF-EB",
+      "cell_number": 14,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "32_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "32_GABA",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "33_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "33_GABA",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "34_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "34_GABA",
+      "cell_number": 32,
+      "cells_by_sample": {
+        "sated_1": 23,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "35_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "35_GABA",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "36_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "36_GABA",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 7,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "37_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "37_GABA",
+      "cell_number": 16,
+      "cells_by_sample": {
+        "sated_1": 11,
+        "sated_2": 5
+      }
+    },
+    {
+      "label": "38_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "38_GABA",
+      "cell_number": 11,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "39_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "39_GABA",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "40_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "40_GABA",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 1,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "41_mFB",
+      "type": "medial fan-shaped body neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "41_mFB",
+      "cell_number": 11,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "42_GABA",
+      "type": "GABAergic neuron",
+      "author_class": "GABA",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "42_GABA",
+      "cell_number": 3,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 1
+      }
+    },
+    {
+      "label": "0_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_EnsheathingGlia",
+      "cell_number": 265,
+      "cells_by_sample": {
+        "sated_1": 165,
+        "sated_2": 100
+      }
+    },
+    {
+      "label": "1_Astrocytes",
+      "type": "astrocyte",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_Astrocytes",
+      "cell_number": 182,
+      "cells_by_sample": {
+        "sated_1": 101,
+        "sated_2": 81
+      }
+    },
+    {
+      "label": "2_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_EnsheathingGlia",
+      "cell_number": 119,
+      "cells_by_sample": {
+        "sated_1": 65,
+        "sated_2": 54
+      }
+    },
+    {
+      "label": "3_CortexGlia",
+      "type": "cortex glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "3_CortexGlia",
+      "cell_number": 86,
+      "cells_by_sample": {
+        "sated_1": 50,
+        "sated_2": 36
+      }
+    },
+    {
+      "label": "4_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_EnsheathingGlia",
+      "cell_number": 131,
+      "cells_by_sample": {
+        "sated_1": 69,
+        "sated_2": 62
+      }
+    },
+    {
+      "label": "5_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_EnsheathingGlia",
+      "cell_number": 96,
+      "cells_by_sample": {
+        "sated_1": 56,
+        "sated_2": 40
+      }
+    },
+    {
+      "label": "6_GliaOther",
+      "type": "other glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_GliaOther",
+      "cell_number": 38,
+      "cells_by_sample": {
+        "sated_1": 27,
+        "sated_2": 11
+      }
+    },
+    {
+      "label": "8_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_EnsheathingGlia",
+      "cell_number": 78,
+      "cells_by_sample": {
+        "sated_1": 43,
+        "sated_2": 35
+      }
+    },
+    {
+      "label": "9_Astrocytes",
+      "type": "astrocyte",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_Astrocytes",
+      "cell_number": 83,
+      "cells_by_sample": {
+        "sated_1": 34,
+        "sated_2": 49
+      }
+    },
+    {
+      "label": "10_GliaOther",
+      "type": "other glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_GliaOther",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "sated_1": 25,
+        "sated_2": 19
+      }
+    },
+    {
+      "label": "11_Astrocytes-like",
+      "type": "astrocyte-like cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "11_Astrocytes-like",
+      "cell_number": 32,
+      "cells_by_sample": {
+        "sated_1": 24,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "13_CortexGlia",
+      "type": "cortex glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "13_CortexGlia",
+      "cell_number": 27,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 21
+      }
+    },
+    {
+      "label": "14_SurfaceGlia",
+      "type": "surface glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "14_SurfaceGlia",
+      "cell_number": 28,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "15_SurfaceGlia",
+      "type": "surface glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "15_SurfaceGlia",
+      "cell_number": 25,
+      "cells_by_sample": {
+        "sated_1": 9,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "16_EnsheathingGlia",
+      "type": "ensheathing glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "16_EnsheathingGlia",
+      "cell_number": 24,
+      "cells_by_sample": {
+        "sated_1": 14,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "17_SurfaceGlia",
+      "type": "surface glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "17_SurfaceGlia",
+      "cell_number": 18,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "18_SurfaceGlia",
+      "type": "surface glial cell",
+      "author_class": "Glia",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "18_SurfaceGlia",
+      "cell_number": 6,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "0_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_Glut",
+      "cell_number": 289,
+      "cells_by_sample": {
+        "sated_1": 125,
+        "sated_2": 164
+      }
+    },
+    {
+      "label": "1_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_Glut",
+      "cell_number": 362,
+      "cells_by_sample": {
+        "sated_1": 169,
+        "sated_2": 193
+      }
+    },
+    {
+      "label": "2_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_Glut",
+      "cell_number": 260,
+      "cells_by_sample": {
+        "sated_1": 117,
+        "sated_2": 143
+      }
+    },
+    {
+      "label": "4_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_Glut",
+      "cell_number": 151,
+      "cells_by_sample": {
+        "sated_1": 80,
+        "sated_2": 71
+      }
+    },
+    {
+      "label": "5_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_Glut",
+      "cell_number": 220,
+      "cells_by_sample": {
+        "sated_1": 132,
+        "sated_2": 88
+      }
+    },
+    {
+      "label": "6_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_Glut",
+      "cell_number": 135,
+      "cells_by_sample": {
+        "sated_1": 63,
+        "sated_2": 72
+      }
+    },
+    {
+      "label": "7_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "7_Glut",
+      "cell_number": 113,
+      "cells_by_sample": {
+        "sated_1": 60,
+        "sated_2": 53
+      }
+    },
+    {
+      "label": "8_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_Glut",
+      "cell_number": 103,
+      "cells_by_sample": {
+        "sated_1": 43,
+        "sated_2": 60
+      }
+    },
+    {
+      "label": "9_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_Glut",
+      "cell_number": 102,
+      "cells_by_sample": {
+        "sated_1": 52,
+        "sated_2": 50
+      }
+    },
+    {
+      "label": "10_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_Glut",
+      "cell_number": 96,
+      "cells_by_sample": {
+        "sated_1": 37,
+        "sated_2": 59
+      }
+    },
+    {
+      "label": "11_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "11_Glut",
+      "cell_number": 98,
+      "cells_by_sample": {
+        "sated_1": 71,
+        "sated_2": 27
+      }
+    },
+    {
+      "label": "12_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "12_Glut",
+      "cell_number": 67,
+      "cells_by_sample": {
+        "sated_1": 38,
+        "sated_2": 29
+      }
+    },
+    {
+      "label": "14_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "14_Glut",
+      "cell_number": 55,
+      "cells_by_sample": {
+        "sated_1": 29,
+        "sated_2": 26
+      }
+    },
+    {
+      "label": "16_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "16_Glut",
+      "cell_number": 63,
+      "cells_by_sample": {
+        "sated_1": 29,
+        "sated_2": 34
+      }
+    },
+    {
+      "label": "17_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "17_Glut",
+      "cell_number": 73,
+      "cells_by_sample": {
+        "sated_1": 47,
+        "sated_2": 26
+      }
+    },
+    {
+      "label": "18_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "18_Glut",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "sated_1": 19,
+        "sated_2": 25
+      }
+    },
+    {
+      "label": "19_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "19_Glut",
+      "cell_number": 44,
+      "cells_by_sample": {
+        "sated_1": 16,
+        "sated_2": 28
+      }
+    },
+    {
+      "label": "20_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "20_Glut",
+      "cell_number": 40,
+      "cells_by_sample": {
+        "sated_1": 18,
+        "sated_2": 22
+      }
+    },
+    {
+      "label": "21_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "21_Glut",
+      "cell_number": 29,
+      "cells_by_sample": {
+        "sated_1": 13,
+        "sated_2": 16
+      }
+    },
+    {
+      "label": "22_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "22_Glut",
+      "cell_number": 32,
+      "cells_by_sample": {
+        "sated_1": 12,
+        "sated_2": 20
+      }
+    },
+    {
+      "label": "23_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "23_Glut",
+      "cell_number": 26,
+      "cells_by_sample": {
+        "sated_1": 11,
+        "sated_2": 15
+      }
+    },
+    {
+      "label": "24_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "24_Glut",
+      "cell_number": 33,
+      "cells_by_sample": {
+        "sated_1": 20,
+        "sated_2": 13
+      }
+    },
+    {
+      "label": "25_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "25_Glut",
+      "cell_number": 34,
+      "cells_by_sample": {
+        "sated_1": 19,
+        "sated_2": 15
+      }
+    },
+    {
+      "label": "26_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "26_Glut",
+      "cell_number": 18,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "27_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "27_Glut",
+      "cell_number": 29,
+      "cells_by_sample": {
+        "sated_1": 18,
+        "sated_2": 11
+      }
+    },
+    {
+      "label": "28_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "28_Glut",
+      "cell_number": 41,
+      "cells_by_sample": {
+        "sated_1": 30,
+        "sated_2": 11
+      }
+    },
+    {
+      "label": "30_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "30_Glut",
+      "cell_number": 40,
+      "cells_by_sample": {
+        "sated_1": 26,
+        "sated_2": 14
+      }
+    },
+    {
+      "label": "31_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "31_Glut",
+      "cell_number": 20,
+      "cells_by_sample": {
+        "sated_1": 11,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "32_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "32_Glut",
+      "cell_number": 23,
+      "cells_by_sample": {
+        "sated_1": 13,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "33_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "33_Glut",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "34_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "34_Glut",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "35_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "35_Glut",
+      "cell_number": 11,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 5
+      }
+    },
+    {
+      "label": "36_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "36_Glut",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 8,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "37_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "37_Glut",
+      "cell_number": 15,
+      "cells_by_sample": {
+        "sated_1": 9,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "38_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "38_Glut",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "39_Glut",
+      "type": "glutamatergic neuron",
+      "author_class": "Glut",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "39_Glut",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "sated_1": 1,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "0_yKCs",
+      "type": "gamma Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_yKCs",
+      "cell_number": 579,
+      "cells_by_sample": {
+        "sated_1": 254,
+        "sated_2": 325
+      }
+    },
+    {
+      "label": "1_primeKCs",
+      "type": "alpha'/beta' Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_primeKCs",
+      "cell_number": 191,
+      "cells_by_sample": {
+        "sated_1": 91,
+        "sated_2": 100
+      }
+    },
+    {
+      "label": "2_abKCs",
+      "type": "alpha/beta Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_abKCs",
+      "cell_number": 413,
+      "cells_by_sample": {
+        "sated_1": 225,
+        "sated_2": 188
+      }
+    },
+    {
+      "label": "6_abKCs",
+      "type": "alpha/beta Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_abKCs",
+      "cell_number": 74,
+      "cells_by_sample": {
+        "sated_1": 44,
+        "sated_2": 30
+      }
+    },
+    {
+      "label": "8_primeKCs",
+      "type": "alpha'/beta' Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_primeKCs",
+      "cell_number": 57,
+      "cells_by_sample": {
+        "sated_1": 29,
+        "sated_2": 28
+      }
+    },
+    {
+      "label": "9_abKCs",
+      "type": "alpha/beta Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_abKCs",
+      "cell_number": 59,
+      "cells_by_sample": {
+        "sated_1": 32,
+        "sated_2": 27
+      }
+    },
+    {
+      "label": "10_abKCs",
+      "type": "alpha/beta Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_abKCs",
+      "cell_number": 60,
+      "cells_by_sample": {
+        "sated_1": 34,
+        "sated_2": 26
+      }
+    },
+    {
+      "label": "15_primeKCs",
+      "type": "alpha'/beta' Kenyon cell",
+      "author_class": "KCs",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "15_primeKCs",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 11
+      }
+    },
+    {
+      "label": "0_TA",
+      "type": "tyraminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_TA",
+      "cell_number": 17,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 13
+      }
+    },
+    {
+      "label": "1_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_DA-PAM",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 2
+      }
+    },
+    {
+      "label": "2_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_DA-PAM",
+      "cell_number": 10,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 7
+      }
+    },
+    {
+      "label": "3_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "3_DA-PAM",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 5
+      }
+    },
+    {
+      "label": "4_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_DA-PAM",
+      "cell_number": 10,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 5
+      }
+    },
+    {
+      "label": "5_DA",
+      "type": "dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_DA",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "6_MA_Other",
+      "type": "other monoaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_MA_Other",
+      "cell_number": 18,
+      "cells_by_sample": {
+        "sated_1": 10,
+        "sated_2": 8
+      }
+    },
+    {
+      "label": "7_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "7_DA-PAM",
+      "cell_number": 10,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "8_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "8_DA-PAM",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 1
+      }
+    },
+    {
+      "label": "9_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_DA-PAM",
+      "cell_number": 6,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 2
+      }
+    },
+    {
+      "label": "10_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_DA-PAM",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "11_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "11_DA-PAM",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "12_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "12_DA-PAM",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 2
+      }
+    },
+    {
+      "label": "13_DA",
+      "type": "dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "13_DA",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "14_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "14_DA-PAM",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "15_5HT",
+      "type": "serotonergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "15_5HT",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "16_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "16_DA-PAM",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "17_TA",
+      "type": "tyraminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "17_TA",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "sated_1": 1,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "18_OA",
+      "type": "octopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "18_OA",
+      "cell_number": 4,
+      "cells_by_sample": {
+        "sated_2": 4
+      }
+    },
+    {
+      "label": "20_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "20_DA-PAM",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "21_DA-PAM",
+      "type": "PAM dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "21_DA-PAM",
+      "cell_number": 7,
+      "cells_by_sample": {
+        "sated_1": 1,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "22_MA_Other",
+      "type": "other monoaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "22_MA_Other",
+      "cell_number": 6,
+      "cells_by_sample": {
+        "sated_1": 5,
+        "sated_2": 1
+      }
+    },
+    {
+      "label": "23_DA",
+      "type": "dopaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "23_DA",
+      "cell_number": 7,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "24_MA_Other",
+      "type": "other monoaminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "24_MA_Other",
+      "cell_number": 3,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 1
+      }
+    },
+    {
+      "label": "25_TA",
+      "type": "tyraminergic neuron",
+      "author_class": "Monoamines",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "25_TA",
+      "cell_number": 3,
+      "cells_by_sample": {
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "0_Other-ACh-DA",
+      "type": "other neuron with cholinergic and dopaminergic markers",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "0_Other-ACh-DA",
+      "cell_number": 25,
+      "cells_by_sample": {
+        "sated_1": 16,
+        "sated_2": 9
+      }
+    },
+    {
+      "label": "1_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "1_Other-ACh",
+      "cell_number": 16,
+      "cells_by_sample": {
+        "sated_1": 6,
+        "sated_2": 10
+      }
+    },
+    {
+      "label": "2_IPCs",
+      "type": "insulin-producing cell",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "2_IPCs",
+      "cell_number": 13,
+      "cells_by_sample": {
+        "sated_1": 8,
+        "sated_2": 5
+      }
+    },
+    {
+      "label": "3_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "3_Other-ACh",
+      "cell_number": 7,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "4_OtherNeurons",
+      "type": "other neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "4_OtherNeurons",
+      "cell_number": 10,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "5_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "5_Other-ACh",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 3,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "6_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "6_Other-ACh",
+      "cell_number": 6,
+      "cells_by_sample": {
+        "sated_1": 4,
+        "sated_2": 2
+      }
+    },
+    {
+      "label": "7_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "7_Other-ACh",
+      "cell_number": 9,
+      "cells_by_sample": {
+        "sated_1": 7,
+        "sated_2": 2
+      }
+    },
+    {
+      "label": "9_Other-ACh",
+      "type": "other cholinergic neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "9_Other-ACh",
+      "cell_number": 8,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 6
+      }
+    },
+    {
+      "label": "10_ClockNeurons",
+      "type": "clock neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "10_ClockNeurons",
+      "cell_number": 5,
+      "cells_by_sample": {
+        "sated_1": 2,
+        "sated_2": 3
+      }
+    },
+    {
+      "label": "11_OtherNeurons",
+      "type": "other neuron",
+      "author_class": "Other",
+      "clustering": "main",
+      "clustering_name": "Park 2022 adult central brain cell types (sated)",
+      "source_cluster_id": "11_OtherNeurons",
+      "cell_number": 3,
+      "cells_by_sample": {
+        "sated_1": 1,
+        "sated_2": 2
+      }
+    }
+  ]
+}
