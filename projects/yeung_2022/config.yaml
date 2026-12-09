@@ -66,3 +66,18 @@ annotations:
 
 unidentified:
   rule: none
+
+# Expression: GEO's CellRanger filtered matrices (raw integer counts, FBgn-keyed), four
+# libraries side by side (combine_matrices.py; cells <clustering>_<barcode>). The Zenodo
+# objects' counts are SoupX-corrected (non-integer), so not used. Cells the authors
+# removed (non-eye cells, QC) are unassigned.
+expression:
+  matrix_file: yeung_2022/combined/matrix.mtx.gz
+  features_file: yeung_2022/combined/features.tsv.gz
+  barcodes_file: yeung_2022/combined/barcodes.tsv.gz
+  membership_file: yeung_2022/memberships.tsv.gz
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  gene_id_map: gene_id_map.tsv

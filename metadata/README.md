@@ -34,3 +34,4 @@ functional syntax) stay under `projects/<p>/`.
 | vfb_scRNAseq_metadata_lee_2025.owl | lee_2025 |
 | vfb_scRNAseq_metadata_cachero_2026.owl | cachero_2026 |
 | vfb_scRNAseq_metadata_ariss_2018.owl | ariss_2018 |
+| vfb_scRNAseq_metadata_yeung_2022.owl | yeung_2022 |
