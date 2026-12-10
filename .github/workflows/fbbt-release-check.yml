@@ -11,6 +11,8 @@ name: FBbt and FlyBase release check
 # one issue (scripts/check_flybase_release.py): changed gene ids in this repo's and
 # vfb-EPseq-ontology's expression data, FlyBase / FBdv / FBcv ids in the metadata that
 # are no longer current, and the gene-annotations release checklist.
+# Each project's config source / dataset identifiers are checked against PubMed,
+# FlyBase Chado and GEO (scripts/check_sources_online.py; fails the job on a mismatch).
 
 on:
   schedule:
@@ -54,6 +56,10 @@ jobs:
         # psql ships with the Ubuntu runner image; if Chado is unreachable the reminder
         # issue is still opened, without counts
         run: uv run python scripts/check_flybase_release.py
+
+      - name: Check paper and dataset identifiers against PubMed, FlyBase and GEO
+        if: always()
+        run: uv run python scripts/check_sources_online.py
 
       - name: Commit the updated record / pending requests
         # also after a failed verification, so released term requests are not re-reported

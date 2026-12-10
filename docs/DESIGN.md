@@ -953,7 +953,10 @@ type_mapping / term-request / provenance / samples file through the same
 `.claude/hooks/check_*.py` validators Claude Code uses on write (hand edits otherwise
 bypass them); `scripts/check_mapping_tsv.py`, which fails if a `mapping.tsv` no
 longer matches what `collate_mapping.py` would produce; `scripts/check_generic_types.py`,
-which fails if a loaded cluster is typed only as cell or neuron; and `scripts/write_fbgn_list.py
+which fails if a loaded cluster is typed only as cell or neuron; `scripts/check_sources.py`,
+which fails if a provenance.json disagrees with its config (publication title and ids,
+dataset accession and BioProject) or its summary's numbers with expression_report.md;
+and `scripts/write_fbgn_list.py
 --check`, which fails if `expression/FBgn_list.txt` no longer lists the expression
 tables' genes; `scripts/write_flybase_entity_list.py --check` likewise for
 `metadata/FlyBase_entity_list.txt`; and `scripts/check_entity_links.py`, which fails
@@ -998,6 +1001,13 @@ repo and vfb-EPseq-ontology (read from its `main` on GitHub):
    FlyBase files (the gene groups OBO by hand from FlyBase svn, which needs a login; the
    gene/transcript, GO and gene group files with `make fb_downloads`), then `genes-publish`
    (the genes file), and `scrnaseq-publish` / `epseq-publish` for any rebuilt datasets.
+
+Also weekly, independent of releases: `check_sources_online.py` checks every config's
+`source` / `dataset` against PubMed (title, DOI, PMCID, year, first author, journal),
+FlyBase Chado (the FBrf links the PMID and has the title) and GEO (BioProject,
+platforms, PMID), and fails the job on a mismatch. It found Park 2025's preprint title
+used with the Neuron paper's ids (so in the Dataset description) and Calderon 2022's
+SuperSeries BioProject (2026-12-10).
 
 The issue is opened even when nothing changed, because the gene annotations need a release
 for each FlyBase release (labels, synonyms, GO and gene group annotations). Network calls are
@@ -1096,7 +1106,10 @@ VFB until the release files are merged, so ids can still change during review.
    dataset in the Single Cell Expression Atlas, check its FTP folder's
    `<acc>.cells.txt` first: it is the authors' complete per-cell table (clusters and
    labels); the experiment-design download covers only the cells SCEA's reprocessing kept.
-2. **`projects/<name>/config.yaml`:** `source` (DOI, PMID, FBrf fallback),
+2. **`projects/<name>/config.yaml`:** `source` (DOI, PMID, FBrf fallback; check with
+   `check_sources_online.py --project <name>`: title, ids, year, first author and
+   journal against PubMed, FlyBase and GEO; `fbrf_pending: true` while the FBrf is not
+   yet in a FlyBase release),
    `dataset` (GEO / BioProject / SRA, or ArrayExpress), `sample_build` (GEO: title
    pattern, `sample_groups`, sex, stocks from the paper's Key Resources Table resolved in FlyBase
    Chado, `age_map` → FBdv stage + FBbt tissue, `tissue_map` when one series has
@@ -1155,12 +1168,14 @@ VFB until the release files are merged, so ids can still change during review.
    Cluster ids) → `build_expression.py` →
    `build_rdf.py` again (gene counts) → `verify_mappings.py`.
 10. **Record:** `provenance.json` (ontology versions, files + sha256, software,
-    models, curator decisions); add the release files to the `metadata/` and
+    models, curator decisions; the publication's title and ids copied from the config
+    and the summary's numbers from the build outputs, in code); add the release files to the `metadata/` and
     `expression/` READMEs and the project to README.
 11. **Term requests:** only with curator sign-off; add each to
     `checks/pending_fbbt_requests.json`.
 12. **Check:** `pytest`, `validate_project_files.py`, `check_mapping_tsv.py`,
     `check_generic_types.py` (no cluster loaded as just cell or neuron),
+    `check_sources.py` (provenance agrees with the config and expression_report.md),
     `check_entity_links.py` (every entity links the types it should),
     `write_fbgn_list.py --check` (the FBgn list covers every expressed gene); commit
     in stages on a branch and open a PR against `main` per stage (CI runs the same

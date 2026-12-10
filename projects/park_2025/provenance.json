@@ -1,7 +1,7 @@
 {
   "project": "park_2025",
   "created_at": "2026-12-06",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-10",
   "summary": "Park et al. 2025 (Neuron), the Alzheimer's Disease Fly Cell Atlas: whole-organism 10x snRNA-seq of heads and bodies, female and male, at 10, 20 and 30 days, from GEO GSE261656 and the authors' head and body AnnData files. Controls only (nSyb-GAL4 > UAS-empty, with tub-GAL80ts): 12 Samples / Assays. Two Clusterings (head, body), one Cluster per author adfca_annotation_subcluster type over all ages, counting control nuclei only: 221 types (head 145, body 76), 199 mapped to FBbt and loaded, 22 held. Summary expression for the loaded Clusters as CPM (16,214 genes x 272,329 control nuclei; 194,596 cluster x gene rows with extent > 0.2).",
   "decisions": [
     {
@@ -53,6 +53,11 @@
       "date": "2026-12-07",
       "by": "curator",
       "decision": "All 221 rows reviewed by the curator (mapping.tsv `reviewed`)."
+    },
+    {
+      "date": "2026-12-10",
+      "by": "curator",
+      "decision": "Paper title corrected to the published Neuron title; the preprint title (still GEO's series title) had been used with the Neuron identifiers, and so as the Dataset description. Found by check_sources_online.py."
     },
     {
       "date": "2026-12-06",
@@ -155,7 +160,7 @@
     {
       "id": "10.1016/j.neuron.2025.04.017",
       "type": "publication",
-      "label": "Whole organism snRNA-seq reveals systemic peripheral changes in Alzheimer's Disease fly models",
+      "label": "Distinct systemic impacts of Aβ42 and Tau revealed by whole-organism snRNA-seq",
       "xrefs": [
         "PMID:40381615",
         "PMCID:PMC12245608",
