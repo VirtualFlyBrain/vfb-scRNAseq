@@ -1,0 +1,3034 @@
+[
+  {
+    "type": "Publication",
+    "id": "FlyBase:FBrf0254641",
+    "neo_label": [
+      "pub"
+    ]
+  },
+  {
+    "type": "Dataset",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "name": "scRNAseq data from Park (2022)",
+    "title": "Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila",
+    "accession": "GSE207799",
+    "neo_label": [
+      "DataSet",
+      "scRNAseq_DataSet",
+      "hasScRNAseq"
+    ],
+    "site": "vfb:GEO",
+    "licence": "vfb:VFBlicense_CC_BY_4_0",
+    "assay_type": "FBcv:0009000",
+    "total_gene_count": 13485,
+    "filtered_gene_count": 7995,
+    "publication": "FlyBase:FBrf0254641"
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004658",
+    "name": "Brain, 3 days, rep 1 (Park 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004659"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007078",
+    "genotype_includes": [
+      "FlyBase:FBal0283998"
+    ]
+  },
+  {
+    "type": "Sample",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004660",
+    "name": "Brain, 3 days, rep 2 (Park 2022)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "associated_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004661"
+    ],
+    "neo_label": [
+      "Sample"
+    ],
+    "sample_tissue": [
+      "FBbt:00047887"
+    ],
+    "stage": "FBdv:00007078",
+    "genotype_includes": [
+      "FlyBase:FBal0283998"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004659",
+    "name": "Brain, 3 days, rep 1, 10x library (Park 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004658"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6318432"
+    ],
+    "sra_xref": [
+      "SRX16102677"
+    ],
+    "biosample_xref": [
+      "SAMN29614923"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004661",
+    "name": "Brain, 3 days, rep 2, 10x library (Park 2022)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004660"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM6318433"
+    ],
+    "sra_xref": [
+      "SRX16102678"
+    ],
+    "biosample_xref": [
+      "SAMN29614922"
+    ]
+  },
+  {
+    "type": "Clustering",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "name": "Park 2022 adult central brain cell types (sated)",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "neo_label": [
+      "Clustering"
+    ],
+    "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004658",
+      "http://virtualflybrain.org/reports/VFBseq_00004660"
+    ]
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004663",
+    "name": "cholinergic neuron cluster 0_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 494,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8999,
+    "filtered_gene_count": 2762
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004664",
+    "name": "cholinergic neuron cluster 1_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 447,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 9732,
+    "filtered_gene_count": 4166
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004665",
+    "name": "cholinergic neuron cluster 2_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 736,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8910,
+    "filtered_gene_count": 1949
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004666",
+    "name": "olfactory projection neuron cluster 3_OlfactoryPNs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 508,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00051299"
+    ],
+    "total_gene_count": 8267,
+    "filtered_gene_count": 1528
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004667",
+    "name": "cholinergic neuron cluster 4_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 1132,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 10423,
+    "filtered_gene_count": 3512
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004668",
+    "name": "cholinergic neuron cluster 5_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 507,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 9014,
+    "filtered_gene_count": 2905
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004669",
+    "name": "cholinergic neuron cluster 8_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 224,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8361,
+    "filtered_gene_count": 2262
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004670",
+    "name": "cholinergic neuron cluster 9_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 449,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8839,
+    "filtered_gene_count": 2794
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004671",
+    "name": "cholinergic neuron cluster 10_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 245,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8399,
+    "filtered_gene_count": 2688
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004672",
+    "name": "cholinergic neuron cluster 11_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 246,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8801,
+    "filtered_gene_count": 3436
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004673",
+    "name": "cholinergic neuron cluster 14_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 356,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8622,
+    "filtered_gene_count": 2695
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004674",
+    "name": "cholinergic neuron cluster 15_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 173,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8249,
+    "filtered_gene_count": 3346
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004675",
+    "name": "cholinergic neuron cluster 16_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 165,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7973,
+    "filtered_gene_count": 2861
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004676",
+    "name": "cholinergic neuron cluster 17_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 164,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7235,
+    "filtered_gene_count": 1474
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004677",
+    "name": "cholinergic neuron cluster 19_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 135,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8460,
+    "filtered_gene_count": 4092
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004678",
+    "name": "cholinergic neuron cluster 20_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 142,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7264,
+    "filtered_gene_count": 919
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004679",
+    "name": "cholinergic neuron cluster 22_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 120,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7463,
+    "filtered_gene_count": 2197
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004680",
+    "name": "cholinergic neuron cluster 24_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 92,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7799,
+    "filtered_gene_count": 3613
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004681",
+    "name": "cholinergic neuron cluster 25_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 107,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7516,
+    "filtered_gene_count": 2496
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004682",
+    "name": "cholinergic neuron cluster 26_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 96,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7262,
+    "filtered_gene_count": 2337
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004683",
+    "name": "cholinergic neuron cluster 27_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7449,
+    "filtered_gene_count": 3117
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004684",
+    "name": "cholinergic neuron cluster 28_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7305,
+    "filtered_gene_count": 2716
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004685",
+    "name": "cholinergic neuron cluster 29_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 85,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6815,
+    "filtered_gene_count": 2010
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004686",
+    "name": "cholinergic neuron cluster 31_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 81,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7113,
+    "filtered_gene_count": 2611
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004687",
+    "name": "cholinergic neuron cluster 32_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 79,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 8064,
+    "filtered_gene_count": 4504
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004688",
+    "name": "cholinergic neuron cluster 35_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 108,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7216,
+    "filtered_gene_count": 2343
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004689",
+    "name": "cholinergic neuron cluster 37_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 57,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6865,
+    "filtered_gene_count": 2577
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004690",
+    "name": "cholinergic neuron cluster 39_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 83,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6684,
+    "filtered_gene_count": 1873
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004691",
+    "name": "cholinergic neuron cluster 40_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 69,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6451,
+    "filtered_gene_count": 1625
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004692",
+    "name": "cholinergic neuron cluster 41_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 35,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6094,
+    "filtered_gene_count": 2061
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004693",
+    "name": "cholinergic neuron cluster 42_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 38,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6026,
+    "filtered_gene_count": 2238
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004694",
+    "name": "cholinergic neuron cluster 43_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 32,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6859,
+    "filtered_gene_count": 3393
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004695",
+    "name": "cholinergic neuron cluster 44_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 57,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5993,
+    "filtered_gene_count": 1606
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004696",
+    "name": "cholinergic neuron cluster 45_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6681,
+    "filtered_gene_count": 3894
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004697",
+    "name": "cholinergic neuron cluster 46_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6498,
+    "filtered_gene_count": 3245
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004698",
+    "name": "cholinergic neuron cluster 47_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 19,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 7086,
+    "filtered_gene_count": 5062
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004699",
+    "name": "cholinergic neuron cluster 48_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 21,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6095,
+    "filtered_gene_count": 3279
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004700",
+    "name": "cholinergic neuron cluster 49_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 21,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6250,
+    "filtered_gene_count": 3384
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004701",
+    "name": "cholinergic neuron cluster 50_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 21,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6345,
+    "filtered_gene_count": 3467
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004702",
+    "name": "cholinergic neuron cluster 51_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 10,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5015,
+    "filtered_gene_count": 2570
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004703",
+    "name": "cholinergic neuron cluster 52_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 14,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5184,
+    "filtered_gene_count": 2800
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004704",
+    "name": "cholinergic neuron cluster 53_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 18,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 6005,
+    "filtered_gene_count": 3300
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004705",
+    "name": "cholinergic neuron cluster 54_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5585,
+    "filtered_gene_count": 2737
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004706",
+    "name": "cholinergic neuron cluster 55_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 12,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5021,
+    "filtered_gene_count": 2678
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004707",
+    "name": "cholinergic neuron cluster 56_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 4483,
+    "filtered_gene_count": 2948
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004708",
+    "name": "cholinergic neuron cluster 57_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5455,
+    "filtered_gene_count": 4029
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004709",
+    "name": "GABAergic neuron cluster 0_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 221,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 9057,
+    "filtered_gene_count": 4623
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004710",
+    "name": "GABAergic neuron cluster 1_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 199,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7942,
+    "filtered_gene_count": 2593
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004711",
+    "name": "GABAergic neuron cluster 2_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 104,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7520,
+    "filtered_gene_count": 2914
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004712",
+    "name": "GABAergic neuron cluster 3_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 107,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7826,
+    "filtered_gene_count": 3299
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004713",
+    "name": "GABAergic neuron cluster 4_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 113,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7558,
+    "filtered_gene_count": 2936
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004714",
+    "name": "GABAergic neuron cluster 5_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 85,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7114,
+    "filtered_gene_count": 1796
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004715",
+    "name": "GABAergic neuron cluster 6_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 77,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7080,
+    "filtered_gene_count": 1773
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004716",
+    "name": "GABAergic neuron cluster 7_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 87,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6929,
+    "filtered_gene_count": 2012
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004717",
+    "name": "GABAergic neuron cluster 8_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 69,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7306,
+    "filtered_gene_count": 3299
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004718",
+    "name": "GABAergic neuron cluster 9_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 71,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7446,
+    "filtered_gene_count": 3380
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004719",
+    "name": "GABAergic neuron cluster 10_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 118,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7584,
+    "filtered_gene_count": 2873
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004720",
+    "name": "ellipsoid body large-field ring neuron cluster 13_LF-EB (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 58,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003649"
+    ],
+    "total_gene_count": 7051,
+    "filtered_gene_count": 2968
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004721",
+    "name": "GABAergic neuron cluster 14_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 47,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7483,
+    "filtered_gene_count": 4130
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004722",
+    "name": "GABAergic neuron cluster 15_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7038,
+    "filtered_gene_count": 3880
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004723",
+    "name": "GABAergic neuron cluster 16_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 40,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6764,
+    "filtered_gene_count": 3061
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004724",
+    "name": "GABAergic neuron cluster 17_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7506,
+    "filtered_gene_count": 4584
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004725",
+    "name": "GABAergic neuron cluster 18_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 41,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6776,
+    "filtered_gene_count": 3012
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004726",
+    "name": "GABAergic neuron cluster 19_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 38,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 7087,
+    "filtered_gene_count": 3702
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004727",
+    "name": "GABAergic neuron cluster 20_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 36,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6290,
+    "filtered_gene_count": 2419
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004728",
+    "name": "GABAergic neuron cluster 21_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 48,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6391,
+    "filtered_gene_count": 2166
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004729",
+    "name": "GABAergic neuron cluster 22_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6174,
+    "filtered_gene_count": 3305
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004730",
+    "name": "GABAergic neuron cluster 23_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 29,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6430,
+    "filtered_gene_count": 3008
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004731",
+    "name": "GABAergic neuron cluster 24_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 39,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6823,
+    "filtered_gene_count": 3452
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004732",
+    "name": "dorsal and ventral fan-shaped body neuron cluster 25_dFB/vFB (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003657"
+    ],
+    "total_gene_count": 6541,
+    "filtered_gene_count": 3394
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004733",
+    "name": "GABAergic neuron cluster 26_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5948,
+    "filtered_gene_count": 2890
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004734",
+    "name": "GABAergic neuron cluster 27_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6999,
+    "filtered_gene_count": 4235
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004735",
+    "name": "GABAergic neuron cluster 28_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 34,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5625,
+    "filtered_gene_count": 1808
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004736",
+    "name": "GABAergic neuron cluster 29_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5999,
+    "filtered_gene_count": 2955
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004737",
+    "name": "GABAergic neuron cluster 30_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5586,
+    "filtered_gene_count": 2761
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004738",
+    "name": "ellipsoid body small-field ring neuron cluster 31_SF-EB (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 14,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00003649"
+    ],
+    "total_gene_count": 5137,
+    "filtered_gene_count": 2769
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004739",
+    "name": "GABAergic neuron cluster 32_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5971,
+    "filtered_gene_count": 3973
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004740",
+    "name": "GABAergic neuron cluster 33_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5986,
+    "filtered_gene_count": 4017
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004741",
+    "name": "GABAergic neuron cluster 34_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 32,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5391,
+    "filtered_gene_count": 1731
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004742",
+    "name": "GABAergic neuron cluster 35_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 4663,
+    "filtered_gene_count": 3069
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004743",
+    "name": "GABAergic neuron cluster 36_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 6233,
+    "filtered_gene_count": 3816
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004744",
+    "name": "GABAergic neuron cluster 37_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 16,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 5755,
+    "filtered_gene_count": 3036
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004745",
+    "name": "GABAergic neuron cluster 38_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 11,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 4986,
+    "filtered_gene_count": 2557
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004746",
+    "name": "GABAergic neuron cluster 39_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 4063,
+    "filtered_gene_count": 1796
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004747",
+    "name": "GABAergic neuron cluster 40_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 4953,
+    "filtered_gene_count": 3417
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004748",
+    "name": "medial fan-shaped body neuron cluster 41_mFB (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 11,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049819"
+    ],
+    "total_gene_count": 5657,
+    "filtered_gene_count": 3270
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004749",
+    "name": "GABAergic neuron cluster 42_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 3,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058207"
+    ],
+    "total_gene_count": 2952,
+    "filtered_gene_count": 2952
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004750",
+    "name": "ensheathing glial cell cluster 0_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 265,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 6813,
+    "filtered_gene_count": 553
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004751",
+    "name": "astrocyte cluster 1_Astrocytes (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 182,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047885"
+    ],
+    "total_gene_count": 7070,
+    "filtered_gene_count": 1067
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004752",
+    "name": "ensheathing glial cell cluster 2_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 119,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 6818,
+    "filtered_gene_count": 1245
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004753",
+    "name": "cortex glial cell cluster 3_CortexGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 86,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049489"
+    ],
+    "total_gene_count": 5529,
+    "filtered_gene_count": 586
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004754",
+    "name": "ensheathing glial cell cluster 4_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 131,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 7199,
+    "filtered_gene_count": 1431
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004755",
+    "name": "ensheathing glial cell cluster 5_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 96,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 6347,
+    "filtered_gene_count": 1054
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004756",
+    "name": "other glial cell cluster 6_GliaOther (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 38,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100497"
+    ],
+    "total_gene_count": 3708,
+    "filtered_gene_count": 506
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004757",
+    "name": "ensheathing glial cell cluster 8_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 78,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 5076,
+    "filtered_gene_count": 545
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004758",
+    "name": "astrocyte cluster 9_Astrocytes (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 83,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047885"
+    ],
+    "total_gene_count": 5992,
+    "filtered_gene_count": 895
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004759",
+    "name": "other glial cell cluster 10_GliaOther (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100497"
+    ],
+    "total_gene_count": 6218,
+    "filtered_gene_count": 1222
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004760",
+    "name": "astrocyte-like cell cluster 11_Astrocytes-like (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 32,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047885"
+    ],
+    "total_gene_count": 3331,
+    "filtered_gene_count": 474
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004761",
+    "name": "cortex glial cell cluster 13_CortexGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 27,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049489"
+    ],
+    "total_gene_count": 5375,
+    "filtered_gene_count": 1769
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004762",
+    "name": "surface glial cell cluster 14_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 28,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100500"
+    ],
+    "total_gene_count": 4181,
+    "filtered_gene_count": 753
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004763",
+    "name": "surface glial cell cluster 15_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 25,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100500"
+    ],
+    "total_gene_count": 6060,
+    "filtered_gene_count": 1242
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004764",
+    "name": "ensheathing glial cell cluster 16_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 24,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00047886"
+    ],
+    "total_gene_count": 4308,
+    "filtered_gene_count": 1045
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004765",
+    "name": "surface glial cell cluster 17_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 18,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100500"
+    ],
+    "total_gene_count": 5824,
+    "filtered_gene_count": 3063
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004766",
+    "name": "surface glial cell cluster 18_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 6,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100500"
+    ],
+    "total_gene_count": 4129,
+    "filtered_gene_count": 2484
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004767",
+    "name": "glutamatergic neuron cluster 0_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 289,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 9242,
+    "filtered_gene_count": 4163
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004768",
+    "name": "glutamatergic neuron cluster 1_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 362,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 8624,
+    "filtered_gene_count": 2859
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004769",
+    "name": "glutamatergic neuron cluster 2_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 260,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 8261,
+    "filtered_gene_count": 2317
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004770",
+    "name": "glutamatergic neuron cluster 4_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 151,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7827,
+    "filtered_gene_count": 2717
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004771",
+    "name": "glutamatergic neuron cluster 5_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 220,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7659,
+    "filtered_gene_count": 1589
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004772",
+    "name": "glutamatergic neuron cluster 6_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 135,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 8575,
+    "filtered_gene_count": 4640
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004773",
+    "name": "glutamatergic neuron cluster 7_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 113,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7675,
+    "filtered_gene_count": 3231
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004774",
+    "name": "glutamatergic neuron cluster 8_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 103,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7536,
+    "filtered_gene_count": 2836
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004775",
+    "name": "glutamatergic neuron cluster 9_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 102,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7335,
+    "filtered_gene_count": 2627
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004776",
+    "name": "glutamatergic neuron cluster 10_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 96,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7405,
+    "filtered_gene_count": 2996
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004777",
+    "name": "glutamatergic neuron cluster 11_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 98,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7135,
+    "filtered_gene_count": 2417
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004778",
+    "name": "glutamatergic neuron cluster 12_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 67,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7293,
+    "filtered_gene_count": 3161
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004779",
+    "name": "glutamatergic neuron cluster 14_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 55,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7215,
+    "filtered_gene_count": 3367
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004780",
+    "name": "glutamatergic neuron cluster 16_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 63,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7219,
+    "filtered_gene_count": 3248
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004781",
+    "name": "glutamatergic neuron cluster 17_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 73,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 7226,
+    "filtered_gene_count": 2606
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004782",
+    "name": "glutamatergic neuron cluster 18_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6953,
+    "filtered_gene_count": 3377
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004783",
+    "name": "glutamatergic neuron cluster 19_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 44,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6773,
+    "filtered_gene_count": 2828
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004784",
+    "name": "glutamatergic neuron cluster 20_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 40,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6841,
+    "filtered_gene_count": 3216
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004785",
+    "name": "glutamatergic neuron cluster 21_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 29,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6016,
+    "filtered_gene_count": 2666
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004786",
+    "name": "glutamatergic neuron cluster 22_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 32,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6740,
+    "filtered_gene_count": 3571
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004787",
+    "name": "glutamatergic neuron cluster 23_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 26,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6259,
+    "filtered_gene_count": 2846
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004788",
+    "name": "glutamatergic neuron cluster 24_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 33,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6493,
+    "filtered_gene_count": 2973
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004789",
+    "name": "glutamatergic neuron cluster 25_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 34,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6860,
+    "filtered_gene_count": 3712
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004790",
+    "name": "glutamatergic neuron cluster 26_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 18,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6427,
+    "filtered_gene_count": 3856
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004791",
+    "name": "glutamatergic neuron cluster 27_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 29,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6209,
+    "filtered_gene_count": 2856
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004792",
+    "name": "glutamatergic neuron cluster 28_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 41,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5698,
+    "filtered_gene_count": 1609
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004793",
+    "name": "glutamatergic neuron cluster 30_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 40,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5595,
+    "filtered_gene_count": 1566
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004794",
+    "name": "glutamatergic neuron cluster 31_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 20,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6160,
+    "filtered_gene_count": 2922
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004795",
+    "name": "glutamatergic neuron cluster 32_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 23,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6204,
+    "filtered_gene_count": 3313
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004796",
+    "name": "glutamatergic neuron cluster 33_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5640,
+    "filtered_gene_count": 3335
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004797",
+    "name": "glutamatergic neuron cluster 34_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 4793,
+    "filtered_gene_count": 1800
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004798",
+    "name": "glutamatergic neuron cluster 35_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 11,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6093,
+    "filtered_gene_count": 3728
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004799",
+    "name": "glutamatergic neuron cluster 36_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6539,
+    "filtered_gene_count": 4038
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004800",
+    "name": "glutamatergic neuron cluster 37_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 15,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 6088,
+    "filtered_gene_count": 3596
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004801",
+    "name": "glutamatergic neuron cluster 38_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 5226,
+    "filtered_gene_count": 3838
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004802",
+    "name": "glutamatergic neuron cluster 39_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 4,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058208"
+    ],
+    "total_gene_count": 4522,
+    "filtered_gene_count": 4522
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004803",
+    "name": "gamma Kenyon cell cluster 0_yKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 579,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049828"
+    ],
+    "total_gene_count": 8577,
+    "filtered_gene_count": 2416
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004804",
+    "name": "alpha'/beta' Kenyon cell cluster 1_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 191,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049834"
+    ],
+    "total_gene_count": 7629,
+    "filtered_gene_count": 2650
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004805",
+    "name": "alpha/beta Kenyon cell cluster 2_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 413,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 8247,
+    "filtered_gene_count": 2132
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004806",
+    "name": "alpha/beta Kenyon cell cluster 6_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 74,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 6648,
+    "filtered_gene_count": 2215
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004807",
+    "name": "alpha'/beta' Kenyon cell cluster 8_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 57,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049834"
+    ],
+    "total_gene_count": 6676,
+    "filtered_gene_count": 2760
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004808",
+    "name": "alpha/beta Kenyon cell cluster 9_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 59,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 6571,
+    "filtered_gene_count": 2322
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004809",
+    "name": "alpha/beta Kenyon cell cluster 10_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 60,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100248"
+    ],
+    "total_gene_count": 6665,
+    "filtered_gene_count": 2001
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004810",
+    "name": "alpha'/beta' Kenyon cell cluster 15_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049834"
+    ],
+    "total_gene_count": 5343,
+    "filtered_gene_count": 2425
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004811",
+    "name": "tyraminergic neuron cluster 0_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 17,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 5451,
+    "filtered_gene_count": 2523
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004812",
+    "name": "PAM dopaminergic neuron cluster 1_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 5162,
+    "filtered_gene_count": 3618
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004813",
+    "name": "PAM dopaminergic neuron cluster 2_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 10,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4844,
+    "filtered_gene_count": 2345
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004814",
+    "name": "PAM dopaminergic neuron cluster 3_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4330,
+    "filtered_gene_count": 2807
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004815",
+    "name": "PAM dopaminergic neuron cluster 4_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 10,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4541,
+    "filtered_gene_count": 2117
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004816",
+    "name": "dopaminergic neuron cluster 5_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 5923,
+    "filtered_gene_count": 4530
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004817",
+    "name": "other monoaminergic neuron cluster 6_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 18,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 6638,
+    "filtered_gene_count": 4066
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004818",
+    "name": "PAM dopaminergic neuron cluster 7_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 10,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 5002,
+    "filtered_gene_count": 2513
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004819",
+    "name": "PAM dopaminergic neuron cluster 8_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 4,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 3587,
+    "filtered_gene_count": 3587
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004820",
+    "name": "PAM dopaminergic neuron cluster 9_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 6,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 3606,
+    "filtered_gene_count": 1943
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004821",
+    "name": "PAM dopaminergic neuron cluster 10_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4918,
+    "filtered_gene_count": 3374
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004822",
+    "name": "PAM dopaminergic neuron cluster 11_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 3879,
+    "filtered_gene_count": 2251
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004823",
+    "name": "PAM dopaminergic neuron cluster 12_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4064,
+    "filtered_gene_count": 2403
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004824",
+    "name": "dopaminergic neuron cluster 13_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 5963,
+    "filtered_gene_count": 4612
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004825",
+    "name": "PAM dopaminergic neuron cluster 14_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4181,
+    "filtered_gene_count": 2411
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004826",
+    "name": "serotonergic neuron cluster 15_5HT (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00049526"
+    ],
+    "total_gene_count": 5593,
+    "filtered_gene_count": 4099
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004827",
+    "name": "PAM dopaminergic neuron cluster 16_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 3767,
+    "filtered_gene_count": 2126
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004828",
+    "name": "tyraminergic neuron cluster 17_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 4,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 3973,
+    "filtered_gene_count": 3973
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004829",
+    "name": "octopaminergic neuron cluster 18_OA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 4,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058203"
+    ],
+    "total_gene_count": 4431,
+    "filtered_gene_count": 4431
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004830",
+    "name": "PAM dopaminergic neuron cluster 20_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4562,
+    "filtered_gene_count": 3032
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004831",
+    "name": "PAM dopaminergic neuron cluster 21_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 7,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100214"
+    ],
+    "total_gene_count": 4407,
+    "filtered_gene_count": 2802
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004832",
+    "name": "other monoaminergic neuron cluster 22_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 6,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 5481,
+    "filtered_gene_count": 4036
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004833",
+    "name": "dopaminergic neuron cluster 23_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 7,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 6057,
+    "filtered_gene_count": 4827
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004834",
+    "name": "other monoaminergic neuron cluster 24_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 3,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058201"
+    ],
+    "total_gene_count": 4735,
+    "filtered_gene_count": 4735
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004835",
+    "name": "tyraminergic neuron cluster 25_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 3,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058204"
+    ],
+    "total_gene_count": 4917,
+    "filtered_gene_count": 4917
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004836",
+    "name": "other neuron with cholinergic and dopaminergic markers cluster 0_Other-ACh-DA (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 25,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058206"
+    ],
+    "total_gene_count": 4435,
+    "filtered_gene_count": 1122
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004837",
+    "name": "other cholinergic neuron cluster 1_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 16,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5749,
+    "filtered_gene_count": 2850
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004838",
+    "name": "insulin-producing cell cluster 2_IPCs (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 13,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00110107"
+    ],
+    "total_gene_count": 4427,
+    "filtered_gene_count": 1612
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004839",
+    "name": "other cholinergic neuron cluster 3_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 7,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5097,
+    "filtered_gene_count": 3556
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004840",
+    "name": "other cholinergic neuron cluster 5_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 5805,
+    "filtered_gene_count": 4465
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004841",
+    "name": "other cholinergic neuron cluster 6_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 6,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 4983,
+    "filtered_gene_count": 3216
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004842",
+    "name": "other cholinergic neuron cluster 7_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 9,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 3562,
+    "filtered_gene_count": 2053
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004843",
+    "name": "other cholinergic neuron cluster 9_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 8,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00058205"
+    ],
+    "total_gene_count": 4722,
+    "filtered_gene_count": 3076
+  },
+  {
+    "type": "Cluster",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004844",
+    "name": "clock neuron cluster 10_ClockNeurons (Park 2022 adult central brain cell types (sated)) (Park 2022)",
+    "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00004662",
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00004657",
+    "cell_number": 5,
+    "neo_label": [
+      "Cluster"
+    ],
+    "cell_type": [
+      "FBbt:00100163"
+    ],
+    "total_gene_count": 5497,
+    "filtered_gene_count": 3844
+  }
+]
