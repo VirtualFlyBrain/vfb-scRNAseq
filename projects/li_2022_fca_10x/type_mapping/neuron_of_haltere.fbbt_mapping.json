@@ -1,20 +1,30 @@
 {
   "cluster_label": "neuron of haltere",
   "working_definition": "Remaining (non-mechanosensory-specified) neurons of the adult haltere (FCA haltere); authors gave no FBbt term (Manual Annotation).",
-  "searches_performed": ["neuron of haltere", "haltere neuron", "adult neuron"],
+  "searches_performed": [
+    "neuron of haltere",
+    "haltere neuron",
+    "adult neuron",
+    "adult PNS neuron"
+  ],
   "best_match": {
-    "fbbt_term": "adult neuron",
-    "fbbt_id": "FBbt:00047095",
-    "fbbt_definition": "A neuron that is part of the adult nervous system. These can be born during the postembryonic phase of neurogenesis (Lacin and Truman, 2016) or they can develop from larval neurons during the pupal stage (Veverytsa and Allan, 2013).",
+    "fbbt_term": "adult PNS neuron",
+    "fbbt_id": "FBbt:00059276",
+    "fbbt_definition": "Any neuron that has its soma in the adult peripheral nervous system.",
     "match_type": "broad match",
     "skos_mapping": "skos:broadMatch",
-    "confidence": "low"
+    "confidence": "medium"
   },
-  "justification": "FBbt has no generic haltere neuron term (only haltere motor neuron and sensillum-specific sensory neurons). Adult neuron is the class level the authors commit to.",
+  "justification": "FBbt has no generic haltere neuron term (only haltere motor neuron, whose somata are in the VNC, and sensillum-specific sensory neurons). The haltere contains no CNS, so neurons dissected from it have their soma in the PNS: the tissue makes adult PNS neuron apply (curator 2026-12-10); broad.",
   "other_candidates": [
-    {"fbbt_term": "adult PNS neuron", "fbbt_id": "FBbt:00059276", "fbbt_definition": "Any neuron that has its soma in the adult peripheral nervous system.", "reason_rejected": "Authors did not state peripheral."}
+    {
+      "fbbt_term": "adult neuron",
+      "fbbt_id": "FBbt:00047095",
+      "fbbt_definition": "A neuron that is part of the adult nervous system. These can be born during the postembryonic phase of neurogenesis (Lacin and Truman, 2016) or they can develop from larval neurons during the pupal stage (Veverytsa and Allan, 2013).",
+      "reason_rejected": "Too generic: the dissected tissue places these neurons in the PNS."
+    }
   ],
-  "recommendation": "Use adult neuron (FBbt:00047095) as a broad match; curator may prefer to hold.",
+  "recommendation": "Broad match to FBbt:00059276 adult PNS neuron.",
   "new_term_needed": false,
   "verification_needed": false
 }

@@ -212,7 +212,12 @@ below record how each was applied).
   as held. Hold reasons: `no term` (an author type with no adequate FBbt term),
   `untyped` (the authors left the cluster numbered), `undefined class` (a class in
   `hold_classes`), and per-project values from `unidentified.hold_reasons` (FCA:
-  `leftover`, `artefact`, `unassigned`).
+  `leftover`, `artefact`, `unassigned`). A cluster typeable only as *cell*, *neuron*,
+  *adult neuron* or *larval neuron* is held too: `scripts/check_generic_types.py` (CI)
+  fails on any loaded cluster mapped to one of those terms. The six FCA *adult neuron*
+  clusters of fat body, oenocyte and trachea (the authors' own term) were published
+  before the check, so they are listed in `checks/generic_type_exceptions.json` rather
+  than dropped (curator 2026-12-10; there is no deprecation procedure yet).
 - **Dissected tissue narrows a type only where it implies the term exactly** (curator
   decision 2026-10-16). A generic type is mapped at the authors' level in every tissue,
   unless the dissected tissue makes a tissue-specific FBbt term exact: head fat is the
@@ -947,7 +952,8 @@ Either way, mismatches are **flagged for review**, never silently resolved.
 type_mapping / term-request / provenance / samples file through the same
 `.claude/hooks/check_*.py` validators Claude Code uses on write (hand edits otherwise
 bypass them); `scripts/check_mapping_tsv.py`, which fails if a `mapping.tsv` no
-longer matches what `collate_mapping.py` would produce; and `scripts/write_fbgn_list.py
+longer matches what `collate_mapping.py` would produce; `scripts/check_generic_types.py`,
+which fails if a loaded cluster is typed only as cell or neuron; and `scripts/write_fbgn_list.py
 --check`, which fails if `expression/FBgn_list.txt` no longer lists the expression
 tables' genes; `scripts/write_flybase_entity_list.py --check` likewise for
 `metadata/FlyBase_entity_list.txt`; and `scripts/check_entity_links.py`, which fails
@@ -1154,6 +1160,7 @@ VFB until the release files are merged, so ids can still change during review.
 11. **Term requests:** only with curator sign-off; add each to
     `checks/pending_fbbt_requests.json`.
 12. **Check:** `pytest`, `validate_project_files.py`, `check_mapping_tsv.py`,
+    `check_generic_types.py` (no cluster loaded as just cell or neuron),
     `check_entity_links.py` (every entity links the types it should),
     `write_fbgn_list.py --check` (the FBgn list covers every expressed gene); commit
     in stages on a branch and open a PR against `main` per stage (CI runs the same
@@ -1238,7 +1245,10 @@ Curator decisions (2026-10-07):
   in FBbt 2026-11-02: each non-head tissue's fat cluster narrowed by the dissection, per
   *General curation rules*, curator 2026-11-04).
   11 types are held (no adequate cell term; not loaded); 5 curator edits (`manual_edit`),
-  plus the fat narrowings (10 in 10x, 8 in Smart-seq2, AFCA body).
+  plus the fat narrowings (10 in 10x, 8 in Smart-seq2, AFCA body). Haltere *neuron of
+  haltere* re-mapped from *adult neuron* to *adult PNS neuron* (broad; the haltere has no
+  CNS), and the fat body / oenocyte / trachea *adult neuron* clusters kept as published
+  exceptions to `check_generic_types.py` (curator 2026-12-10).
 - **Expression (stage 4):** from the same h5ad files, as CPM. 10x: each file's `raw.X`
   (all retained genes, log(counts per 10k + 1)); the main `X` is scaled HVGs only.
   Smart-seq2: `X` (all genes, log2(CPM + 1)). Genes keyed by symbol: FBgn from the 10x
