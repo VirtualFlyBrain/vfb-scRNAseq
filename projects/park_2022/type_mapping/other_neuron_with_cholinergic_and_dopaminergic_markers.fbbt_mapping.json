@@ -3,32 +3,33 @@
   "working_definition": "The authors' Other-ACh-DA cluster ('other' class) with cholinergic and dopaminergic markers (Park et al. 2022, Fig. 1F).",
   "searches_performed": [
     "cholinergic neuron",
-    "dopaminergic neuron"
+    "dopaminergic neuron",
+    "adult neuron"
   ],
   "best_match": {
-    "fbbt_term": "adult neuron",
-    "fbbt_id": "FBbt:00047095",
-    "fbbt_definition": "A neuron that is part of the adult nervous system. These can be born during the postembryonic phase of neurogenesis (Lacin and Truman, 2016) or they can develop from larval neurons during the pupal stage (Veverytsa and Allan, 2013).",
+    "fbbt_term": "adult dopaminergic neuron",
+    "fbbt_id": "FBbt:00058206",
+    "fbbt_definition": "Any dopaminergic neuron of the adult.",
     "match_type": "broad match",
     "skos_mapping": "skos:broadMatch",
     "confidence": "medium"
   },
-  "justification": "A remainder cluster named for two transmitter markers: the common parent of the two classes, adult neuron, broad (as Yeung 2022's DRA, curator 2026-12-09, rather than both classes).",
+  "justification": "Map to both transmitter classes only if both apply to most cells (curator 2026-12-10). In the sated cells (n=25) ple is detected in 96% and DAT in 80%, but ChAT in only 40% and VAChT in 64% (cholinergic clusters: 76% and 89%), so the dopaminergic class alone, broad. Medium: a mixed remainder cluster.",
   "other_candidates": [
     {
       "fbbt_term": "adult cholinergic neuron",
       "fbbt_id": "FBbt:00058205",
       "fbbt_definition": "Any cholinergic neuron of the adult.",
-      "reason_rejected": "Only one of the two markers named."
+      "reason_rejected": "Cholinergic markers in under two-thirds of cells (ChAT 40%, VAChT 64%)."
     },
     {
-      "fbbt_term": "adult dopaminergic neuron",
-      "fbbt_id": "FBbt:00058206",
-      "fbbt_definition": "Any dopaminergic neuron of the adult.",
-      "reason_rejected": "Only one of the two markers named."
+      "fbbt_term": "adult neuron",
+      "fbbt_id": "FBbt:00047095",
+      "fbbt_definition": "A neuron that is part of the adult nervous system. These can be born during the postembryonic phase of neurogenesis (Lacin and Truman, 2016) or they can develop from larval neurons during the pupal stage (Veverytsa and Allan, 2013).",
+      "reason_rejected": "The dopaminergic class applies to nearly all cells."
     }
   ],
-  "recommendation": "Broad match to FBbt:00047095 adult neuron.",
+  "recommendation": "Broad match to FBbt:00058206 adult dopaminergic neuron.",
   "new_term_needed": false,
   "verification_needed": false
 }
