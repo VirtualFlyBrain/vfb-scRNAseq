@@ -524,3 +524,45 @@ def test_no_generic_types_in_projects():
     chk = _script("check_generic_types")
     bad, stale = chk.check(REPO / "projects", json.loads(chk.EXCEPTIONS.read_text()))
     assert bad == [] and stale == []
+
+
+def test_source_summary_numbers():
+    chk = _script("check_sources")
+    rep = chk.report_numbers(
+        "- 17705 genes x 15464 cells; 182 clusters; 515,399 filtered rows\n"
+        "- not loaded: 2 held clusters (no FBbt term), 13 cells\n"
+        "- dataset-level: total_gene_count **13485**, filtered_gene_count **7995**\n")
+    good = ("182 Clusters loaded, 2 held (OtherNeurons). CPM (17,705 genes x 15,464 cells; "
+            "515,399 cluster x gene rows with extent > 0.2).")
+    assert chk.summary_problems(good, rep) == []
+    bad = good.replace("515,399", "515,398").replace("2 held", "3 held").replace("182 C", "181 C")
+    probs = chk.summary_problems(bad, rep)
+    assert len(probs) == 3 and any("rows" in p for p in probs) and any("held" in p for p in probs)
+
+
+def test_sources_match_config():
+    chk = _script("check_sources")
+    projects = sorted(p.parent.name for p in (REPO / "projects").glob("*/provenance.json"))
+    assert {p: chk.check(p) for p in projects if chk.check(p)} == {}
+
+
+def test_online_source_check_offline_logic():
+    chk = _script("check_sources_online")
+    cfg = {"source": {"pmid": "1", "doi": "10.1/x", "pmcid": "PMC2", "fbrf": "FBrf0000001",
+                      "title": "A paper", "journal": "Current Biology", "year": 2022,
+                      "first_author": "Brunet Avalos"},
+           "dataset": {"accession": "GSE5", "bioproject": "PRJNA9", "platform": "GPL7"}}
+    pm = {"1": {"title": "A paper.", "articleids": [{"idtype": "doi", "value": "10.1/X"},
+                                                   {"idtype": "pmc", "value": "PMC2"}],
+                "pubdate": "2022 Oct", "authors": [{"name": "Brunet Avalos C"}],
+                "source": "Curr Biol", "fulljournalname": "Current biology : CB"}}
+    gd = {"GSE5": {"bioproject": "PRJNA9", "gpl": "7", "pubmedids": ["1"]}}
+    fb = {"FBrf0000001": ("A paper.", {"pubmed:1"})}
+    assert chk.check(cfg, pm, gd, fb) == ([], [])
+    gd["GSE5"]["bioproject"] = "PRJNA8"
+    fb["FBrf0000001"] = ("Another title", {"pubmed:1"})
+    probs, _ = chk.check(cfg, pm, gd, fb)
+    assert len(probs) == 2
+    cfg["source"]["fbrf_pending"] = True
+    probs, notes = chk.check(cfg, pm, gd, {})
+    assert len(probs) == 1 and "pending" in notes[0]
