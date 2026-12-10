@@ -1,0 +1,33 @@
+{
+  "cluster_label": "9_abKCs",
+  "working_definition": "The authors' abKCs clusters (4; KC class): alpha/beta Kenyon cells, identified by sNPF and Eip93F (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "alpha/beta Kenyon cell"
+  ],
+  "best_match": {
+    "fbbt_term": "alpha/beta Kenyon cell",
+    "fbbt_id": "FBbt:00100248",
+    "fbbt_definition": "Mushroom body neuron that bifurcates at the anterior end of the pedunculus and projects into the alpha and beta lobes of the adult mushroom body (Lee et al., 1999). The alpha/beta neurons are the last born of the Kenyon cells, generated during the pupal stage (Lee et al., 1999). In the pedunculus, the alpha/beta neurons occupy the core stratum with the alpha'/beta' neurons in the intermediate stratum and the gamma neurons at the periphery (Tanaka et al., 2008; Li et al., 2020). They are cholinergic neurons (Pankova & Borst, 2017) and they express sNPF (Johard et al., 2008; Barnstedt et al., 2016; Croset et al., 2018). There are around 900-1000 of these cells per hemisphere (Aso et al., 2014; Li et al., 2020).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "One of the authors' four alpha/beta KC subclusters, a subset of alpha/beta Kenyon cells (an adult type): broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "alpha/beta inner-core Kenyon cell",
+      "fbbt_id": "FBbt:00049111",
+      "fbbt_definition": "Kenyon cell of the inner part of the alpha/beta lobe core stratum (Tanaka et al., 2008). There are around 260 of these cells per hemisphere (Takemura et al., 2017).",
+      "reason_rejected": "The authors do not say which subclusters are core or surface cells."
+    },
+    {
+      "fbbt_term": "alpha/beta outer-core Kenyon cell",
+      "fbbt_id": "FBbt:00049112",
+      "fbbt_definition": "Kenyon cell of the outer part of the alpha/beta lobe core stratum (Tanaka et al., 2008). There are around 130 of these cells per hemisphere (Takemura et al., 2017).",
+      "reason_rejected": "As inner-core: not resolved by the authors."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00100248 alpha/beta Kenyon cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

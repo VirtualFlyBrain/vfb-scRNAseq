@@ -1,0 +1,28 @@
+{
+  "cluster_label": "3_OlfactoryPNs",
+  "working_definition": "The authors' OlfactoryPNs cluster (cholinergic class): olfactory projection neurons, identified by acj6, ct and Lim1 (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "olfactory projection neuron",
+    "antennal lobe projection neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult olfactory projection neuron",
+    "fbbt_id": "FBbt:00051299",
+    "fbbt_definition": "Adult neuron that relays olfactory (smell) information from one or more sensory neuropil regions to one or more higher brain centers.",
+    "match_type": "exact match",
+    "skos_mapping": "skos:exactMatch",
+    "confidence": "high"
+  },
+  "justification": "The authors name olfactory projection neurons; FBbt's adult olfactory projection neuron is that class.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult antennal lobe projection neuron",
+      "fbbt_id": "FBbt:00067123",
+      "fbbt_definition": "Interneuron whose dendrite innervates the antennal lobe and whose axon innervates some higher brain center - generally the mushroom body calyx and/or the lateral horn.",
+      "reason_rejected": "Subclass by neuropil (antennal lobe); the authors name olfactory projection neurons."
+    }
+  ],
+  "recommendation": "Exact match to FBbt:00051299 adult olfactory projection neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

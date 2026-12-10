@@ -1,0 +1,27 @@
+{
+  "cluster_label": "astrocyte-like cell",
+  "working_definition": "The authors' Astrocytes-like cluster (glia class), named apart from their two Astrocytes clusters (Park et al. 2022, Fig. 1F).",
+  "searches_performed": [
+    "astrocyte-like glial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult central brain astrocyte-like glial cell",
+    "fbbt_id": "FBbt:00047885",
+    "fbbt_definition": "Astrocyte-like glial cell of the adult central brain. These cells have their nuclei at synaptic neuropil surfaces throughout the central brain (not just adjacent to the cell body rind) and they extend processes into the synaptic and/or tract neuropil (Kremer et al., 2017). They have variable size and morphology and one cell may project into more than one neuropil region, but cells tend to cover non-overlapping areas (Kremer et al., 2017). Reticular glial cell processes in the synaptic neuropil of the central brain tend to be more dense in neuropil regions where synaptic terminals of neurons are less dense (Kremer et al., 2017).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "Named by the authors for its resemblance to their astrocytes; FBbt's astrocyte-like glial cell is the fly astrocyte, so a subset of it at most: broad, medium.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult glial cell",
+      "fbbt_id": "FBbt:00100497",
+      "fbbt_definition": "Glial cell that is part of the adult. Subtypes generally tend to tile, minimizing contact with their glial neighbors and maximizing contact with their neuronal compartment (Kremer et al., 2017). They also do not seem to recognize particular neurons or neuropils; sometimes one glial cell has partial coverage of multiple units and multiple glial cells may tile across the same unit (Kremer et al., 2017).",
+      "reason_rejected": "Too broad: the authors place it with the astrocytes."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00047885 adult central brain astrocyte-like glial cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

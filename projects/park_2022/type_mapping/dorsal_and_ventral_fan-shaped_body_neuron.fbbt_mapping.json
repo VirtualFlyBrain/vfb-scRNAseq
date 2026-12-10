@@ -1,0 +1,35 @@
+{
+  "cluster_label": "dorsal and ventral fan-shaped body neuron",
+  "working_definition": "The authors' dFB/vFB cluster (GABAergic class): ventral and dorsal fan-shaped body neurons, identified by cv-c, Dh31 and sNPF without Octbeta2R (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "dorsal fan-shaped body",
+    "ventral fan-shaped body",
+    "fan-shaped body tangential neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "fan-shaped body tangential neuron",
+    "fbbt_id": "FBbt:00003657",
+    "fbbt_definition": "Neuron with a large arborization field that fills a layer of the fan-shaped body (FB) in both the transverse and longitudinal directions (Hanesch et al., 1989; Hulse et al., 2021). Their arbors do not usually show a separation into columns (Hanesch et al., 1989). As a population, these neurons arborize in all FB layers, but most cells target one layer (Hanesch et al., 1989; Hulse et al., 2021). They generally receive input in other regions and have presynaptic sites in the FB, but some are intrinsic to the FB (Hulse et al., 2021).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "A grouped call (dorsal and ventral FB neurons): the common parent of the adult dorsal and ventral fan-shaped body tangential neurons, broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult dorsal fan-shaped body tangential neuron",
+      "fbbt_id": "FBbt:00049537",
+      "fbbt_definition": "Any fan-shaped body tangential neuron that arborizes across a dorsal layer (6-9) of the fan-shaped body. Some of these neurons are involved in sleep regulation (Donlea et al., 2011; Donlea et al., 2014; Qian et al., 2017; Ni et al., 2019).",
+      "reason_rejected": "Member of the group; the cluster holds ventral FB neurons too."
+    },
+    {
+      "fbbt_term": "adult ventral fan-shaped body tangential neuron",
+      "fbbt_id": "FBbt:00049538",
+      "fbbt_definition": "Any fan-shaped body tangential neuron that arborizes across a ventral layer (1-5) of the fan-shaped body. These neurons tend to be more responsive to electric shocks that dorsal fan-shaped body neurons (Hu et al., 2018).",
+      "reason_rejected": "Member of the group; the cluster holds dorsal FB neurons too."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00003657 fan-shaped body tangential neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

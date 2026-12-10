@@ -1,0 +1,34 @@
+{
+  "cluster_label": "18_SurfaceGlia",
+  "working_definition": "The authors' SurfaceGlia clusters (4; glia class), identified by Tret1-1 and Mdr65 (Park et al. 2022, STAR Methods).",
+  "searches_performed": [
+    "surface glial cell",
+    "adult brain surface glial cell"
+  ],
+  "best_match": {
+    "fbbt_term": "adult brain surface glial cell",
+    "fbbt_id": "FBbt:00100500",
+    "fbbt_definition": "Glial cell that is associated with the surface of the adult brain.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "One of the authors' four surface glia subclusters (perineurial and/or subperineurial, not resolved): broad match to adult brain surface glial cell.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult brain perineurial glial cell",
+      "fbbt_id": "FBbt:00100506",
+      "fbbt_definition": "Small, oblong-shaped glial cell that is part of the (outer) perineurial sheath layer on the surface of the adult brain. It is located on top of the basal glial cell layer that is composed of the subperineurial glial cells.",
+      "reason_rejected": "Perineurial or subperineurial not resolved by the authors."
+    },
+    {
+      "fbbt_term": "adult brain subperineurial glial cell",
+      "fbbt_id": "FBbt:00100507",
+      "fbbt_definition": "Glial cell of the subperineurial glial sheath in the adult brain. These cells are fairly uniform in morphology across the brain, having a large, square and thin shape, giving them a sheet-like appearance (Awasaki et al., 2008, Kremer et al., 2017). Some also have circular protrusions that cap neuronal cell bodies not fully enclosed by cell body glia (Kremer et al., 2017).",
+      "reason_rejected": "As perineurial."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00100500 adult brain surface glial cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
