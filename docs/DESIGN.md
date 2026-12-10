@@ -2494,3 +2494,44 @@ are on Zenodo (10.5281/zenodo.23356581), their code on GitHub
   cluster.
 - **Build:** `build_rdf.py`: 1 Dataset, 4 Samples, 4 Assays, 4 Clusterings, 32 Clusters;
   `verify_mappings.py` OK (11 FBbt terms). Recorded in `provenance.json`.
+
+## Park 2022 (adult central brain, thirst)
+
+Curr Biol 2022, PMID 35963239, FBrf0254641; GEO GSE207799 (`park_2022`). 10x scRNA-seq
+of adult central brains (3-day-old, 1:1 male:female) of 0273-GAL4 > UAS-mCD8::mCherry
+flies, sated, water-deprived 6 h or 12 h, or rehydrated, two libraries each; CC-BY-4.0.
+The authors' integrated Seurat object (all eight libraries, 184 cell types) is on GEO.
+Curator decisions 2026-12-09: **sated libraries only** (the deprivation series is a
+perturbation), all 184 types loaded.
+
+- **Samples (stage 1):** 2 Samples / 2 Assays (`title_pattern` keeps the sated GSMs);
+  *day 3 of adulthood*, *adult central brain*, sex mixed; genotype includes
+  Scer\GAL4[0273-G4] (FBal0283998; the UAS-mCherry names no construct, so left out).
+- **Clusters (stage 1):** the object's per-cell metadata, exported to
+  `.cache/park_2022/metadata.tsv.gz`, read by `build_clusters.py`: one Cluster per
+  `celltype_ann` type (e.g. `31_ACh`, `13_LF-EB`), counting sated cells (`stim` sat00)
+  only, `author_class` from `celltype`. 184 clusters, 15,464 cells; 12 types have 3-5
+  sated cells.
+- **FBbt mapping (stage 2):** 28 author types (`type_mapping/`), copied to each cluster.
+  A type the authors split into numbered subclusters maps broad to the type's term (the
+  ACh / GABA / Glut subclusters to adult cholinergic / GABAergic / glutamatergic neuron,
+  PAM, KC subtypes, glia); a single-cluster type maps exact (olfactory PNs, LF-EB ring
+  neurons, gamma KCs, 5HT, OA, IPCs, clock neurons). Reviewed 2026-12-10: SF-EB as ring
+  neuron (broad, medium; FBbt files ring neurons as large field); mFB as adult central
+  complex neuron (no ple / DAT, all Gad1, so not PPM3 mFB); Other-ACh-DA as adult
+  dopaminergic neuron (ple 96%, ChAT 40%: two classes only where both apply to most
+  cells); OtherNeurons held (typeable only as neuron). 175 broad, 7 exact, 2 held.
+- **Expression (stage 3):** from GEO's CellRanger filtered matrices (`.h5`, raw counts,
+  FBgn ids) of the two sated libraries side by side (`combine_matrices.py`, reads the
+  `.h5` with h5py). Every clustered cell is present, and its UMI / feature totals equal
+  the object's `nCount_RNA` / `nFeature_RNA`; 3,995 other barcodes are unassigned. The
+  object's SCT data are normalised, so not used. 17,591 current, 119 secondary, 3 split
+  dropped, 1 withdrawn (snRNA:U3), the 3 transgene features (mCherry, Gal4AD, Gal4DB)
+  dropped; 5 merges. CPM, extent > 0.2: 515,399 rows over 182 clusters; Dataset gene
+  counts total 13,485, filtered 7,995. Clusters of 3-5 cells keep ~4,000 genes each (one
+  cell passes 0.2). Markers: *ple* at 100% in DA / PAM; *VGlut1*, *Gad1* in their
+  classes; *Trhn* / *SerT* in 5HT; *Tdc2* in OA and TA; *repo* in glia; *Ilp2 / 3 / 5*
+  top in IPCs (46%). *Pdf* is in no cluster (LNv somata likely outside the dissection).
+- **Build:** `build_rdf.py`: 1 Dataset, 2 Samples, 2 Assays, 1 Clustering, 182 Clusters;
+  `verify_mappings.py` OK (23 FBbt terms). 13 new FBgns (genes release at publish).
+  Recorded in `provenance.json`.

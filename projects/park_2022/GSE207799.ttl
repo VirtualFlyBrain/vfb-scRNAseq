@@ -1,0 +1,1901 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix GENO: <http://purl.obolibrary.org/obo/GENO_> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00004663 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 0_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 494 ;
+    neo_custom:filtered_gene_count 2762 ;
+    neo_custom:total_gene_count 8999 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004664 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 1_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 447 ;
+    neo_custom:filtered_gene_count 4166 ;
+    neo_custom:total_gene_count 9732 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004665 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 2_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 736 ;
+    neo_custom:filtered_gene_count 1949 ;
+    neo_custom:total_gene_count 8910 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004666 a FBcv:0009003 ;
+    rdfs:label "olfactory projection neuron cluster 3_OlfactoryPNs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 508 ;
+    neo_custom:filtered_gene_count 1528 ;
+    neo_custom:total_gene_count 8267 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00051299 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004667 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 4_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 1132 ;
+    neo_custom:filtered_gene_count 3512 ;
+    neo_custom:total_gene_count 10423 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004668 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 5_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 507 ;
+    neo_custom:filtered_gene_count 2905 ;
+    neo_custom:total_gene_count 9014 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004669 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 8_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 224 ;
+    neo_custom:filtered_gene_count 2262 ;
+    neo_custom:total_gene_count 8361 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004670 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 9_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 449 ;
+    neo_custom:filtered_gene_count 2794 ;
+    neo_custom:total_gene_count 8839 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004671 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 10_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 245 ;
+    neo_custom:filtered_gene_count 2688 ;
+    neo_custom:total_gene_count 8399 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004672 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 11_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 246 ;
+    neo_custom:filtered_gene_count 3436 ;
+    neo_custom:total_gene_count 8801 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004673 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 14_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 356 ;
+    neo_custom:filtered_gene_count 2695 ;
+    neo_custom:total_gene_count 8622 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004674 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 15_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 173 ;
+    neo_custom:filtered_gene_count 3346 ;
+    neo_custom:total_gene_count 8249 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004675 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 16_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 165 ;
+    neo_custom:filtered_gene_count 2861 ;
+    neo_custom:total_gene_count 7973 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004676 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 17_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 164 ;
+    neo_custom:filtered_gene_count 1474 ;
+    neo_custom:total_gene_count 7235 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004677 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 19_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 135 ;
+    neo_custom:filtered_gene_count 4092 ;
+    neo_custom:total_gene_count 8460 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004678 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 20_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 142 ;
+    neo_custom:filtered_gene_count 919 ;
+    neo_custom:total_gene_count 7264 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004679 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 22_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 120 ;
+    neo_custom:filtered_gene_count 2197 ;
+    neo_custom:total_gene_count 7463 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004680 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 24_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 92 ;
+    neo_custom:filtered_gene_count 3613 ;
+    neo_custom:total_gene_count 7799 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004681 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 25_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 107 ;
+    neo_custom:filtered_gene_count 2496 ;
+    neo_custom:total_gene_count 7516 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004682 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 26_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 96 ;
+    neo_custom:filtered_gene_count 2337 ;
+    neo_custom:total_gene_count 7262 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004683 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 27_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 3117 ;
+    neo_custom:total_gene_count 7449 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004684 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 28_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 2716 ;
+    neo_custom:total_gene_count 7305 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004685 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 29_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 85 ;
+    neo_custom:filtered_gene_count 2010 ;
+    neo_custom:total_gene_count 6815 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004686 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 31_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 81 ;
+    neo_custom:filtered_gene_count 2611 ;
+    neo_custom:total_gene_count 7113 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004687 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 32_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 79 ;
+    neo_custom:filtered_gene_count 4504 ;
+    neo_custom:total_gene_count 8064 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004688 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 35_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 108 ;
+    neo_custom:filtered_gene_count 2343 ;
+    neo_custom:total_gene_count 7216 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004689 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 37_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 57 ;
+    neo_custom:filtered_gene_count 2577 ;
+    neo_custom:total_gene_count 6865 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004690 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 39_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 1873 ;
+    neo_custom:total_gene_count 6684 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004691 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 40_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 1625 ;
+    neo_custom:total_gene_count 6451 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004692 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 41_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 35 ;
+    neo_custom:filtered_gene_count 2061 ;
+    neo_custom:total_gene_count 6094 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004693 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 42_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 38 ;
+    neo_custom:filtered_gene_count 2238 ;
+    neo_custom:total_gene_count 6026 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004694 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 43_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 32 ;
+    neo_custom:filtered_gene_count 3393 ;
+    neo_custom:total_gene_count 6859 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004695 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 44_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 57 ;
+    neo_custom:filtered_gene_count 1606 ;
+    neo_custom:total_gene_count 5993 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004696 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 45_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 3894 ;
+    neo_custom:total_gene_count 6681 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004697 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 46_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 3245 ;
+    neo_custom:total_gene_count 6498 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004698 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 47_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 19 ;
+    neo_custom:filtered_gene_count 5062 ;
+    neo_custom:total_gene_count 7086 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004699 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 48_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 21 ;
+    neo_custom:filtered_gene_count 3279 ;
+    neo_custom:total_gene_count 6095 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004700 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 49_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 21 ;
+    neo_custom:filtered_gene_count 3384 ;
+    neo_custom:total_gene_count 6250 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004701 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 50_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 21 ;
+    neo_custom:filtered_gene_count 3467 ;
+    neo_custom:total_gene_count 6345 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004702 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 51_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 10 ;
+    neo_custom:filtered_gene_count 2570 ;
+    neo_custom:total_gene_count 5015 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004703 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 52_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 14 ;
+    neo_custom:filtered_gene_count 2800 ;
+    neo_custom:total_gene_count 5184 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004704 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 53_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 3300 ;
+    neo_custom:total_gene_count 6005 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004705 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 54_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 2737 ;
+    neo_custom:total_gene_count 5585 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004706 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 55_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 12 ;
+    neo_custom:filtered_gene_count 2678 ;
+    neo_custom:total_gene_count 5021 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004707 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 56_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 2948 ;
+    neo_custom:total_gene_count 4483 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004708 a FBcv:0009003 ;
+    rdfs:label "cholinergic neuron cluster 57_ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 4029 ;
+    neo_custom:total_gene_count 5455 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004709 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 0_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 221 ;
+    neo_custom:filtered_gene_count 4623 ;
+    neo_custom:total_gene_count 9057 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004710 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 1_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 199 ;
+    neo_custom:filtered_gene_count 2593 ;
+    neo_custom:total_gene_count 7942 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004711 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 2_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 104 ;
+    neo_custom:filtered_gene_count 2914 ;
+    neo_custom:total_gene_count 7520 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004712 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 3_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 107 ;
+    neo_custom:filtered_gene_count 3299 ;
+    neo_custom:total_gene_count 7826 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004713 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 4_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 2936 ;
+    neo_custom:total_gene_count 7558 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004714 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 5_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 85 ;
+    neo_custom:filtered_gene_count 1796 ;
+    neo_custom:total_gene_count 7114 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004715 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 6_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 77 ;
+    neo_custom:filtered_gene_count 1773 ;
+    neo_custom:total_gene_count 7080 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004716 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 7_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 87 ;
+    neo_custom:filtered_gene_count 2012 ;
+    neo_custom:total_gene_count 6929 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004717 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 8_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 69 ;
+    neo_custom:filtered_gene_count 3299 ;
+    neo_custom:total_gene_count 7306 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004718 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 9_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 71 ;
+    neo_custom:filtered_gene_count 3380 ;
+    neo_custom:total_gene_count 7446 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004719 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 10_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 118 ;
+    neo_custom:filtered_gene_count 2873 ;
+    neo_custom:total_gene_count 7584 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004720 a FBcv:0009003 ;
+    rdfs:label "ellipsoid body large-field ring neuron cluster 13_LF-EB (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 58 ;
+    neo_custom:filtered_gene_count 2968 ;
+    neo_custom:total_gene_count 7051 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00003649 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004721 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 14_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 47 ;
+    neo_custom:filtered_gene_count 4130 ;
+    neo_custom:total_gene_count 7483 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004722 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 15_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 3880 ;
+    neo_custom:total_gene_count 7038 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004723 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 16_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 40 ;
+    neo_custom:filtered_gene_count 3061 ;
+    neo_custom:total_gene_count 6764 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004724 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 17_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 4584 ;
+    neo_custom:total_gene_count 7506 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004725 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 18_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 41 ;
+    neo_custom:filtered_gene_count 3012 ;
+    neo_custom:total_gene_count 6776 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004726 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 19_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 38 ;
+    neo_custom:filtered_gene_count 3702 ;
+    neo_custom:total_gene_count 7087 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004727 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 20_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 36 ;
+    neo_custom:filtered_gene_count 2419 ;
+    neo_custom:total_gene_count 6290 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004728 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 21_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 48 ;
+    neo_custom:filtered_gene_count 2166 ;
+    neo_custom:total_gene_count 6391 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004729 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 22_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 3305 ;
+    neo_custom:total_gene_count 6174 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004730 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 23_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 29 ;
+    neo_custom:filtered_gene_count 3008 ;
+    neo_custom:total_gene_count 6430 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004731 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 24_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 39 ;
+    neo_custom:filtered_gene_count 3452 ;
+    neo_custom:total_gene_count 6823 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004732 a FBcv:0009003 ;
+    rdfs:label "dorsal and ventral fan-shaped body neuron cluster 25_dFB/vFB (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 3394 ;
+    neo_custom:total_gene_count 6541 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00003657 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004733 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 26_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 2890 ;
+    neo_custom:total_gene_count 5948 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004734 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 27_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 4235 ;
+    neo_custom:total_gene_count 6999 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004735 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 28_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 34 ;
+    neo_custom:filtered_gene_count 1808 ;
+    neo_custom:total_gene_count 5625 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004736 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 29_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 2955 ;
+    neo_custom:total_gene_count 5999 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004737 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 30_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 2761 ;
+    neo_custom:total_gene_count 5586 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004738 a FBcv:0009003 ;
+    rdfs:label "ellipsoid body small-field ring neuron cluster 31_SF-EB (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 14 ;
+    neo_custom:filtered_gene_count 2769 ;
+    neo_custom:total_gene_count 5137 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00003649 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004739 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 32_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 3973 ;
+    neo_custom:total_gene_count 5971 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004740 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 33_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 4017 ;
+    neo_custom:total_gene_count 5986 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004741 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 34_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 32 ;
+    neo_custom:filtered_gene_count 1731 ;
+    neo_custom:total_gene_count 5391 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004742 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 35_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 3069 ;
+    neo_custom:total_gene_count 4663 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004743 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 36_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 3816 ;
+    neo_custom:total_gene_count 6233 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004744 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 37_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 16 ;
+    neo_custom:filtered_gene_count 3036 ;
+    neo_custom:total_gene_count 5755 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004745 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 38_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 11 ;
+    neo_custom:filtered_gene_count 2557 ;
+    neo_custom:total_gene_count 4986 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004746 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 39_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 1796 ;
+    neo_custom:total_gene_count 4063 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004747 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 40_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 3417 ;
+    neo_custom:total_gene_count 4953 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004748 a FBcv:0009003 ;
+    rdfs:label "medial fan-shaped body neuron cluster 41_mFB (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 11 ;
+    neo_custom:filtered_gene_count 3270 ;
+    neo_custom:total_gene_count 5657 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049819 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004749 a FBcv:0009003 ;
+    rdfs:label "GABAergic neuron cluster 42_GABA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 3 ;
+    neo_custom:filtered_gene_count 2952 ;
+    neo_custom:total_gene_count 2952 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058207 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004750 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 0_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 265 ;
+    neo_custom:filtered_gene_count 553 ;
+    neo_custom:total_gene_count 6813 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004751 a FBcv:0009003 ;
+    rdfs:label "astrocyte cluster 1_Astrocytes (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 182 ;
+    neo_custom:filtered_gene_count 1067 ;
+    neo_custom:total_gene_count 7070 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047885 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004752 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 2_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 119 ;
+    neo_custom:filtered_gene_count 1245 ;
+    neo_custom:total_gene_count 6818 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004753 a FBcv:0009003 ;
+    rdfs:label "cortex glial cell cluster 3_CortexGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 86 ;
+    neo_custom:filtered_gene_count 586 ;
+    neo_custom:total_gene_count 5529 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049489 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004754 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 4_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 131 ;
+    neo_custom:filtered_gene_count 1431 ;
+    neo_custom:total_gene_count 7199 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004755 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 5_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 96 ;
+    neo_custom:filtered_gene_count 1054 ;
+    neo_custom:total_gene_count 6347 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004756 a FBcv:0009003 ;
+    rdfs:label "other glial cell cluster 6_GliaOther (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 38 ;
+    neo_custom:filtered_gene_count 506 ;
+    neo_custom:total_gene_count 3708 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100497 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004757 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 8_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 78 ;
+    neo_custom:filtered_gene_count 545 ;
+    neo_custom:total_gene_count 5076 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004758 a FBcv:0009003 ;
+    rdfs:label "astrocyte cluster 9_Astrocytes (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 83 ;
+    neo_custom:filtered_gene_count 895 ;
+    neo_custom:total_gene_count 5992 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047885 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004759 a FBcv:0009003 ;
+    rdfs:label "other glial cell cluster 10_GliaOther (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 1222 ;
+    neo_custom:total_gene_count 6218 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100497 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004760 a FBcv:0009003 ;
+    rdfs:label "astrocyte-like cell cluster 11_Astrocytes-like (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 32 ;
+    neo_custom:filtered_gene_count 474 ;
+    neo_custom:total_gene_count 3331 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047885 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004761 a FBcv:0009003 ;
+    rdfs:label "cortex glial cell cluster 13_CortexGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 27 ;
+    neo_custom:filtered_gene_count 1769 ;
+    neo_custom:total_gene_count 5375 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049489 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004762 a FBcv:0009003 ;
+    rdfs:label "surface glial cell cluster 14_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 28 ;
+    neo_custom:filtered_gene_count 753 ;
+    neo_custom:total_gene_count 4181 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100500 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004763 a FBcv:0009003 ;
+    rdfs:label "surface glial cell cluster 15_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 25 ;
+    neo_custom:filtered_gene_count 1242 ;
+    neo_custom:total_gene_count 6060 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100500 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004764 a FBcv:0009003 ;
+    rdfs:label "ensheathing glial cell cluster 16_EnsheathingGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 24 ;
+    neo_custom:filtered_gene_count 1045 ;
+    neo_custom:total_gene_count 4308 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004765 a FBcv:0009003 ;
+    rdfs:label "surface glial cell cluster 17_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 3063 ;
+    neo_custom:total_gene_count 5824 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100500 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004766 a FBcv:0009003 ;
+    rdfs:label "surface glial cell cluster 18_SurfaceGlia (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 6 ;
+    neo_custom:filtered_gene_count 2484 ;
+    neo_custom:total_gene_count 4129 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100500 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004767 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 0_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 289 ;
+    neo_custom:filtered_gene_count 4163 ;
+    neo_custom:total_gene_count 9242 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004768 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 1_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 362 ;
+    neo_custom:filtered_gene_count 2859 ;
+    neo_custom:total_gene_count 8624 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004769 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 2_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 260 ;
+    neo_custom:filtered_gene_count 2317 ;
+    neo_custom:total_gene_count 8261 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004770 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 4_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 151 ;
+    neo_custom:filtered_gene_count 2717 ;
+    neo_custom:total_gene_count 7827 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004771 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 5_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 220 ;
+    neo_custom:filtered_gene_count 1589 ;
+    neo_custom:total_gene_count 7659 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004772 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 6_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 135 ;
+    neo_custom:filtered_gene_count 4640 ;
+    neo_custom:total_gene_count 8575 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004773 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 7_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 113 ;
+    neo_custom:filtered_gene_count 3231 ;
+    neo_custom:total_gene_count 7675 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004774 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 8_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 103 ;
+    neo_custom:filtered_gene_count 2836 ;
+    neo_custom:total_gene_count 7536 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004775 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 9_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 102 ;
+    neo_custom:filtered_gene_count 2627 ;
+    neo_custom:total_gene_count 7335 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004776 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 10_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 96 ;
+    neo_custom:filtered_gene_count 2996 ;
+    neo_custom:total_gene_count 7405 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004777 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 11_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 98 ;
+    neo_custom:filtered_gene_count 2417 ;
+    neo_custom:total_gene_count 7135 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004778 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 12_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 67 ;
+    neo_custom:filtered_gene_count 3161 ;
+    neo_custom:total_gene_count 7293 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004779 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 14_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 55 ;
+    neo_custom:filtered_gene_count 3367 ;
+    neo_custom:total_gene_count 7215 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004780 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 16_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 63 ;
+    neo_custom:filtered_gene_count 3248 ;
+    neo_custom:total_gene_count 7219 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004781 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 17_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 73 ;
+    neo_custom:filtered_gene_count 2606 ;
+    neo_custom:total_gene_count 7226 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004782 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 18_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 3377 ;
+    neo_custom:total_gene_count 6953 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004783 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 19_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 44 ;
+    neo_custom:filtered_gene_count 2828 ;
+    neo_custom:total_gene_count 6773 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004784 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 20_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 40 ;
+    neo_custom:filtered_gene_count 3216 ;
+    neo_custom:total_gene_count 6841 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004785 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 21_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 29 ;
+    neo_custom:filtered_gene_count 2666 ;
+    neo_custom:total_gene_count 6016 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004786 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 22_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 32 ;
+    neo_custom:filtered_gene_count 3571 ;
+    neo_custom:total_gene_count 6740 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004787 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 23_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 26 ;
+    neo_custom:filtered_gene_count 2846 ;
+    neo_custom:total_gene_count 6259 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004788 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 24_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 2973 ;
+    neo_custom:total_gene_count 6493 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004789 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 25_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 34 ;
+    neo_custom:filtered_gene_count 3712 ;
+    neo_custom:total_gene_count 6860 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004790 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 26_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 3856 ;
+    neo_custom:total_gene_count 6427 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004791 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 27_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 29 ;
+    neo_custom:filtered_gene_count 2856 ;
+    neo_custom:total_gene_count 6209 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004792 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 28_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 41 ;
+    neo_custom:filtered_gene_count 1609 ;
+    neo_custom:total_gene_count 5698 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004793 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 30_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 40 ;
+    neo_custom:filtered_gene_count 1566 ;
+    neo_custom:total_gene_count 5595 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004794 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 31_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 20 ;
+    neo_custom:filtered_gene_count 2922 ;
+    neo_custom:total_gene_count 6160 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004795 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 32_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 23 ;
+    neo_custom:filtered_gene_count 3313 ;
+    neo_custom:total_gene_count 6204 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004796 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 33_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 3335 ;
+    neo_custom:total_gene_count 5640 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004797 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 34_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 1800 ;
+    neo_custom:total_gene_count 4793 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004798 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 35_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 11 ;
+    neo_custom:filtered_gene_count 3728 ;
+    neo_custom:total_gene_count 6093 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004799 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 36_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 4038 ;
+    neo_custom:total_gene_count 6539 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004800 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 37_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 15 ;
+    neo_custom:filtered_gene_count 3596 ;
+    neo_custom:total_gene_count 6088 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004801 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 38_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 3838 ;
+    neo_custom:total_gene_count 5226 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004802 a FBcv:0009003 ;
+    rdfs:label "glutamatergic neuron cluster 39_Glut (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 4 ;
+    neo_custom:filtered_gene_count 4522 ;
+    neo_custom:total_gene_count 4522 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058208 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004803 a FBcv:0009003 ;
+    rdfs:label "gamma Kenyon cell cluster 0_yKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 579 ;
+    neo_custom:filtered_gene_count 2416 ;
+    neo_custom:total_gene_count 8577 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049828 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004804 a FBcv:0009003 ;
+    rdfs:label "alpha'/beta' Kenyon cell cluster 1_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 191 ;
+    neo_custom:filtered_gene_count 2650 ;
+    neo_custom:total_gene_count 7629 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049834 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004805 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon cell cluster 2_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 413 ;
+    neo_custom:filtered_gene_count 2132 ;
+    neo_custom:total_gene_count 8247 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004806 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon cell cluster 6_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 74 ;
+    neo_custom:filtered_gene_count 2215 ;
+    neo_custom:total_gene_count 6648 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004807 a FBcv:0009003 ;
+    rdfs:label "alpha'/beta' Kenyon cell cluster 8_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 57 ;
+    neo_custom:filtered_gene_count 2760 ;
+    neo_custom:total_gene_count 6676 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049834 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004808 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon cell cluster 9_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 59 ;
+    neo_custom:filtered_gene_count 2322 ;
+    neo_custom:total_gene_count 6571 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004809 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon cell cluster 10_abKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 60 ;
+    neo_custom:filtered_gene_count 2001 ;
+    neo_custom:total_gene_count 6665 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004810 a FBcv:0009003 ;
+    rdfs:label "alpha'/beta' Kenyon cell cluster 15_primeKCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 2425 ;
+    neo_custom:total_gene_count 5343 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049834 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004811 a FBcv:0009003 ;
+    rdfs:label "tyraminergic neuron cluster 0_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 17 ;
+    neo_custom:filtered_gene_count 2523 ;
+    neo_custom:total_gene_count 5451 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058204 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004812 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 1_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 3618 ;
+    neo_custom:total_gene_count 5162 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004813 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 2_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 10 ;
+    neo_custom:filtered_gene_count 2345 ;
+    neo_custom:total_gene_count 4844 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004814 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 3_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 2807 ;
+    neo_custom:total_gene_count 4330 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004815 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 4_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 10 ;
+    neo_custom:filtered_gene_count 2117 ;
+    neo_custom:total_gene_count 4541 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004816 a FBcv:0009003 ;
+    rdfs:label "dopaminergic neuron cluster 5_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 4530 ;
+    neo_custom:total_gene_count 5923 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058206 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004817 a FBcv:0009003 ;
+    rdfs:label "other monoaminergic neuron cluster 6_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 18 ;
+    neo_custom:filtered_gene_count 4066 ;
+    neo_custom:total_gene_count 6638 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058201 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004818 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 7_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 10 ;
+    neo_custom:filtered_gene_count 2513 ;
+    neo_custom:total_gene_count 5002 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004819 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 8_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 4 ;
+    neo_custom:filtered_gene_count 3587 ;
+    neo_custom:total_gene_count 3587 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004820 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 9_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 6 ;
+    neo_custom:filtered_gene_count 1943 ;
+    neo_custom:total_gene_count 3606 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004821 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 10_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 3374 ;
+    neo_custom:total_gene_count 4918 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004822 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 11_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 2251 ;
+    neo_custom:total_gene_count 3879 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004823 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 12_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 2403 ;
+    neo_custom:total_gene_count 4064 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004824 a FBcv:0009003 ;
+    rdfs:label "dopaminergic neuron cluster 13_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 4612 ;
+    neo_custom:total_gene_count 5963 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058206 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004825 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 14_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 2411 ;
+    neo_custom:total_gene_count 4181 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004826 a FBcv:0009003 ;
+    rdfs:label "serotonergic neuron cluster 15_5HT (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 4099 ;
+    neo_custom:total_gene_count 5593 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00049526 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004827 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 16_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 2126 ;
+    neo_custom:total_gene_count 3767 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004828 a FBcv:0009003 ;
+    rdfs:label "tyraminergic neuron cluster 17_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 4 ;
+    neo_custom:filtered_gene_count 3973 ;
+    neo_custom:total_gene_count 3973 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058204 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004829 a FBcv:0009003 ;
+    rdfs:label "octopaminergic neuron cluster 18_OA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 4 ;
+    neo_custom:filtered_gene_count 4431 ;
+    neo_custom:total_gene_count 4431 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058203 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004830 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 20_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 3032 ;
+    neo_custom:total_gene_count 4562 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004831 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neuron cluster 21_DA-PAM (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 7 ;
+    neo_custom:filtered_gene_count 2802 ;
+    neo_custom:total_gene_count 4407 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004832 a FBcv:0009003 ;
+    rdfs:label "other monoaminergic neuron cluster 22_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 6 ;
+    neo_custom:filtered_gene_count 4036 ;
+    neo_custom:total_gene_count 5481 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058201 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004833 a FBcv:0009003 ;
+    rdfs:label "dopaminergic neuron cluster 23_DA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 7 ;
+    neo_custom:filtered_gene_count 4827 ;
+    neo_custom:total_gene_count 6057 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058206 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004834 a FBcv:0009003 ;
+    rdfs:label "other monoaminergic neuron cluster 24_MA_Other (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 3 ;
+    neo_custom:filtered_gene_count 4735 ;
+    neo_custom:total_gene_count 4735 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058201 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004835 a FBcv:0009003 ;
+    rdfs:label "tyraminergic neuron cluster 25_TA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 3 ;
+    neo_custom:filtered_gene_count 4917 ;
+    neo_custom:total_gene_count 4917 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058204 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004836 a FBcv:0009003 ;
+    rdfs:label "other neuron with cholinergic and dopaminergic markers cluster 0_Other-ACh-DA (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 25 ;
+    neo_custom:filtered_gene_count 1122 ;
+    neo_custom:total_gene_count 4435 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058206 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004837 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 1_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 16 ;
+    neo_custom:filtered_gene_count 2850 ;
+    neo_custom:total_gene_count 5749 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004838 a FBcv:0009003 ;
+    rdfs:label "insulin-producing cell cluster 2_IPCs (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 13 ;
+    neo_custom:filtered_gene_count 1612 ;
+    neo_custom:total_gene_count 4427 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00110107 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004839 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 3_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 7 ;
+    neo_custom:filtered_gene_count 3556 ;
+    neo_custom:total_gene_count 5097 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004840 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 5_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 4465 ;
+    neo_custom:total_gene_count 5805 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004841 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 6_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 6 ;
+    neo_custom:filtered_gene_count 3216 ;
+    neo_custom:total_gene_count 4983 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004842 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 7_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 9 ;
+    neo_custom:filtered_gene_count 2053 ;
+    neo_custom:total_gene_count 3562 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004843 a FBcv:0009003 ;
+    rdfs:label "other cholinergic neuron cluster 9_Other-ACh (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 8 ;
+    neo_custom:filtered_gene_count 3076 ;
+    neo_custom:total_gene_count 4722 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00058205 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004844 a FBcv:0009003 ;
+    rdfs:label "clock neuron cluster 10_ClockNeurons (Park 2022 adult central brain cell types (sated)) (Park 2022)" ;
+    neo_custom:cell_count 5 ;
+    neo_custom:filtered_gene_count 3844 ;
+    neo_custom:total_gene_count 5497 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004662 ;
+    RO:0002473 FBbt:00100163 ;
+    dcterms:source VFBseq:00004657 .
+
+FlyBase:FBrf0254641 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00004659 a FBcv:0003025 ;
+    rdfs:label "Brain, 3 days, rep 1, 10x library (Park 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004658 ;
+    dcterms:source VFBseq:00004657 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6318432",
+        "SAMN29614923",
+        "SRX16102677" .
+
+VFBseq:00004661 a FBcv:0003025 ;
+    rdfs:label "Brain, 3 days, rep 2, 10x library (Park 2022)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004660 ;
+    dcterms:source VFBseq:00004657 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6318433",
+        "SAMN29614922",
+        "SRX16102678" .
+
+VFBseq:00004658 a FBcv:0003024 ;
+    rdfs:label "Brain, 3 days, rep 1 (Park 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    GENO:0000222 FlyBase:FBal0283998 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004659 ;
+    RO:0002490 FBdv:00007078 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004660 a FBcv:0003024 ;
+    rdfs:label "Brain, 3 days, rep 2 (Park 2022)" ;
+    neo_property:nodeLabel "Sample" ;
+    GENO:0000222 FlyBase:FBal0283998 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004661 ;
+    RO:0002490 FBdv:00007078 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004662 a FBcv:0009002 ;
+    rdfs:label "Park 2022 adult central brain cell types (sated)" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004658,
+        VFBseq:00004660 ;
+    dcterms:source VFBseq:00004657 .
+
+VFBseq:00004657 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Park (2022)" ;
+    neo_custom:accession "GSE207799" ;
+    neo_custom:filtered_gene_count 7995 ;
+    neo_custom:total_gene_count 13485 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila" ;
+    OBI:0000312 FBcv:0009000 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0254641 ;
+    oboInOwl:hasDbXref vfb:GEO .
+

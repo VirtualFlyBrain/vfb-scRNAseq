@@ -1,0 +1,247 @@
+{
+  "project": "park_2022",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-10",
+  "summary": "Park et al. 2022 (Curr Biol), 10x scRNA-seq of adult central brains (3-day-old, mixed sex, 0273-GAL4 > UAS-mCD8::mCherry) under a thirst paradigm, from GEO GSE207799. Only the sated libraries are loaded: 2 Samples / Assays (one 10x library each). One Clustering of the authors' 184 cell types (celltype_ann), sated cells only (15,464): 182 Clusters loaded, 2 held (OtherNeurons, typeable only as neuron). Summary expression as CPM from the GEO counts (17,705 genes x 15,464 cells; 515,399 cluster x gene rows with extent > 0.2).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Sated (control) libraries only; the deprived and rehydrated conditions are not loaded. All 184 author types loaded, the numbered ACh / GABA / Glut subclusters broad-mapped to their transmitter class."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "curator",
+      "decision": "Licence CC-BY-4.0 (Current Biology, PMC open access). Sample stage 3 days of adulthood, tissue adult central brain, sex mixed (1:1); genotype includes Scer\\GAL4[0273-G4] (FBal0283998), the UAS-mCherry left out (no construct named)."
+    },
+    {
+      "date": "2026-12-10",
+      "by": "curator",
+      "decision": "Mapping reviewed: SF-EB kept as ring neuron; mFB as adult central complex neuron (not PPM3 mFB, FBbt:00110325: not dopaminergic); Other-ACh-DA as adult dopaminergic neuron (map to two classes only if both apply to most cells); OtherNeurons held. All rows reviewed (#167)."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Samples from GEO: each sated GSM one Sample with one 10x library."
+    },
+    {
+      "date": "2026-12-09",
+      "by": "pipeline",
+      "decision": "Clusters: the object's per-cell metadata (exported to metadata.tsv.gz) read by build_clusters.py; one Cluster per celltype_ann type, counting sated cells (stim sat00) only; author_class from celltype."
+    },
+    {
+      "date": "2026-12-10",
+      "by": "pipeline",
+      "decision": "Expression from GEO's per-library CellRanger filtered matrices (.h5; raw UMI counts, FBgn ids) of the two sated libraries, side by side (combine_matrices.py; all 15,464 clustered cells present, 3,995 other barcodes unassigned), not the object's SCT data. Gene ids mapped to current FlyBase genes; the 3 transgene features (mCherry, Gal4AD, Gal4DB) dropped. CPM over each cell's own counts; level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-10",
+      "check": "GEO matrices against the object's per-cell metadata.",
+      "result": "Both libraries share 17,717 features; every sated object cell is in its library's barcodes, and each cell's UMI and feature totals equal the object's nCount_RNA / nFeature_RNA (15,464 / 15,464)."
+    },
+    {
+      "date": "2026-12-10",
+      "check": "Marker fractions per cluster in the object's counts, for the mapping review.",
+      "result": "mFB (11 cells): ple / DAT 0%, Gad1 100%. Other-ACh-DA (25): ple 96%, DAT 80%, ChAT 40%, VAChT 64% (cholinergic clusters 76%, 89%)."
+    },
+    {
+      "date": "2026-12-10",
+      "check": "check_merged_genes.py.",
+      "result": "5 FlyBase merges, no merged pair with identical input values; summed."
+    },
+    {
+      "date": "2026-12-10",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "23 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-10",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "ple at 100% in DA / PAM clusters; VGlut1 in Glut, Gad1 in GABA and EB / FB clusters; Trhn and SerT in 5HT; Tdc2 and Tbh in OA, Tdc2 in TA; repo in glia; Ilp2 / 3 / 5 top in IPCs (46%); Pdf in no cluster (LNv somata likely outside the dissected central brain). Clusters of 3-5 cells keep many genes (one cell passes extent 0.2)."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "a96a454",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS4 API (verify_mappings.py); local fbbt.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API; local fbdv.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1016/j.cub.2022.07.038",
+      "type": "publication",
+      "label": "Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila",
+      "xrefs": [
+        "PMID:35963239",
+        "PMCID:PMC9616736",
+        "FlyBase:FBrf0254641"
+      ],
+      "description": "Park et al. 2022, Curr Biol. Full text read for the samples, the cell types and their annotation markers (STAR Methods).",
+      "url": "https://doi.org/10.1016/j.cub.2022.07.038",
+      "accessed_at": "2026-12-09",
+      "files": []
+    },
+    {
+      "id": "GSE207799",
+      "type": "dataset",
+      "label": "Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila",
+      "xrefs": [
+        "BioProject:PRJNA857081"
+      ],
+      "description": "GEO series: eight 10x libraries (4 conditions x 2 replicates) and the authors' integrated Seurat object. Sample metadata read live (SOFT); the sated per-library matrices are the expression input; the object is the cluster source.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207799",
+      "accessed_at": "2026-12-10",
+      "files": [
+        {
+          "path": "park_2022/geo/GSM6318432_2019JUN_water_G4_rep1_filtered_feature_bc_matrix.h5",
+          "description": "CellRanger filtered matrix (sated_1).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6318nnn/GSM6318432/suppl/GSM6318432_2019JUN_water_G4_rep1_filtered_feature_bc_matrix.h5",
+          "sha256": "904911a27c03b5632cb0d00132e7d4a0f5329cfbdac3ab70c5307a2edbcf5e2f"
+        },
+        {
+          "path": "park_2022/geo/GSM6318433_2019JUN_water_G4_rep2_filtered_feature_bc_matrix.h5",
+          "description": "CellRanger filtered matrix (sated_2).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6318nnn/GSM6318433/suppl/GSM6318433_2019JUN_water_G4_rep2_filtered_feature_bc_matrix.h5",
+          "sha256": "6a48de1e6b58b88bc22131bac287fa7b18560f0177f8923a4da7e8bda663de00"
+        },
+        {
+          "path": "park_2022/Thirst2_SCT_trimPlus.Robj",
+          "description": "The authors' integrated Seurat object (gunzipped); cluster source.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207799/suppl/GSE207799_Thirst2_SCT_trimPlus.Robj.gz",
+          "sha256": "faf8cdd5c3fec04956a72d910a97bbe34220f0c73f450aa81413571fada21a3d"
+        },
+        {
+          "path": "park_2022/metadata.tsv.gz",
+          "description": "The object's per-cell metadata, exported with R; read by build_clusters.py.",
+          "sha256": "08a1db5df7d638d75ecee4c2535b002b94ec70c78e867541a448e532fd126185"
+        },
+        {
+          "path": "park_2022/memberships.tsv.gz",
+          "description": "Cell -> cluster (build_clusters.py); expression membership file.",
+          "sha256": "f0be97593273d9e26431229b085d0faf527897e7e71c6186c0b21c394f872467"
+        },
+        {
+          "path": "park_2022/combined/matrix.mtx.gz",
+          "description": "The two sated libraries side by side (combine_matrices.py); expression input.",
+          "sha256": "91b03b8f0e6f8f41bbf6d2b7a5d918878f0ccdbffcc03fa84219f29ebb3a29d1"
+        },
+        {
+          "path": "park_2022/combined/features.tsv.gz",
+          "description": "FBgn (and 3 transgene ids), symbol, feature type of the combined matrix.",
+          "sha256": "8086be8c4e82a4bcb97dd675f97965bf4ce8c1b1aeaf74bb383ec9a461c87d0e"
+        },
+        {
+          "path": "park_2022/combined/barcodes.tsv.gz",
+          "description": "Cells of the combined matrix (<sample>_<barcode>).",
+          "sha256": "08ca8dddbee0c555a2fcf2669247880032c264368a0dbec9d2ab2a497e641aab"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.337",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-3."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-10",
+      "description": "FBbt / FBdv / FBcv term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_03 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-10",
+      "description": "Gene ids mapped to current FlyBase genes (update_gene_ids.py); the GAL4 allele looked up."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-10",
+      "description": "Series and Sample SOFT metadata read by ingest.fetch_series (build_samples_from_geo.py); CellRanger matrices and the Seurat object downloaded."
+    },
+    {
+      "id": "pmc-efetch",
+      "type": "service",
+      "label": "NCBI PMC (E-utilities efetch)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+      "accessed_at": "2026-12-09",
+      "description": "Paper full text (JATS XML)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO), metadata export, sample and cluster builds, FBbt mappings, combine_matrices.py, checks, expression and builds."
+    }
+  ]
+}

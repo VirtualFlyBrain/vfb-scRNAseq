@@ -176,6 +176,11 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   and 7-day males and 1-day females, one library each. One Clustering per sample of the
   authors' cell types (Seurat objects on Zenodo), R7 / R8 split by rhodopsin where their
   code applies: 32 loaded; expression from GEO's per-library CellRanger matrices.
+- `projects/park_2022/` — Park et al. 2022, adult central brain under thirst (PMID
+  35963239; [GSE207799](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207799)):
+  10x, the two sated libraries only. One Clustering of the authors' 184 cell types
+  (integrated Seurat object on GEO), sated cells: 182 loaded, 2 held; expression from
+  GEO's per-library CellRanger matrices.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -235,6 +240,7 @@ projects/lee_2025/                       # adult central brain cell types (autho
 projects/cachero_2026/                   # pupal VNC hemilineages and glia (authors' metadata on GitHub + GEO matrices)
 projects/ariss_2018/                     # larval eye disc (GEO DGE counts + authors' per-cell populations on ArrayExpress)
 projects/yeung_2022/                     # adult compound eye (authors' Seurat objects on Zenodo + GEO matrices)
+projects/park_2022/                      # adult central brain, sated (authors' Seurat object + matrices on GEO)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)
