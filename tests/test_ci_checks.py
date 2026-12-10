@@ -496,3 +496,31 @@ def test_mint_external_ids(tmp_path):
         mod.mint(rows + rows[:1], reg)
     with pytest.raises(ValueError, match="unknown entity_type"):
         mod.mint([{"entity_type": "Gene", "natural_key": "x"}], reg)
+
+
+def _mapping_tsv(root, project, rows):
+    d = root / project
+    d.mkdir(parents=True)
+    lines = ["cluster_label\tkind\tfbbt_id"] + ["\t".join(r) for r in rows]
+    (d / "mapping.tsv").write_text("\n".join(lines) + "\n")
+
+
+def test_generic_type_check(tmp_path):
+    chk = _script("check_generic_types")
+    _mapping_tsv(tmp_path, "p1", [("a", "named", "FBbt:00047095"),     # adult neuron
+                                  ("b", "held", ""),
+                                  ("c", "named", "FBbt:00058206"),     # specific
+                                  ("d", "placeholder", "FBbt:00005106")])  # neuron
+    bad, stale = chk.check(tmp_path, [])
+    assert len(bad) == 2 and "'a'" in bad[0] and "'d'" in bad[1] and stale == []
+    ex = [{"project": "p1", "cluster_label": "a", "fbbt_id": "FBbt:00047095"},
+          {"project": "p1", "cluster_label": "c", "fbbt_id": "FBbt:00047095"}]
+    bad, stale = chk.check(tmp_path, ex)
+    assert len(bad) == 1 and "'d'" in bad[0]
+    assert stale == ["p1: 'c' -> FBbt:00047095"]
+
+
+def test_no_generic_types_in_projects():
+    chk = _script("check_generic_types")
+    bad, stale = chk.check(REPO / "projects", json.loads(chk.EXCEPTIONS.read_text()))
+    assert bad == [] and stale == []

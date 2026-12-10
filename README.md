@@ -272,6 +272,7 @@ uv run python scripts/expand_type_mappings.py            --project li_2022_fca_1
 # the CI checks
 uv run python scripts/validate_project_files.py
 uv run python scripts/check_mapping_tsv.py
+uv run python scripts/check_generic_types.py             # no cluster loaded as just cell/neuron
 uv run python scripts/check_entity_links.py              # every entity links the types it should
 uv run python scripts/write_fbgn_list.py --check         # FBgn list covers every expressed gene
 

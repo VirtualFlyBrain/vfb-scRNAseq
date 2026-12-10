@@ -18,7 +18,8 @@ clusters mapped to FBbt, for loading into Virtual Fly Brain. Read `README.md`, t
 - Stage goes on Samples; on a Cluster only if determined from its own expression.
 - Narrow a generic type by the dissected tissue only where the tissue makes the
   tissue-specific FBbt term exact; hold clusters that could only be typed as *cell* or
-  *neuron*.
+  *neuron* (CI: `scripts/check_generic_types.py`; published exceptions in
+  `checks/generic_type_exceptions.json`).
 - Samples from a defined line link its FlyBase strain (`strain`, FBsn) wherever one
   exists, plus the FlyBase stock (`stock`) where the paper names one (strain alone if
   none is named or FlyBase dropped it; `scripts/flybase_stock_strains.py`); samples from
@@ -36,7 +37,8 @@ clusters mapped to FBbt, for loading into Virtual Fly Brain. Read `README.md`, t
 
 - Environment: `uv` (`uv sync`, `uv run ...`). Run the CI checks locally before
   committing: `uv run pytest`, `uv run python scripts/validate_project_files.py`,
-  `uv run python scripts/check_mapping_tsv.py`, `uv run python scripts/check_entity_links.py`,
+  `uv run python scripts/check_mapping_tsv.py`, `uv run python scripts/check_generic_types.py`,
+  `uv run python scripts/check_entity_links.py`,
   `uv run python scripts/write_fbgn_list.py --check` (fails when new expression adds genes),
   `uv run python scripts/write_flybase_entity_list.py --check` (fails when samples link a
   new FlyBase strain/stock/genotype id).
