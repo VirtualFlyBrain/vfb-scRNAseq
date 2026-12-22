@@ -1,8 +1,8 @@
 {
   "project": "baker_2021",
   "created_at": "2026-10-19",
-  "updated_at": "2026-10-21",
-  "summary": "Baker et al. 2021, 10x scRNA-seq of adult brains of wild-type Canton S (B) flies after acute consumption of sucrose or sucrose with cocaine (GEO GSE152495); replaces the old FlyBase/SCEA load FBlc0005515 with fresh VFBseq ids. Sucrose (control) samples only: 4 Samples / 4 Assays (2 sexes x 2 replicates). One Clustering with the authors' 36 clusters (all 8 samples integrated, resolution 0.8) restricted to the 43,824 sucrose cells, from the authors' complete per-cell table in SCEA (E-GEOD-152495.cells.txt): 22 loaded (adult neurotransmitter-class and cell-type terms), 14 held. Summary expression as CPM from the sucrose libraries' GEO matrices (17,448 genes x 43,824 cells).",
+  "updated_at": "2026-12-22",
+  "summary": "Baker et al. 2021, 10x scRNA-seq of adult brains of wild-type Canton S (B) flies after acute consumption of sucrose or sucrose with cocaine (GEO GSE152495); replaces the old FlyBase/SCEA load FBlc0005515 with fresh VFBseq ids. Sucrose (control) samples only: 4 Samples / 4 Assays (2 sexes x 2 replicates; GEO's sex / treatment labels corrected 2026-12-22). One Clustering with the authors' 36 clusters (all 8 samples integrated, resolution 0.8) restricted to the 41,562 sucrose cells, from the authors' complete per-cell table in SCEA (E-GEOD-152495.cells.txt): 22 loaded (adult neurotransmitter-class and cell-type terms), 14 held. Summary expression as CPM from the sucrose libraries' GEO matrices (17,448 genes x 41,562 cells).",
   "decisions": [
     {
       "date": "2026-10-08",
@@ -53,6 +53,11 @@
       "date": "2026-10-21",
       "by": "curator",
       "decision": "All mapping.tsv rows reviewed by the curator (mapping.tsv `reviewed`)."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "curator",
+      "decision": "GEO's (and the authors' R code's) library labels are wrong: roX1 / roX2 show libraries 1-4 (GSM4616550-53) male and 5-8 female, against GEO's female 1-2 / 5-6. Allen et al. 2026 (realigned from the FASTQs) label them male sucrose 1-2, male cocaine 3-4, female sucrose 5-6, female cocaine 7-8, consistent with the sex; their labels are followed (config sample_build.title_corrections). The sucrose controls are now libraries 1-2 (male; the former Female_Sucrose_1/2 Samples, ids kept, relabelled Male_Sucrose_1/2) and 5-6 (female; new Samples). Libraries 3-4 (former Male_Sucrose_1/2, VFBseq_00003270/3272) are male cocaine and no longer loaded."
     }
   ],
   "checks": [
@@ -80,6 +85,16 @@
       "date": "2026-10-21",
       "check": "Marker spot checks in the expression output.",
       "result": "Gad1 0.98 central-brain GABAergic, VGlut1 1.0 glutamatergic, ple 0.81 / Vmat 0.94 dopaminergic, alrm / repo glia, ey Kenyon cells, ninaE 0.90 photoreceptors, Tk 1.0 tachykinin / neuropeptidergic."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "Library sex from roX1 (CR32777) / roX2 (CR32665) in each GEO matrix.",
+      "result": "Fraction of cells with roX1: libraries 1-4 0.98, 0.98, 0.98, 0.98; 5-8 0.03, 0.06, 0.03, 0.05 (roX2 0.77-0.82 vs <=0.01)."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "Allen 2026 per-sample barcodes against the GEO libraries and SCEA's per-cell ENA runs.",
+      "result": "Each Allen Baker sample matches one GEO library (>=86% of its barcodes): male_suc_rep1/2 = 1/2, male_coc_rep1/2 = 3/4, female_suc_rep1/2 = 5/6, female_coc_rep1/2 = 7/8; SCEA's runs SRR12016929-36 are libraries 1-8 in order. Activity-regulated genes (Hr38, sr, kay) do not separate the treatments."
     }
   ],
   "people": [
@@ -163,7 +178,7 @@
       "files": [
         {
           "path": "baker/geo/1_S1_L001/barcodes.tsv.gz",
-          "description": "Female Sucrose Rep 1: Cell Ranger barcodes.",
+          "description": "Male Sucrose Rep 1 (GEO title 'Female Sucrose Rep 1', corrected): Cell Ranger barcodes.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616550/suppl/GSM4616550_1_S1_L001_barcodes.tsv.gz",
           "sha256": "04c1e0875c4f53fb3de21e4b31d83eaba0fb8e8eb67599f0e2ca3cd955334256",
           "bytes": 46342,
@@ -171,7 +186,7 @@
         },
         {
           "path": "baker/geo/1_S1_L001/features.tsv.gz",
-          "description": "Female Sucrose Rep 1: Cell Ranger features.",
+          "description": "Male Sucrose Rep 1 (GEO title 'Female Sucrose Rep 1', corrected): Cell Ranger features.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616550/suppl/GSM4616550_1_S1_L001_features.tsv.gz",
           "sha256": "df4efb8c53f7c2cf10ec9e763ea39d4fe102202eff98ee56630361e25f47d5f3",
           "bytes": 124303,
@@ -179,7 +194,7 @@
         },
         {
           "path": "baker/geo/1_S1_L001/matrix.mtx.gz",
-          "description": "Female Sucrose Rep 1: Cell Ranger matrix.",
+          "description": "Male Sucrose Rep 1 (GEO title 'Female Sucrose Rep 1', corrected): Cell Ranger matrix.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616550/suppl/GSM4616550_1_S1_L001_matrix.mtx.gz",
           "sha256": "3121cb8b4bcef6bf41a75b49874fdd6383d2489e7f708568c82f941b160e238e",
           "bytes": 31609555,
@@ -187,7 +202,7 @@
         },
         {
           "path": "baker/geo/2_S2_L001/barcodes.tsv.gz",
-          "description": "Female Sucrose Rep 2: Cell Ranger barcodes.",
+          "description": "Male Sucrose Rep 2 (GEO title 'Female Sucrose Rep 2', corrected): Cell Ranger barcodes.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616551/suppl/GSM4616551_2_S2_L001_barcodes.tsv.gz",
           "sha256": "e18ee118296dc658a8cdf6f85b887f422a394410a63f74817d78413c2408223d",
           "bytes": 58851,
@@ -195,7 +210,7 @@
         },
         {
           "path": "baker/geo/2_S2_L001/features.tsv.gz",
-          "description": "Female Sucrose Rep 2: Cell Ranger features.",
+          "description": "Male Sucrose Rep 2 (GEO title 'Female Sucrose Rep 2', corrected): Cell Ranger features.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616551/suppl/GSM4616551_2_S2_L001_features.tsv.gz",
           "sha256": "9b4867da25982de7d808c5b8ee5bd7f90627a6f3729fc0e3817fe9239cb23daa",
           "bytes": 124303,
@@ -203,59 +218,59 @@
         },
         {
           "path": "baker/geo/2_S2_L001/matrix.mtx.gz",
-          "description": "Female Sucrose Rep 2: Cell Ranger matrix.",
+          "description": "Male Sucrose Rep 2 (GEO title 'Female Sucrose Rep 2', corrected): Cell Ranger matrix.",
           "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616551/suppl/GSM4616551_2_S2_L001_matrix.mtx.gz",
           "sha256": "43dbf4007993d916a52d8d480cf33b6a6964424fd1c079a7c257da5d956d25f3",
           "bytes": 42536167,
           "accessed_at": "2026-10-21"
         },
         {
-          "path": "baker/geo/3_S3_L001/barcodes.tsv.gz",
-          "description": "Male Sucrose Rep 1: Cell Ranger barcodes.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616552/suppl/GSM4616552_3_S3_L001_barcodes.tsv.gz",
-          "sha256": "b5fb575f9828b8d31f26e6ea4adb116ee2254a37a6576bf34ecd371a4abeac67",
-          "bytes": 65867,
-          "accessed_at": "2026-10-21"
+          "path": "baker/geo/5_S5_L001/barcodes.tsv.gz",
+          "description": "Female Sucrose Rep 1 (GEO title 'Female Cocaine Rep 1', corrected): Cell Ranger barcodes.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616554/suppl/GSM4616554_5_S5_L001_barcodes.tsv.gz",
+          "sha256": "31fd4f4634ea410a92925ac517ab514928966b20a6a62dd85f45df19b9c89223",
+          "bytes": 65193,
+          "accessed_at": "2026-12-22"
         },
         {
-          "path": "baker/geo/3_S3_L001/features.tsv.gz",
-          "description": "Male Sucrose Rep 1: Cell Ranger features.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616552/suppl/GSM4616552_3_S3_L001_features.tsv.gz",
-          "sha256": "f65ed3a4346e5e16daa51d911720521c9fb189ee3682ca1b8c5693425f735c2a",
+          "path": "baker/geo/5_S5_L001/features.tsv.gz",
+          "description": "Female Sucrose Rep 1 (GEO title 'Female Cocaine Rep 1', corrected): Cell Ranger features.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616554/suppl/GSM4616554_5_S5_L001_features.tsv.gz",
+          "sha256": "5fb972da17ea3a8f3d7094114824be4aef5dfafb79980aed6cd686f71fca34e3",
           "bytes": 124303,
-          "accessed_at": "2026-10-21"
+          "accessed_at": "2026-12-22"
         },
         {
-          "path": "baker/geo/3_S3_L001/matrix.mtx.gz",
-          "description": "Male Sucrose Rep 1: Cell Ranger matrix.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616552/suppl/GSM4616552_3_S3_L001_matrix.mtx.gz",
-          "sha256": "0309cfb195dfb17b4ac69dbf9bd01cb3c65b26b9c46f055b6df1cb4be947dd1b",
-          "bytes": 45656534,
-          "accessed_at": "2026-10-21"
+          "path": "baker/geo/5_S5_L001/matrix.mtx.gz",
+          "description": "Female Sucrose Rep 1 (GEO title 'Female Cocaine Rep 1', corrected): Cell Ranger matrix.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616554/suppl/GSM4616554_5_S5_L001_matrix.mtx.gz",
+          "sha256": "7ba7723fc58d6431cbccbe294ced0d959e440fb9b5a82aad06795ca89a46e1cd",
+          "bytes": 43086217,
+          "accessed_at": "2026-12-22"
         },
         {
-          "path": "baker/geo/4_S4_L001/barcodes.tsv.gz",
-          "description": "Male Sucrose Rep 2: Cell Ranger barcodes.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616553/suppl/GSM4616553_4_S4_L001_barcodes.tsv.gz",
-          "sha256": "8da0584625667e587229da1b95620b5eb5a761d013a22c34f23d05b203fef64b",
-          "bytes": 55810,
-          "accessed_at": "2026-10-21"
+          "path": "baker/geo/6_S6_L001/barcodes.tsv.gz",
+          "description": "Female Sucrose Rep 2 (GEO title 'Female Cocaine Rep 2', corrected): Cell Ranger barcodes.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616555/suppl/GSM4616555_6_S6_L001_barcodes.tsv.gz",
+          "sha256": "1debb1b8bbbdac347e002e8baaec05308aef6de2b7ed276aec74704d9285389b",
+          "bytes": 47738,
+          "accessed_at": "2026-12-22"
         },
         {
-          "path": "baker/geo/4_S4_L001/features.tsv.gz",
-          "description": "Male Sucrose Rep 2: Cell Ranger features.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616553/suppl/GSM4616553_4_S4_L001_features.tsv.gz",
-          "sha256": "c5b10ac9e920bbfdce2f2581193b5ff0b7d9e0d81d2a08838eb6220b8b9e6c81",
+          "path": "baker/geo/6_S6_L001/features.tsv.gz",
+          "description": "Female Sucrose Rep 2 (GEO title 'Female Cocaine Rep 2', corrected): Cell Ranger features.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616555/suppl/GSM4616555_6_S6_L001_features.tsv.gz",
+          "sha256": "a5315ff16f3a55aae5e652b0ba55917eb6d0bad3f494dc8971c4c47883358a1a",
           "bytes": 124303,
-          "accessed_at": "2026-10-21"
+          "accessed_at": "2026-12-22"
         },
         {
-          "path": "baker/geo/4_S4_L001/matrix.mtx.gz",
-          "description": "Male Sucrose Rep 2: Cell Ranger matrix.",
-          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616553/suppl/GSM4616553_4_S4_L001_matrix.mtx.gz",
-          "sha256": "a4bcd40e16cfce4960a0df707f49ce69a8129208873e9707372afa0492a21e36",
-          "bytes": 40278631,
-          "accessed_at": "2026-10-21"
+          "path": "baker/geo/6_S6_L001/matrix.mtx.gz",
+          "description": "Female Sucrose Rep 2 (GEO title 'Female Cocaine Rep 2', corrected): Cell Ranger matrix.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4616nnn/GSM4616555/suppl/GSM4616555_6_S6_L001_matrix.mtx.gz",
+          "sha256": "aa26b410fbc322387ff4d9c434f6ab1f849df09758f5065c3f4d6f6fb3eb074b",
+          "bytes": 45044973,
+          "accessed_at": "2026-12-22"
         }
       ]
     },

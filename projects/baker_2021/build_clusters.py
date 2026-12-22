@@ -39,9 +39,12 @@ CACHE = PROJ.parents[1] / ".cache" / "baker"
 CELLS = CACHE / "scea_cells.txt"
 CELLS_URL = ("https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/sc_experiments/"
              "E-GEOD-152495/E-GEOD-152495.cells.txt")
-CONTROLS = {   # ENA run -> (Sample id, GEO sample directory): the sucrose (control) samples
-    "SRR12016929": ("Female_Sucrose_1", "1_S1_L001"), "SRR12016930": ("Female_Sucrose_2", "2_S2_L001"),
-    "SRR12016931": ("Male_Sucrose_1", "3_S3_L001"), "SRR12016932": ("Male_Sucrose_2", "4_S4_L001")}
+# ENA run -> (Sample id, GEO sample directory): the sucrose (control) samples, as corrected
+# (config `sample_build.title_corrections`, curator 2026-12-22: GEO's labels are wrong;
+# libraries 1-2 male sucrose, 5-6 female sucrose, after Allen et al. 2026 and roX1 / roX2)
+CONTROLS = {
+    "SRR12016929": ("Male_Sucrose_1", "1_S1_L001"), "SRR12016930": ("Male_Sucrose_2", "2_S2_L001"),
+    "SRR12016933": ("Female_Sucrose_1", "5_S5_L001"), "SRR12016934": ("Female_Sucrose_2", "6_S6_L001")}
 AUTHOR_CELLS, AUTHOR_CLUSTERS = 86223, 36
 HELD = "Undetermined"
 
