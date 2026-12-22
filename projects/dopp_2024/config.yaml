@@ -106,3 +106,23 @@ sample_build:
     "W ZT0-8": "awake at ZT8"
   clusterings:
     - { id: main, name: "Dopp 2024 adult central brain cell types (undisturbed sleep and wake)", all_samples: true }
+
+# Clusters come from build_clusters.py (cell_type_annotations.json, memberships)
+annotations: {}
+
+# Expression: GEO's per-run CellRanger matrices (raw UMI counts, gene symbols), the
+# clustered sleep / wake cells side by side (combine_matrices.py)
+expression:
+  matrix_file: dopp_2024/combined/matrix.mtx.gz
+  features_file: dopp_2024/combined/features.tsv.gz
+  barcodes_file: dopp_2024/combined/barcodes.tsv.gz
+  membership_file: dopp_2024/memberships.tsv.gz
+  features_keyed_by: symbol
+  normalisation: CPM
+  extent_cutoff: 0.2
+  hide_in_terminfo: "true"
+  gzip_tsv: true
+  gene_id_map: gene_id_map.tsv
+  # FBgn for a symbol from the source files of other projects (same-era references),
+  # else by symbol in Chado
+  gene_ids_from: [kurmangaliyev_2020, davie_2018, li_2022_fca_10x, lu_2023_afca, ozel_2021]
