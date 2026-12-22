@@ -181,6 +181,11 @@ release it may still be re-keyed, re-minted or dropped (docs/DESIGN.md, *Identif
   10x, the two sated libraries only. One Clustering of the authors' 184 cell types
   (integrated Seurat object on GEO), sated cells: 182 loaded, 2 held; expression from
   GEO's per-library CellRanger matrices.
+- `projects/dopp_2024/` — Dopp et al. 2024, adult central brain across the sleep-wake
+  cycle (PMID 38263460; [GSE221239](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221239)):
+  10x, DGRP lines pooled per run; undisturbed sleep and wake cells only, one Sample per
+  line x run. One Clustering of the authors' 25 annotated cell types (SCope loom): 25
+  loaded; expression from GEO's per-run CellRanger matrices.
 - `projects/konstantinides_2022/` — Konstantinides et al. 2022, larval optic lobe
   atlas (PMID 35388222; [GSE167266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167266)):
   wandering L3 optic lobes, one Clustering of the authors' 95 L3 clusters, typed from the
@@ -241,6 +246,7 @@ projects/cachero_2026/                   # pupal VNC hemilineages and glia (auth
 projects/ariss_2018/                     # larval eye disc (GEO DGE counts + authors' per-cell populations on ArrayExpress)
 projects/yeung_2022/                     # adult compound eye (authors' Seurat objects on Zenodo + GEO matrices)
 projects/park_2022/                      # adult central brain, sated (authors' Seurat object + matrices on GEO)
+projects/dopp_2024/                      # adult central brain, sleep / wake (authors' SCope loom + GEO matrices)
 metadata/                                # VFB-loadable metadata OWL, one per project
 expression/                              # VFB-loadable expression OWL (.owl.gz), one per project
 id_registry/                             # minted-id registry (JSON)

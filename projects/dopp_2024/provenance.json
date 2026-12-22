@@ -1,0 +1,372 @@
+{
+  "project": "dopp_2024",
+  "created_at": "2026-12-22",
+  "updated_at": "2026-12-22",
+  "summary": "Dopp et al. 2024 (Nat Neurosci), 10x scRNA-seq of adult central brains (male, DGRP lines pooled per run, demultiplexed by SNPs) across the sleep-wake cycle, from GEO GSE221239 and the authors' SCope loom. Only the undisturbed sleep and wake cells are loaded: 15 Samples / Assays (one per DGRP line x run, each its line's share of the run's pooled 10x library). One Clustering of the authors' 25 annotated cell types (Supplementary Table 2): 25 Clusters loaded, none held. Summary expression as CPM from the GEO counts (16,671 genes x 8,633 cells; 72,792 cluster x gene rows with extent > 0.2; total/filtered gene counts 12439 / 6196).",
+  "decisions": [
+    {
+      "date": "2026-10-08",
+      "by": "curator",
+      "decision": "Map to cell-level FBbt terms only (a tissue or organ author term maps to its cell-level equivalent, else the type is held)."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Clusters with no FBbt term are held: listed in mapping.tsv with a hold_reason but not loaded (no VFBseq id, entity or expression rows). Their cells still count towards the Dataset's gene counts."
+    },
+    {
+      "date": "2026-10-14",
+      "by": "curator",
+      "decision": "Summary expression is computed as CPM for every dataset."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "curator",
+      "decision": "Curated for Allen 2026 (#41), which reuses these Samples. Undisturbed sleep (S) and wake (W) are the controls; sleep-deprived, recovery-sleep and drug-induced-sleep cells are not loaded."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "curator",
+      "decision": "One Sample per DGRP line x run (15 S / W combinations), each with one Assay, its share of the run's pooled 10x library (GSM as an xref), as Calderon 2022's pooled wells. Strain (FBsn) and stock linked per line (DGRP-646: strain only, no FlyBase stock)."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "curator",
+      "decision": "Mapping reviewed: all 25 rows (PB to adult central complex neuron and dFB to adult dorsal fan-shaped body tangential neuron, both medium confidence; the optic-lobe types T4/T5, Tm1/TmY8, Mi1 and T1 mapped as author types, Sample tissue kept as the dissected central brain)."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "pipeline",
+      "decision": "Samples and clusters from the authors' SCope loom (per-cell run, DGRP line, condition and nine clusterings): build_samples.py, build_clusters.py. Supplementary Table 2's resolutions 2 / 3 / 4 / 8 are the loom's clusterings 5 / 6 / 7 / 8 (the 25 annotated clusters then hold 22,993 cells against the paper's 22,988; the next-best assignment is 248 off). One Cluster per annotated type, counting S / W cells only."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "pipeline",
+      "decision": "Expression from GEO's per-run CellRanger matrices (raw UMI counts, gene symbols), not the loom (9,995 genes only): the clustered S / W cells side by side (combine_matrices.py). Symbols mapped to current FlyBase genes via other projects' same-era ids, else by symbol in Chado; 4 HTO features dropped. CPM over each cell's own counts; level the mean CPM over expressing cells, extent the fraction expressing, rows kept with extent > 0.2."
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-22",
+      "check": "GEO matrices against the loom.",
+      "result": "Runs 1-4 and 5-7 list the same 16,764 genes (runs 5-7 add 4 HTO features); every clustered S / W cell is in its run's GEO barcodes, and each cell's counts over the loom's 9,995 genes equal the loom's nUMI (8,633 / 8,633)."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "check_merged_genes.py.",
+      "result": "No FlyBase-merged pair with identical input values; summed."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "verify_mappings.py: every FBbt term in the mappings looked up in OLS.",
+      "result": "21 terms current, not obsolete, labels match."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "Marker spot checks in the expression output (extent > 0.2).",
+      "result": "ple / DAT in PAM and nonPAM; SerT and Trhn in 5-HT; Tdc2 in Oct and Tyr; Gat / alrm in ALG; ey / toy in the Kenyon cell clusters; tim / vri / Clk top in clock; Gad1 and Dh31 in ring neurons; VGlut1 in clock, Oct and dFB; acj6 in T4/T5 and adPN; Pdf in no cluster (as Park 2022)."
+    },
+    {
+      "date": "2026-12-22",
+      "check": "check_sources_online.py --project dopp_2024.",
+      "result": "Source matches PubMed, FlyBase and GEO."
+    }
+  ],
+  "people": [
+    {
+      "id": "ORCID:0000-0002-1373-1705",
+      "label": "Clare Pilgrim",
+      "role": "curator",
+      "username": "Clare72"
+    }
+  ],
+  "pipeline": {
+    "id": "vfb-scrnaseq",
+    "url": "https://github.com/VirtualFlyBrain/vfb-scRNAseq",
+    "version": "0.0.0",
+    "commit": "fa319bd",
+    "uncommitted_changes": true
+  },
+  "ontologies": [
+    {
+      "id": "FBbt",
+      "label": "Drosophila gross anatomy ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbbt/releases/2026-11-26/fbbt.owl",
+      "accessed_via": "OLS4 API (verify_mappings.py); local fbbt.obo in .cache",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbt",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "FBdv",
+      "label": "Drosophila developmental ontology",
+      "version": "2026-11-26",
+      "version_iri": "http://purl.obolibrary.org/obo/fbdv/releases/2026-11-26/fbdv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv",
+      "accessed_at": "2026-12-22"
+    },
+    {
+      "id": "FBcv",
+      "label": "FlyBase controlled vocabulary",
+      "version": "2026-11-27",
+      "version_iri": "http://purl.obolibrary.org/obo/fbcv/releases/2026-11-27/fbcv.owl",
+      "accessed_via": "OLS4 API",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbcv",
+      "accessed_at": "2026-12-22"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "10.1038/s41593-023-01549-4",
+      "type": "publication",
+      "label": "Single-cell transcriptomics reveals that glial cells integrate homeostatic and circadian processes to drive sleep-wake cycles",
+      "xrefs": [
+        "PMID:38263460",
+        "PMCID:PMC10849968",
+        "FlyBase:FBrf0258763"
+      ],
+      "description": "Dopp et al. 2024, Nat Neurosci. Full text read for the samples, demultiplexing and cell types; Supplementary Tables 1 (runs, lines, conditions) and 2 (annotated clusters, resolutions, markers).",
+      "url": "https://doi.org/10.1038/s41593-023-01549-4",
+      "accessed_at": "2026-12-22",
+      "files": [
+        {
+          "path": "dopp_2024/MOESM3.xlsx",
+          "description": "Supplementary Tables (41593_2023_1549_MOESM3_ESM.xlsx); Table 2 transcribed into build_clusters.py.",
+          "sha256": "449717afabb07e9b70f4662aa5f61fd43db90b8b277a746e2b81f7fe00b7a6d2"
+        }
+      ]
+    },
+    {
+      "id": "GSE221239",
+      "type": "dataset",
+      "label": "Single-cell transcriptomics reveals that glial cells integrate homeostatic and circadian processes to drive sleep-wake cycles",
+      "xrefs": [
+        "BioProject:PRJNA913579"
+      ],
+      "description": "GEO series: seven pooled 10x runs and a per-line metadata table. The per-run matrices are the expression input.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221239",
+      "accessed_at": "2026-12-22",
+      "files": [
+        {
+          "path": "dopp_2024/geo/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 1).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856710/suppl/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_matrix.mtx.gz",
+          "sha256": "edfe7420dc4247ac24f41edf7b340ddf8ac2243c7eebfbf3f5efcfd043d298b2"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 1).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856710/suppl/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_features.tsv.gz",
+          "sha256": "eae6989425b51f14c9c5f80a78f3f62527195e09dbae3bcc8e7a39b729b5672c"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 1).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856710/suppl/GSM6856710_DGRP_Mix_Sleep_Wakefulness_Run1_barcodes.tsv.gz",
+          "sha256": "2cecce5ba3a3d93fcf46911c65c1092ba10b19b72bf43af17cac444219b2bef5"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 2).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856711/suppl/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_matrix.mtx.gz",
+          "sha256": "7a05869460de4560954bbc77c037c7c26811974dc3c06d19886756a8ecd1b3ac"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 2).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856711/suppl/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_features.tsv.gz",
+          "sha256": "bef4f85adc322d4862e47db09f06d53f8c7721234335f0dba0fce31e6675b204"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 2).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856711/suppl/GSM6856711_DGRP_Mix_Sleep_Wakefulness_Run2_barcodes.tsv.gz",
+          "sha256": "8419a01fce10b29cf622cae10b3a7b5915d186523de47c307d9f39bad1dd9501"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 3).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856712/suppl/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_matrix.mtx.gz",
+          "sha256": "c0f6e33701c59150b7d2c734a7b82c2fcfabfd86a011f8566dd8562c465b62ec"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 3).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856712/suppl/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_features.tsv.gz",
+          "sha256": "c2da9b82090291cabfeae7731fc88474984358be361885d911bddbed3a021ab3"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 3).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856712/suppl/GSM6856712_DGRP_Mix_Sleep_Wakefulness_Run3_barcodes.tsv.gz",
+          "sha256": "3e5d7efb33feec5c557adb41fb93783ec464c00dbce759d5ef68b2c7af045a54"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 4).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856713/suppl/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_matrix.mtx.gz",
+          "sha256": "88a1810cf6146151a821ef14fc75dbc7ef67214b7bb42de201a163101034aaee"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 4).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856713/suppl/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_features.tsv.gz",
+          "sha256": "5655c8d58cba90f199c238d71f9f3feca287496b41f729216f4dc55b5c5dbf5e"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 4).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856713/suppl/GSM6856713_DGRP_Mix_Sleep_Wakefulness_Run4_barcodes.tsv.gz",
+          "sha256": "e346e7f836d6c17f5b4e5512e96f1560b08f2ab79f62fdbabd24b04c6d59fbde"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 5).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856714/suppl/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_matrix.mtx.gz",
+          "sha256": "799d7c216db66a55f76369e6d9a76dd17a439dbc076fc18504324011de486a56"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 5).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856714/suppl/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_features.tsv.gz",
+          "sha256": "ec559eb1a1d219a2dcea8e3a115893e292b454b208244568d1c0a163f5fcde92"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 5).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856714/suppl/GSM6856714_DGRP_Mix_Sleep_Wakefulness_Run5_barcodes.tsv.gz",
+          "sha256": "9fe50fa269b44e20416e672375ece0a8be62144343042e92d06d1bfb9835ce86"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 6).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856715/suppl/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_matrix.mtx.gz",
+          "sha256": "d2e4e8524ddc14c269a92483a275a5aa168dd32c97e8fb2231547fae44961cab"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 6).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856715/suppl/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_features.tsv.gz",
+          "sha256": "34ca1fa8b6ba7c1fed2766ff73e5209db696a12bccccb46e5742b788f4664eac"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 6).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856715/suppl/GSM6856715_DGRP_Mix_Sleep_Wakefulness_Run6_barcodes.tsv.gz",
+          "sha256": "9a1c2fcac6594c95e016e49311d5e616d7a9a3b8fe2772e77830fb127cee17ba"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_matrix.mtx.gz",
+          "description": "CellRanger v3.1 matrix (run 7).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856716/suppl/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_matrix.mtx.gz",
+          "sha256": "ce8c1bd5ef39c9795bd12bc9b3a0c68ae3b43b930a15783e2b68123f08044f0e"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_features.tsv.gz",
+          "description": "CellRanger v3.1 features (run 7).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856716/suppl/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_features.tsv.gz",
+          "sha256": "30716291b9872efd64bf23ee96b1439d0baecdbcd173fc3679aa8d6ee80a05db"
+        },
+        {
+          "path": "dopp_2024/geo/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_barcodes.tsv.gz",
+          "description": "CellRanger v3.1 barcodes (run 7).",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6856nnn/GSM6856716/suppl/GSM6856716_DGRP_Mix_Sleep_Wakefulness_Run7_barcodes.tsv.gz",
+          "sha256": "e01e637999b5d66c5f68f9273a6b04887b76084351af85dea18e71b57fea8089"
+        },
+        {
+          "path": "dopp_2024/GSE221239_All_Runs_PerLine_Metadata.csv.gz",
+          "description": "Per-run, per-line table (line, condition, age, brains); cross-checked against the loom.",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221239/suppl/GSE221239_All_Runs_PerLine_Metadata.csv.gz",
+          "sha256": "86761dbf257c0a1156c907e1c5798a655c11cff4b543e676a1f5cd2226ec18bb"
+        },
+        {
+          "path": "dopp_2024/memberships.tsv.gz",
+          "description": "Cell -> cluster (build_clusters.py); expression membership file.",
+          "sha256": "fd0c533e6c399e314cf3bc7bdd42f22f2829797ff09c61cd27de38a93b573883"
+        },
+        {
+          "path": "dopp_2024/combined/matrix.mtx.gz",
+          "description": "The clustered sleep / wake cells of the seven runs side by side (combine_matrices.py); expression input.",
+          "sha256": "916e87d974d28cab6a7a7988903517fc6da1811691532babc0bd93006b855754"
+        },
+        {
+          "path": "dopp_2024/combined/features.tsv.gz",
+          "description": "Gene symbols of the combined matrix (HTO features dropped).",
+          "sha256": "7a2352c929cf6231dd2e5cfb7a66eb57ca4266d19bd05580e61306b9d5a02605"
+        },
+        {
+          "path": "dopp_2024/combined/barcodes.tsv.gz",
+          "description": "Cells of the combined matrix (run<n>_DGRP-<line>_<barcode>).",
+          "sha256": "cd8307c5ad45708a92b342f2054f9e4e8f1d3b2d5f82fdd385fb1b73f8723a3a"
+        }
+      ]
+    },
+    {
+      "id": "scope:Fly_Brain_Sleep/Fly_Sleep.loom",
+      "type": "dataset",
+      "label": "Dopp 2024 SCope loom (Fly_Sleep.loom)",
+      "description": "The authors' SCope loom (106,762 cells): per-cell run, DGRP line, condition and nine clusterings; downloaded by the curator. Sample and cluster source.",
+      "url": "https://scope.aertslab.org/#/Fly_Brain_Sleep/Fly_Brain_Sleep%2FFly_Sleep.loom/gene",
+      "accessed_at": "2026-12-22",
+      "files": [
+        {
+          "path": "dopp_2024/scope/Fly_Sleep.loom",
+          "description": "SCope loom.",
+          "sha256": "bfc18ec276f49e1914275821cc5c40ec2af72191773b3bccf66c9194b0fdf287"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "id": "claude-code",
+      "type": "tool",
+      "label": "Claude Code",
+      "version": "2.1.355",
+      "description": "Agentic CLI that ran the session (orchestrator), stages 1-5."
+    },
+    {
+      "id": "ols4",
+      "type": "service",
+      "label": "OLS4 (Ontology Lookup Service)",
+      "url": "https://www.ebi.ac.uk/ols4",
+      "accessed_at": "2026-12-22",
+      "description": "FBbt / FBdv / FBcv term verification."
+    },
+    {
+      "id": "flybase-chado",
+      "type": "service",
+      "label": "FlyBase Chado",
+      "version": "FB2026_04, released December 17, 2026 (data last modified 2026-08-29)",
+      "url": "https://chado.flybase.org",
+      "accessed_at": "2026-12-22",
+      "description": "Gene symbols mapped to current FlyBase genes (update_gene_ids.py)."
+    },
+    {
+      "id": "ncbi-geo",
+      "type": "service",
+      "label": "NCBI GEO",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "accessed_at": "2026-12-22",
+      "description": "Series and per-run CellRanger matrices downloaded."
+    },
+    {
+      "id": "pmc-efetch",
+      "type": "service",
+      "label": "NCBI PMC (E-utilities efetch)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+      "accessed_at": "2026-12-22",
+      "description": "Paper full text (JATS XML)."
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "role": "orchestrator",
+      "label": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "description": "Main Claude Code session: scoping (paper, GEO, SCope loom), sample and cluster builds, FBbt mappings, combine_matrices.py, checks, expression and builds."
+    }
+  ]
+}

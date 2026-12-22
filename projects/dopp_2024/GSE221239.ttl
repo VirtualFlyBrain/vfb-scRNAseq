@@ -1,0 +1,619 @@
+@prefix BAO: <http://www.bioassayontology.org/bao#BAO_> .
+@prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix FBbt: <http://purl.obolibrary.org/obo/FBbt_> .
+@prefix FBcv: <http://purl.obolibrary.org/obo/FBcv_> .
+@prefix FBdv: <http://purl.obolibrary.org/obo/FBdv_> .
+@prefix FlyBase: <http://flybase.org/reports/> .
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix RO: <http://purl.obolibrary.org/obo/RO_> .
+@prefix VFBseq: <http://virtualflybrain.org/reports/VFBseq_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix neo_custom: <http://n2o.neo/custom/> .
+@prefix neo_property: <http://n2o.neo/property/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vfb: <http://virtualflybrain.org/reports/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+VFBseq:00004877 a FBcv:0009003 ;
+    rdfs:label "cortex glia cluster CXG (resolution 2, cluster 76) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 129 ;
+    neo_custom:filtered_gene_count 1995 ;
+    neo_custom:total_gene_count 7977 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049489 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004878 a FBcv:0009003 ;
+    rdfs:label "astrocyte-like glia cluster ALG (resolution 8, cluster 19) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 386 ;
+    neo_custom:filtered_gene_count 1243 ;
+    neo_custom:total_gene_count 8247 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00047885 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004879 a FBcv:0009003 ;
+    rdfs:label "astrocyte-like glia cluster ALG_0 (resolution 8, cluster 133) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 149 ;
+    neo_custom:filtered_gene_count 463 ;
+    neo_custom:total_gene_count 6226 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00047885 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004880 a FBcv:0009003 ;
+    rdfs:label "perineurial glia cluster PG (resolution 4, cluster 81) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 193 ;
+    neo_custom:filtered_gene_count 3105 ;
+    neo_custom:total_gene_count 8621 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00100506 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004881 a FBcv:0009003 ;
+    rdfs:label "ensheathing glia cluster EG_1 (resolution 4, cluster 28) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 397 ;
+    neo_custom:filtered_gene_count 1798 ;
+    neo_custom:total_gene_count 8660 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004882 a FBcv:0009003 ;
+    rdfs:label "ensheathing glia cluster EG_2 (resolution 8, cluster 64) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 240 ;
+    neo_custom:filtered_gene_count 1513 ;
+    neo_custom:total_gene_count 8120 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004883 a FBcv:0009003 ;
+    rdfs:label "ensheathing glia cluster EG_0 (resolution 2, cluster 18) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 835 ;
+    neo_custom:filtered_gene_count 500 ;
+    neo_custom:total_gene_count 8033 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00047886 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004884 a FBcv:0009003 ;
+    rdfs:label "alpha/beta Kenyon Cells cluster ab (resolution 2, cluster 4) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 1572 ;
+    neo_custom:filtered_gene_count 2424 ;
+    neo_custom:total_gene_count 9867 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00100248 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004885 a FBcv:0009003 ;
+    rdfs:label "alpha'/beta' Kenyon Cells cluster abp (resolution 2, cluster 19) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 577 ;
+    neo_custom:filtered_gene_count 3114 ;
+    neo_custom:total_gene_count 9117 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049834 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004886 a FBcv:0009003 ;
+    rdfs:label "gamma Kenyon Cells cluster y (resolution 3, cluster 0) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 1592 ;
+    neo_custom:filtered_gene_count 2859 ;
+    neo_custom:total_gene_count 9962 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049828 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004887 a FBcv:0009003 ;
+    rdfs:label "nonPAM dopaminergic neurons cluster nonPAM (resolution 8, cluster 136) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 95 ;
+    neo_custom:filtered_gene_count 4677 ;
+    neo_custom:total_gene_count 8124 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00058206 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004888 a FBcv:0009003 ;
+    rdfs:label "PAM dopaminergic neurons cluster PAM (resolution 8, cluster 37) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 331 ;
+    neo_custom:filtered_gene_count 2556 ;
+    neo_custom:total_gene_count 8394 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00100214 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004889 a FBcv:0009003 ;
+    rdfs:label "clock neurons cluster clock (resolution 8, cluster 84) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 169 ;
+    neo_custom:filtered_gene_count 3776 ;
+    neo_custom:total_gene_count 8438 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00100163 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004890 a FBcv:0009003 ;
+    rdfs:label "tyraminergic neurons cluster Tyr (resolution 3, cluster 105) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 75 ;
+    neo_custom:filtered_gene_count 3572 ;
+    neo_custom:total_gene_count 7567 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00058204 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004891 a FBcv:0009003 ;
+    rdfs:label "octopaminergic neurons cluster Oct (resolution 3, cluster 103) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 68 ;
+    neo_custom:filtered_gene_count 5218 ;
+    neo_custom:total_gene_count 8117 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00058203 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004892 a FBcv:0009003 ;
+    rdfs:label "serotonergic neurons cluster 5-HT (resolution 8, cluster 151) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 78 ;
+    neo_custom:filtered_gene_count 4933 ;
+    neo_custom:total_gene_count 8138 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049526 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004893 a FBcv:0009003 ;
+    rdfs:label "ellipsoid body ring neurons cluster ring_2 (resolution 8, cluster 95) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 120 ;
+    neo_custom:filtered_gene_count 3431 ;
+    neo_custom:total_gene_count 7995 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003649 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004894 a FBcv:0009003 ;
+    rdfs:label "ellipsoid body ring neurons cluster ring_1 (resolution 8, cluster 100) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 116 ;
+    neo_custom:filtered_gene_count 3612 ;
+    neo_custom:total_gene_count 8026 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003649 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004895 a FBcv:0009003 ;
+    rdfs:label "anterodorsal projection neurons cluster adPN (resolution 3, cluster 31) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 388 ;
+    neo_custom:filtered_gene_count 4687 ;
+    neo_custom:total_gene_count 9792 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00007438 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004896 a FBcv:0009003 ;
+    rdfs:label "protocerebral bridge cluster PB (resolution 2, cluster 43) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 367 ;
+    neo_custom:filtered_gene_count 2510 ;
+    neo_custom:total_gene_count 8594 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049819 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004897 a FBcv:0009003 ;
+    rdfs:label "T4/T5 cluster T4/T5 (resolution 2, cluster 38) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 416 ;
+    neo_custom:filtered_gene_count 1959 ;
+    neo_custom:total_gene_count 8442 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003726 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004898 a FBcv:0009003 ;
+    rdfs:label "Tm1/TmY8 cluster Tm1/TmY8 (resolution 3, cluster 101) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 76 ;
+    neo_custom:filtered_gene_count 2287 ;
+    neo_custom:total_gene_count 7161 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003788 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004899 a FBcv:0009003 ;
+    rdfs:label "Mi1 cluster Mi1 (resolution 3, cluster 91) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 112 ;
+    neo_custom:filtered_gene_count 2673 ;
+    neo_custom:total_gene_count 7616 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003776 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004900 a FBcv:0009003 ;
+    rdfs:label "T1 cluster T1 (resolution 8, cluster 135) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 121 ;
+    neo_custom:filtered_gene_count 3661 ;
+    neo_custom:total_gene_count 8024 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00003727 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004901 a FBcv:0009003 ;
+    rdfs:label "dorsal fan-shaped body cluster dFB (resolution 8, cluster 198) (Dopp 2024 adult central brain cell types (undisturbed sleep and wake)) (Dopp 2024)" ;
+    neo_custom:cell_count 33 ;
+    neo_custom:filtered_gene_count 4226 ;
+    neo_custom:total_gene_count 7210 ;
+    neo_property:nodeLabel "Cluster" ;
+    BFO:0000050 VFBseq:00004876 ;
+    RO:0002473 FBbt:00049537 ;
+    dcterms:source VFBseq:00004845 .
+
+FlyBase:FBrf0258763 a FBcv:0000212 ;
+    neo_property:nodeLabel "pub" .
+
+VFBseq:00004847 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6-9 days, male, DGRP-441, asleep at ZT20, run 1, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004846 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856710",
+        "SAMN32370395",
+        "SRX18827296" .
+
+VFBseq:00004849 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6-9 days, male, DGRP-88, awake at ZT8, run 1, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004848 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856710",
+        "SAMN32370395",
+        "SRX18827296" .
+
+VFBseq:00004851 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-303, asleep at ZT20, run 2, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004850 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856711",
+        "SAMN32370394",
+        "SRX18827297" .
+
+VFBseq:00004853 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6 days, male, DGRP-313, asleep at ZT20, run 2, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004852 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856711",
+        "SAMN32370394",
+        "SRX18827297" .
+
+VFBseq:00004855 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, asleep at ZT20, run 3, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004854 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856712",
+        "SAMN32370393",
+        "SRX18827298" .
+
+VFBseq:00004857 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-908, asleep at ZT20, run 3, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004856 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856712",
+        "SAMN32370393",
+        "SRX18827298" .
+
+VFBseq:00004859 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-379, asleep at ZT14, run 4, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004858 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856713",
+        "SAMN32370392",
+        "SRX18827299" .
+
+VFBseq:00004861 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6 days, male, DGRP-646, asleep at ZT14, run 4, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004860 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856713",
+        "SAMN32370392",
+        "SRX18827299" .
+
+VFBseq:00004863 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-88, asleep at ZT20, run 5, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004862 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856714",
+        "SAMN32370391",
+        "SRX18827300" .
+
+VFBseq:00004865 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-287, asleep at ZT20, run 5, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004864 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856714",
+        "SAMN32370391",
+        "SRX18827300" .
+
+VFBseq:00004867 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, asleep at ZT20, run 5, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004866 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856714",
+        "SAMN32370391",
+        "SRX18827300" .
+
+VFBseq:00004869 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-287, awake at ZT8, run 6, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004868 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856715",
+        "SAMN32370390",
+        "SRX18827301" .
+
+VFBseq:00004871 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 5-7 days, male, DGRP-441, awake at ZT8, run 6, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004870 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856715",
+        "SAMN32370390",
+        "SRX18827301" .
+
+VFBseq:00004873 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-303, awake at ZT8, run 7, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004872 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856716",
+        "SAMN32370389",
+        "SRX18827302" .
+
+VFBseq:00004875 a FBcv:0003025 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, awake at ZT8, run 7, its cells in the run's pooled 10x library (Dopp 2024)" ;
+    neo_property:nodeLabel "Assay" ;
+    RO:0002233 VFBseq:00004874 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0000212 FBcv:0009008 ;
+    oboInOwl:hasDbXref "GSM6856716",
+        "SAMN32370389",
+        "SRX18827302" .
+
+VFBseq:00004846 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6-9 days, male, DGRP-441, asleep at ZT20, run 1 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004847 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000117,
+        FlyBase:FBst0028198 .
+
+VFBseq:00004848 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6-9 days, male, DGRP-88, awake at ZT8, run 1 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004849 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000023,
+        FlyBase:FBst0028135 .
+
+VFBseq:00004850 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-303, asleep at ZT20, run 2 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004851 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000057,
+        FlyBase:FBst0025176 .
+
+VFBseq:00004852 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6 days, male, DGRP-313, asleep at ZT20, run 2 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004853 ;
+    RO:0002490 FBdv:00007081 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000063,
+        FlyBase:FBst0025180 .
+
+VFBseq:00004854 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, asleep at ZT20, run 3 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004855 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000096,
+        FlyBase:FBst0025189 .
+
+VFBseq:00004856 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-908, asleep at ZT20, run 3 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004857 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000203,
+        FlyBase:FBst0028263 .
+
+VFBseq:00004858 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-379, asleep at ZT14, run 4 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004859 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000096,
+        FlyBase:FBst0025189 .
+
+VFBseq:00004860 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6 days, male, DGRP-646, asleep at ZT14, run 4 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004861 ;
+    RO:0002490 FBdv:00007081 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000143 .
+
+VFBseq:00004862 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-88, asleep at ZT20, run 5 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004863 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000023,
+        FlyBase:FBst0028135 .
+
+VFBseq:00004864 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-287, asleep at ZT20, run 5 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004865 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000055,
+        FlyBase:FBst0028165 .
+
+VFBseq:00004866 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, asleep at ZT20, run 5 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004867 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000096,
+        FlyBase:FBst0025189 .
+
+VFBseq:00004868 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-287, awake at ZT8, run 6 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004869 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000055,
+        FlyBase:FBst0028165 .
+
+VFBseq:00004870 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 5-7 days, male, DGRP-441, awake at ZT8, run 6 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004871 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000117,
+        FlyBase:FBst0028198 .
+
+VFBseq:00004872 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 6-7 days, male, DGRP-303, awake at ZT8, run 7 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004873 ;
+    RO:0002490 FBdv:00007026 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000057,
+        FlyBase:FBst0025176 .
+
+VFBseq:00004874 a FBcv:0003024 ;
+    rdfs:label "adult central brain, 7 days, male, DGRP-379, awake at ZT8, run 7 (Dopp 2024)" ;
+    neo_property:nodeLabel "Sample" ;
+    BFO:0000050 FBbt:00007004 ;
+    RO:0002131 FBbt:00047887 ;
+    RO:0002352 VFBseq:00004875 ;
+    RO:0002490 FBdv:00007082 ;
+    dcterms:source VFBseq:00004845 ;
+    BAO:0095000 FlyBase:FBsn0000096,
+        FlyBase:FBst0025189 .
+
+VFBseq:00004876 a FBcv:0009002 ;
+    rdfs:label "Dopp 2024 adult central brain cell types (undisturbed sleep and wake)" ;
+    neo_property:nodeLabel "Clustering" ;
+    BFO:0000051 VFBseq:00004846,
+        VFBseq:00004848,
+        VFBseq:00004850,
+        VFBseq:00004852,
+        VFBseq:00004854,
+        VFBseq:00004856,
+        VFBseq:00004858,
+        VFBseq:00004860,
+        VFBseq:00004862,
+        VFBseq:00004864,
+        VFBseq:00004866,
+        VFBseq:00004868,
+        VFBseq:00004870,
+        VFBseq:00004872,
+        VFBseq:00004874 ;
+    dcterms:source VFBseq:00004845 .
+
+VFBseq:00004845 a FBcv:0003023 ;
+    rdfs:label "scRNAseq data from Dopp (2024)" ;
+    neo_custom:accession "GSE221239" ;
+    neo_custom:filtered_gene_count 6196 ;
+    neo_custom:total_gene_count 12439 ;
+    neo_property:nodeLabel "DataSet",
+        "hasScRNAseq",
+        "scRNAseq_DataSet" ;
+    IAO:0000115 "Single-cell transcriptomics reveals that glial cells integrate homeostatic and circadian processes to drive sleep-wake cycles" ;
+    OBI:0000312 FBcv:0009000 ;
+    dcterms:licence vfb:VFBlicense_CC_BY_4_0 ;
+    dcterms:references FlyBase:FBrf0258763 ;
+    oboInOwl:hasDbXref vfb:GEO .
+
