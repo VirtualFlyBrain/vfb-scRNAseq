@@ -1,0 +1,108 @@
+# Dopp et al. 2024 (Nat Neurosci 27:359; FBrf0258763): 10x scRNA-seq of dissected central
+# brains of 4-9-day-old male flies across the sleep-wake cycle (GEO GSE221239, 7 runs).
+# Each run pools brains of 4-9 DGRP lines, one line per behavioural condition (Supplementary
+# Table 1); cells were assigned to their line by demuxlet on the lines' SNPs. The per-cell
+# line and condition are in the authors' SCope loom (Fly_Brain_Sleep/Fly_Sleep.loom,
+# downloaded from scope.aertslab.org by the curator, 2026-12-22): GEO has only the
+# per-line table. Not in the old FlyBase/SCEA load.
+#
+# Curator decisions 2026-12-22 (with Allen 2026, which reuses these Samples):
+#   - undisturbed sleep (S) and wake (W) are the controls; sleep-deprived (SD), recovery
+#     sleep (RS) and drug-induced sleep (GBX-S, YC-S) cells are left out, as Park 2025's
+#     disease-model nuclei were;
+#   - one Sample per DGRP line x run (the flies of one line in one condition), so only the
+#     15 S/W line x run combinations are Samples; each has one Assay, its share of the
+#     run's pooled 10x library (the GSM, as a dbxref), as Calderon 2022's pooled wells;
+#   - every author cell type loaded (Supplementary Table 2), counting the S/W cells only.
+project: dopp_2024
+
+source:
+  doi: 10.1038/s41593-023-01549-4
+  pmid: "38263460"
+  pmcid: PMC10849968
+  fbrf: FBrf0258763
+  title: "Single-cell transcriptomics reveals that glial cells integrate homeostatic and circadian processes to drive sleep-wake cycles"
+  journal: Nature Neuroscience
+  year: 2024
+  first_author: Dopp
+
+organism: Drosophila melanogaster
+
+dataset:
+  site: GEO
+  accession: GSE221239
+  bioproject: PRJNA913579
+  platform: [GPL21306, GPL25244]  # Illumina HiSeq 4000, NovaSeq 6000
+  licence: CC-BY-4.0               # paper CC BY 4.0 (PMC)
+  assay_type: FBcv:0009000         # single-cell RNA-seq
+
+# Samples (projects/dopp_2024/build_samples.py): one per S/W row of Supplementary Table 1
+# (DGRP line x run). GEO titles DGRP_Mix_Sleep_Wakefulness_Run<n> give the run's GSM.
+sample_build:
+  assay_method: { fbcv_id: FBcv:0009008, label: 10x sequencing }
+  assay_label: { unit: "its cells in the run's pooled 10x library" }
+  # males: "After entraining male flies for 3 days, 4-8-day-old single flies were loaded"
+  # into the ethoscopes that tracked the sequenced flies (Methods, Sleep behavior)
+  sex: male
+  tissue: { fbbt_id: FBbt:00047887, label: adult central brain }
+  # ages from Supplementary Table 1 ("6_9" = 6-9 days): one day -> day N of adulthood; a
+  # range -> mature adult stage (no FBdv term covers a range of days)
+  age_map:
+    "5-7 days": { fbdv_id: FBdv:00007026, label: mature adult stage }
+    "6 days":   { fbdv_id: FBdv:00007081, label: day 6 of adulthood }
+    "6-7 days": { fbdv_id: FBdv:00007026, label: mature adult stage }
+    "6-9 days": { fbdv_id: FBdv:00007026, label: mature adult stage }
+    "7 days":   { fbdv_id: FBdv:00007082, label: day 7 of adulthood }
+  # DGRP lines (Methods: obtained from BDSC) -> FlyBase strain and BDSC stock
+  # (scripts/flybase_stock_strains.py; Chado derived_stock_strain_bloomington). FlyBase has
+  # no stock for DGRP-646, so its strain alone.
+  strain_map:
+    DGRP-88:  [FBsn0000023]
+    DGRP-287: [FBsn0000055]
+    DGRP-303: [FBsn0000057]
+    DGRP-313: [FBsn0000063]
+    DGRP-379: [FBsn0000096]
+    DGRP-441: [FBsn0000117]
+    DGRP-646: [FBsn0000143]
+    DGRP-908: [FBsn0000203]
+  stock_map:
+    DGRP-88:  [FBst0028135]
+    DGRP-287: [FBst0028165]
+    DGRP-303: [FBst0025176]
+    DGRP-313: [FBst0025180]
+    DGRP-379: [FBst0025189]
+    DGRP-441: [FBst0028198]
+    DGRP-908: [FBst0028263]
+  runs:
+    1: { gsm: GSM6856710, sra: SRX18827296, biosample: SAMN32370395 }
+    2: { gsm: GSM6856711, sra: SRX18827297, biosample: SAMN32370394 }
+    3: { gsm: GSM6856712, sra: SRX18827298, biosample: SAMN32370393 }
+    4: { gsm: GSM6856713, sra: SRX18827299, biosample: SAMN32370392 }
+    5: { gsm: GSM6856714, sra: SRX18827300, biosample: SAMN32370391 }
+    6: { gsm: GSM6856715, sra: SRX18827301, biosample: SAMN32370390 }
+    7: { gsm: GSM6856716, sra: SRX18827302, biosample: SAMN32370389 }
+  # Supplementary Table 1, S and W rows: run, DGRP line, condition (state + ZT window of
+  # the treatment; collection at the window's end), age, brains
+  lines:
+    - { run: 1, line: DGRP-441, condition: "S ZT 12-20", age: "6-9 days", brains: 10 }
+    - { run: 1, line: DGRP-88,  condition: "W ZT0-8",    age: "6-9 days", brains: 10 }
+    - { run: 2, line: DGRP-303, condition: "S ZT 12-20", age: "7 days",   brains: 9 }
+    - { run: 2, line: DGRP-313, condition: "S ZT 12-20", age: "6 days",   brains: 1 }
+    - { run: 3, line: DGRP-379, condition: "S ZT 12-20", age: "7 days",   brains: 6 }
+    - { run: 3, line: DGRP-908, condition: "S ZT 12-20", age: "7 days",   brains: 3 }
+    - { run: 4, line: DGRP-379, condition: "S ZT12-14",  age: "6-7 days", brains: 13 }
+    - { run: 4, line: DGRP-646, condition: "S ZT12-14",  age: "6 days",   brains: 2 }
+    - { run: 5, line: DGRP-88,  condition: "S ZT 12-20", age: "7 days",   brains: 7 }
+    - { run: 5, line: DGRP-287, condition: "S ZT 12-20", age: "7 days",   brains: 7 }
+    - { run: 5, line: DGRP-379, condition: "S ZT 12-20", age: "7 days",   brains: 7 }
+    - { run: 6, line: DGRP-287, condition: "W ZT0-8",    age: "6-7 days", brains: 7 }
+    - { run: 6, line: DGRP-441, condition: "W ZT0-8",    age: "5-7 days", brains: 7 }
+    - { run: 7, line: DGRP-303, condition: "W ZT0-8",    age: "6-7 days", brains: 6 }
+    - { run: 7, line: DGRP-379, condition: "W ZT0-8",    age: "7 days",   brains: 7 }
+  # condition code -> words for the Sample label
+  condition_labels:
+    "S ZT 12-20": "asleep at ZT20"
+    "S ZT12-14": "asleep at ZT14"
+    "W ZT0-8": "awake at ZT8"
+  clusterings:
+    - { id: main, name: "Dopp 2024 adult central brain cell types (undisturbed sleep and wake)", all_samples: true }
