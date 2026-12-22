@@ -2147,11 +2147,24 @@ pipeline).
 - **Scope (curator):** the sucrose (control) cells only (4 Samples): the authors' 36
   clusters, made with all 8 samples, restricted to their sucrose cells.
 - **Samples (stage 1):** `build_samples_from_geo.py`, the title pattern matching the
-  "<Sex> Sucrose Rep <n>" GSMs only: 4 Samples / 4 Assays (one 10x library each); *adult
-  stage* (methods: aged 3-5 d; GEO gives no age); *adult brain*; sex from GEO; Canton S (B),
-  no stock named (plain Canton-S strain FBsn0000274 linked). One Clustering.
+  "<Sex> Sucrose Rep <n>" GSMs only (as corrected, below): 4 Samples / 4 Assays (one 10x
+  library each); *adult stage* (methods: aged 3-5 d; GEO gives no age); *adult brain*; sex
+  from the corrected titles; Canton S (B), no stock named (plain Canton-S strain
+  FBsn0000274 linked). One Clustering.
+- **GEO labels corrected (curator 2026-12-22).** GEO's (and the authors' R code's) sex /
+  treatment labels are wrong: roX1 / roX2 are in ~98% of cells of libraries 1-4
+  (GSM4616550-53) and <7% of 5-8, so 1-4 are male and 5-8 female, against GEO's female
+  1-2 / 5-6. Allen et al. 2026, realigned from the FASTQs, label them male sucrose 1-2, male
+  cocaine 3-4, female sucrose 5-6, female cocaine 7-8 (each of their samples matches one
+  library by barcode), consistent with the sex; their labels are followed
+  (`sample_build.title_corrections`). The controls are now libraries 1-2 (male; the former
+  Female_Sucrose_1/2 Samples, ids kept under the corrected names) and 5-6 (female; new
+  Samples); 3-4 (the former Male_Sucrose_1/2, VFBseq_00003270/3272) are male cocaine and no
+  longer loaded. Treatment cannot be checked from the data (activity-regulated genes do
+  not separate the libraries).
 - **Clusters (stage 2):** `projects/baker_2021/build_clusters.py`: the authors' 36 clusters
-  from `cells.txt`, restricted to the sucrose cells (43,824; every cluster has some);
+  from `cells.txt`, restricted to the sucrose cells (41,562 after the 2026-12-22 correction; every cluster
+  has some);
   labelled `<cluster>_<inferred cell type>`, typed by the authors' own "Inferred cell type"
   (SCEA's standardised label kept as `author_scea_label`; it spells cluster 16 two ways).
   Held (`untyped`): the 7 "undetermined" clusters. 22 types to map.
@@ -2168,11 +2181,11 @@ pipeline).
 - **Expression (stage 4).** As for Mokashi: the GEO matrices of the four sucrose libraries
   side by side (`combine_matrices.py`), as CPM; the features are FlyBase annotation ids
   from the same GenBank reference (`features_keyed_by: annotation_id`): 17,451 current (3
-  merges), 30 dropped. 17,448 genes; 22 clusters, 32,981 rows (extent > 0.2); the 14 held
-  clusters (15,208 cells) left out. Markers fit the author types (*Gad1* 0.98 central-brain
-  GABAergic, *VGlut1* 1.0 glutamatergic, *ple* 0.81 / *Vmat* 0.94 dopaminergic, *alrm* /
-  *repo* glia, *ey* Kenyon cells, *ninaE* 0.90 photoreceptors, *Tk* 1.0 tachykinin /
-  neuropeptidergic).
+  merges), 30 dropped. 17,448 genes; 22 clusters, 33,197 rows (extent > 0.2); the 14 held
+  clusters (14,290 cells) left out (after the 2026-12-22 correction). Markers fit the
+  author types (*Gad1* 0.98 central-brain GABAergic, *VGlut1* 1.0 glutamatergic, *ple*
+  0.74 / *Vmat* 0.86 dopaminergic, *alrm* / *repo* glia, *ey* Kenyon cells, *ninaE* 0.78
+  photoreceptors, *Tk* 0.94 tachykinin / neuropeptidergic).
 - **Build (stage 5):** `build_rdf.py`: 1 Dataset, 4 Samples, 4 Assays, 1 Clustering, 22
   Clusters; publication FBrf0251482 from VFB production; `verify_mappings.py` OK (12 FBbt
   terms); the FBbt / FBdv / FBcv terms on the Samples, Assays and Dataset current. Recorded

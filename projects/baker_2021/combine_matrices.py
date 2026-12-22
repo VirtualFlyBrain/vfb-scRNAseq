@@ -20,7 +20,8 @@ import gzip
 from pathlib import Path
 
 CACHE = Path(__file__).resolve().parents[2] / ".cache" / "baker"
-LIBS = ('1_S1_L001', '2_S2_L001', '3_S3_L001', '4_S4_L001')
+# the sucrose (control) libraries as corrected (build_clusters.py CONTROLS)
+LIBS = ('1_S1_L001', '2_S2_L001', '5_S5_L001', '6_S6_L001')
 
 
 def main() -> None:

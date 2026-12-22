@@ -20,17 +20,17 @@
     "site": "vfb:GEO",
     "licence": "vfb:VFBlicense_CC_BY_4_0",
     "assay_type": "FBcv:0009000",
-    "total_gene_count": 13673,
-    "filtered_gene_count": 3634,
+    "total_gene_count": 13506,
+    "filtered_gene_count": 3609,
     "publication": "FlyBase:FBrf0251482"
   },
   {
     "type": "Sample",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003266",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004902",
     "name": "Brains, 3-5 days post-eclosion, Female rep 1 (Baker 2021)",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
     "associated_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003267"
+      "http://virtualflybrain.org/reports/VFBseq_00004903"
     ],
     "neo_label": [
       "Sample"
@@ -46,11 +46,11 @@
   },
   {
     "type": "Sample",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003268",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004904",
     "name": "Brains, 3-5 days post-eclosion, Female rep 2 (Baker 2021)",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
     "associated_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003269"
+      "http://virtualflybrain.org/reports/VFBseq_00004905"
     ],
     "neo_label": [
       "Sample"
@@ -66,11 +66,11 @@
   },
   {
     "type": "Sample",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003270",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003266",
     "name": "Brains, 3-5 days post-eclosion, Male rep 1 (Baker 2021)",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
     "associated_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003271"
+      "http://virtualflybrain.org/reports/VFBseq_00003267"
     ],
     "neo_label": [
       "Sample"
@@ -86,11 +86,11 @@
   },
   {
     "type": "Sample",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003272",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003268",
     "name": "Brains, 3-5 days post-eclosion, Male rep 2 (Baker 2021)",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
     "associated_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003273"
+      "http://virtualflybrain.org/reports/VFBseq_00003269"
     ],
     "neo_label": [
       "Sample"
@@ -106,8 +106,52 @@
   },
   {
     "type": "Assay",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003267",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004903",
     "name": "Brains, 3-5 days post-eclosion, Female rep 1, 10x library (Baker 2021)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004902"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4616554"
+    ],
+    "sra_xref": [
+      "SRX8549645"
+    ],
+    "biosample_xref": [
+      "SAMN15238617"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00004905",
+    "name": "Brains, 3-5 days post-eclosion, Female rep 2, 10x library (Baker 2021)",
+    "method": "FBcv:0009008",
+    "associated_sample_for_assay": [
+      "http://virtualflybrain.org/reports/VFBseq_00004904"
+    ],
+    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
+    "neo_label": [
+      "Assay"
+    ],
+    "geo_xref": [
+      "GSM4616555"
+    ],
+    "sra_xref": [
+      "SRX8549646"
+    ],
+    "biosample_xref": [
+      "SAMN15238616"
+    ]
+  },
+  {
+    "type": "Assay",
+    "id": "http://virtualflybrain.org/reports/VFBseq_00003267",
+    "name": "Brains, 3-5 days post-eclosion, Male rep 1, 10x library (Baker 2021)",
     "method": "FBcv:0009008",
     "associated_sample_for_assay": [
       "http://virtualflybrain.org/reports/VFBseq_00003266"
@@ -129,7 +173,7 @@
   {
     "type": "Assay",
     "id": "http://virtualflybrain.org/reports/VFBseq_00003269",
-    "name": "Brains, 3-5 days post-eclosion, Female rep 2, 10x library (Baker 2021)",
+    "name": "Brains, 3-5 days post-eclosion, Male rep 2, 10x library (Baker 2021)",
     "method": "FBcv:0009008",
     "associated_sample_for_assay": [
       "http://virtualflybrain.org/reports/VFBseq_00003268"
@@ -149,50 +193,6 @@
     ]
   },
   {
-    "type": "Assay",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003271",
-    "name": "Brains, 3-5 days post-eclosion, Male rep 1, 10x library (Baker 2021)",
-    "method": "FBcv:0009008",
-    "associated_sample_for_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003270"
-    ],
-    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "neo_label": [
-      "Assay"
-    ],
-    "geo_xref": [
-      "GSM4616552"
-    ],
-    "sra_xref": [
-      "SRX8549643"
-    ],
-    "biosample_xref": [
-      "SAMN15238619"
-    ]
-  },
-  {
-    "type": "Assay",
-    "id": "http://virtualflybrain.org/reports/VFBseq_00003273",
-    "name": "Brains, 3-5 days post-eclosion, Male rep 2, 10x library (Baker 2021)",
-    "method": "FBcv:0009008",
-    "associated_sample_for_assay": [
-      "http://virtualflybrain.org/reports/VFBseq_00003272"
-    ],
-    "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "neo_label": [
-      "Assay"
-    ],
-    "geo_xref": [
-      "GSM4616553"
-    ],
-    "sra_xref": [
-      "SRX8549644"
-    ],
-    "biosample_xref": [
-      "SAMN15238618"
-    ]
-  },
-  {
     "type": "Clustering",
     "id": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "name": "Baker 2021 adult brain clusters (sucrose controls)",
@@ -201,10 +201,10 @@
       "Clustering"
     ],
     "associated_sample_for_clustering": [
+      "http://virtualflybrain.org/reports/VFBseq_00004902",
+      "http://virtualflybrain.org/reports/VFBseq_00004904",
       "http://virtualflybrain.org/reports/VFBseq_00003266",
-      "http://virtualflybrain.org/reports/VFBseq_00003268",
-      "http://virtualflybrain.org/reports/VFBseq_00003270",
-      "http://virtualflybrain.org/reports/VFBseq_00003272"
+      "http://virtualflybrain.org/reports/VFBseq_00003268"
     ]
   },
   {
@@ -213,7 +213,7 @@
     "name": "Glutamatergic neurons cluster 0 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 3946,
+    "cell_number": 3829,
     "neo_label": [
       "Cluster"
     ],
@@ -221,7 +221,7 @@
       "FBbt:00058208"
     ],
     "total_gene_count": 10810,
-    "filtered_gene_count": 1557
+    "filtered_gene_count": 1623
   },
   {
     "type": "Cluster",
@@ -229,15 +229,15 @@
     "name": "GABAergic neurons cluster 1 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 3727,
+    "cell_number": 3656,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058207"
     ],
-    "total_gene_count": 10917,
-    "filtered_gene_count": 1802
+    "total_gene_count": 10840,
+    "filtered_gene_count": 1826
   },
   {
     "type": "Cluster",
@@ -245,15 +245,15 @@
     "name": "Glutamatergic neurons cluster 3 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 3956,
+    "cell_number": 3525,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058208"
     ],
-    "total_gene_count": 9968,
-    "filtered_gene_count": 968
+    "total_gene_count": 9835,
+    "filtered_gene_count": 1044
   },
   {
     "type": "Cluster",
@@ -261,15 +261,15 @@
     "name": "Optic lobe cluster 4 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 3125,
+    "cell_number": 2605,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00003702"
     ],
-    "total_gene_count": 9557,
-    "filtered_gene_count": 846
+    "total_gene_count": 9431,
+    "filtered_gene_count": 918
   },
   {
     "type": "Cluster",
@@ -277,15 +277,15 @@
     "name": "Olfactory projection neurons cluster 8 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1990,
+    "cell_number": 1805,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00051299"
     ],
-    "total_gene_count": 9128,
-    "filtered_gene_count": 842
+    "total_gene_count": 9097,
+    "filtered_gene_count": 935
   },
   {
     "type": "Cluster",
@@ -293,15 +293,15 @@
     "name": "GABAergic neurons cluster 9 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1713,
+    "cell_number": 1537,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058207"
     ],
-    "total_gene_count": 9496,
-    "filtered_gene_count": 1344
+    "total_gene_count": 9385,
+    "filtered_gene_count": 1433
   },
   {
     "type": "Cluster",
@@ -309,15 +309,15 @@
     "name": "Central brain type B cholinergic neurons cluster 10 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1339,
+    "cell_number": 1434,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058205"
     ],
-    "total_gene_count": 10193,
-    "filtered_gene_count": 2407
+    "total_gene_count": 10275,
+    "filtered_gene_count": 2433
   },
   {
     "type": "Cluster",
@@ -325,15 +325,15 @@
     "name": "Kenyon cells cluster 11 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1067,
+    "cell_number": 1048,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00049825"
     ],
-    "total_gene_count": 8822,
-    "filtered_gene_count": 1459
+    "total_gene_count": 8828,
+    "filtered_gene_count": 1447
   },
   {
     "type": "Cluster",
@@ -341,15 +341,15 @@
     "name": "GABAergic neurons cluster 12 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1036,
+    "cell_number": 1042,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058207"
     ],
-    "total_gene_count": 8964,
-    "filtered_gene_count": 1556
+    "total_gene_count": 8910,
+    "filtered_gene_count": 1579
   },
   {
     "type": "Cluster",
@@ -357,15 +357,15 @@
     "name": "Glia cluster 13 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 960,
+    "cell_number": 1081,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00100499"
     ],
-    "total_gene_count": 9253,
-    "filtered_gene_count": 915
+    "total_gene_count": 9206,
+    "filtered_gene_count": 884
   },
   {
     "type": "Cluster",
@@ -373,7 +373,7 @@
     "name": "Optic lobe neurons cluster 14 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1201,
+    "cell_number": 1096,
     "neo_label": [
       "Cluster"
     ],
@@ -381,7 +381,7 @@
       "FBbt:00003702"
     ],
     "total_gene_count": 8629,
-    "filtered_gene_count": 918
+    "filtered_gene_count": 1029
   },
   {
     "type": "Cluster",
@@ -389,15 +389,15 @@
     "name": "Astrocytes cluster 17 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 723,
+    "cell_number": 821,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00047841"
     ],
-    "total_gene_count": 8870,
-    "filtered_gene_count": 2338
+    "total_gene_count": 9016,
+    "filtered_gene_count": 2181
   },
   {
     "type": "Cluster",
@@ -405,15 +405,15 @@
     "name": "Optic lobe neurons cluster 18 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 1031,
+    "cell_number": 900,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00003702"
     ],
-    "total_gene_count": 8498,
-    "filtered_gene_count": 925
+    "total_gene_count": 8400,
+    "filtered_gene_count": 998
   },
   {
     "type": "Cluster",
@@ -421,15 +421,15 @@
     "name": "Glia cluster 19 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 729,
+    "cell_number": 948,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00100499"
     ],
-    "total_gene_count": 8533,
-    "filtered_gene_count": 603
+    "total_gene_count": 8641,
+    "filtered_gene_count": 579
   },
   {
     "type": "Cluster",
@@ -437,15 +437,15 @@
     "name": "Kenyon cells cluster 20 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 655,
+    "cell_number": 609,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00049825"
     ],
-    "total_gene_count": 8217,
-    "filtered_gene_count": 1158
+    "total_gene_count": 8263,
+    "filtered_gene_count": 1157
   },
   {
     "type": "Cluster",
@@ -453,15 +453,15 @@
     "name": "Central Brain type 2 glutamatergic neurons cluster 21 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 550,
+    "cell_number": 541,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058208"
     ],
-    "total_gene_count": 8968,
-    "filtered_gene_count": 2520
+    "total_gene_count": 8933,
+    "filtered_gene_count": 2482
   },
   {
     "type": "Cluster",
@@ -469,15 +469,15 @@
     "name": "Central brain type 2 monoaminergic neurons cluster 24 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 298,
+    "cell_number": 376,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058201"
     ],
-    "total_gene_count": 8478,
-    "filtered_gene_count": 2483
+    "total_gene_count": 8642,
+    "filtered_gene_count": 2114
   },
   {
     "type": "Cluster",
@@ -485,15 +485,15 @@
     "name": "Dopaminergic neurons cluster 29 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 180,
+    "cell_number": 146,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058206"
     ],
-    "total_gene_count": 7195,
-    "filtered_gene_count": 1274
+    "total_gene_count": 7121,
+    "filtered_gene_count": 1430
   },
   {
     "type": "Cluster",
@@ -501,15 +501,15 @@
     "name": "Photoreceptor cells cluster 30 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 196,
+    "cell_number": 105,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00006009"
     ],
-    "total_gene_count": 7502,
-    "filtered_gene_count": 1153
+    "total_gene_count": 6944,
+    "filtered_gene_count": 1140
   },
   {
     "type": "Cluster",
@@ -517,15 +517,15 @@
     "name": "Glutamatergic neurons cluster 33 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 109,
+    "cell_number": 95,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058208"
     ],
-    "total_gene_count": 6880,
-    "filtered_gene_count": 1942
+    "total_gene_count": 6715,
+    "filtered_gene_count": 1857
   },
   {
     "type": "Cluster",
@@ -533,15 +533,15 @@
     "name": "Tachykinin/neuropeptidergic neurons cluster 34 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 41,
+    "cell_number": 31,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058202"
     ],
-    "total_gene_count": 6156,
-    "filtered_gene_count": 2198
+    "total_gene_count": 6006,
+    "filtered_gene_count": 2378
   },
   {
     "type": "Cluster",
@@ -549,14 +549,14 @@
     "name": "Central brain GABAergic neurons cluster 35 (Baker 2021 adult brain clusters (sucrose controls)) (Baker 2021)",
     "associated_clustering": "http://virtualflybrain.org/reports/VFBseq_00003274",
     "associated_dataset": "http://virtualflybrain.org/reports/VFBseq_00003265",
-    "cell_number": 44,
+    "cell_number": 42,
     "neo_label": [
       "Cluster"
     ],
     "cell_type": [
       "FBbt:00058207"
     ],
-    "total_gene_count": 5981,
-    "filtered_gene_count": 1773
+    "total_gene_count": 6000,
+    "filtered_gene_count": 1730
   }
 ]

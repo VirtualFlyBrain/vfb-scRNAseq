@@ -10,6 +10,9 @@ writes projects/<name>/samples.json. GEO/SRA accessions are dbxrefs, never IRIs.
 `sample_build.sample_groups` ({parsed sample id: sample id}) puts GSMs the titles number
 as separate samples into one biological Sample (e.g. two libraries of one cell
 suspension, per the paper).
+`sample_build.title_corrections` ({GSM: {title, sex, reason}}) replaces a GSM's title
+(and sex) where the curator has shown the GEO record wrong (e.g. Baker 2021: sex from
+roX1/roX2 expression); the GEO title is still recorded as the library id.
 
 Usage:
     uv run python scripts/build_samples_from_geo.py --project kurmangaliyev_2020
@@ -144,8 +147,10 @@ def main() -> None:
     libraries = []   # (parsed, GeoSample)
     by_sample: dict[str, list] = defaultdict(list)
     unmatched = []
+    corrections = sb.get("title_corrections") or {}
     for gsm in series.samples:
-        p = parse(gsm.title)
+        corr = corrections.get(gsm.accession) or {}
+        p = parse(corr.get("title", gsm.title))
         if not p:
             unmatched.append(gsm)
             continue
@@ -183,6 +188,10 @@ def main() -> None:
         # (the schema sex slot is single-valued male/female), without the warning.
         # A title's `sex` group (title_pattern) counts as the GEO value.
         geo_sex = normalize_sex(gsm0.sex_hint) or normalize_sex(members[0][0].get("sex"))
+        # a curator's correction of the GEO record (`sample_build.title_corrections`)
+        corr_sex = normalize_sex((corrections.get(gsm0.accession) or {}).get("sex"))
+        if corr_sex:
+            geo_sex = corr_sex
         cfg_sex = normalize_sex(sb.get("sex"))
         cfg_mixed = str(sb.get("sex", "")).strip().lower() == "mixed"
         sex = geo_sex or cfg_sex
