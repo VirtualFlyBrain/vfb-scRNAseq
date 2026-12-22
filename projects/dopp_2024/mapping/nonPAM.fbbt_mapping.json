@@ -1,0 +1,28 @@
+{
+  "cluster_label": "nonPAM",
+  "working_definition": "The authors' nonPAM cluster: dopaminergic neurons other than PAM neurons (Dopp et al. 2024, Supplementary Table 2; resolution 8, cluster 136).",
+  "searches_performed": [
+    "dopaminergic neuron",
+    "adult dopaminergic neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "adult dopaminergic neuron",
+    "fbbt_id": "FBbt:00058206",
+    "fbbt_definition": "Any dopaminergic neuron of the adult.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "Non-PAM dopaminergic neurons of the central brain, a subset of adult dopaminergic neurons; FBbt has no term for dopaminergic neurons outside the PAM cluster: broad match (as Park 2022's DA clusters).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult dopaminergic PAM neuron",
+      "fbbt_id": "FBbt:00100214",
+      "fbbt_definition": "A dopaminergic neuron whose cell body is located in a cluster of approximately 100 cell bodies in the cortex of the anterior inferior medial protocerebrum of the adult brain (Mao and Davis, 2009). There are multiple subtypes, of which most (but not all) target the medial lobe (Li et al., 2020). They all follow a mushroom body commissure to the contralateral mushroom body (Li et al., 2020). They are secondary neurons, with some belonging to the CREa1A (BAMd1A) hemilineage and some belonging to the CREa2A (DALcm1A) hemilineage (Lee et al., 2020; Truman et al., 2023).",
+      "reason_rejected": "The authors type these cells as not PAM."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00058206 adult dopaminergic neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

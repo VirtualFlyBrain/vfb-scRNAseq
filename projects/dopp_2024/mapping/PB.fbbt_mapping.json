@@ -1,0 +1,25 @@
+{
+  "cluster_label": "PB",
+  "working_definition": "The authors' PB cluster: protocerebral bridge neurons (Dopp et al. 2024, Supplementary Table 2 and Fig. 2 legend; resolution 2, cluster 43). The authors do not say which protocerebral bridge neuron types it holds.",
+  "searches_performed": ["protocerebral bridge neuron", "adult intrinsic protocerebral bridge neuron", "adult central complex neuron"],
+  "best_match": {
+    "fbbt_term": "adult central complex neuron",
+    "fbbt_id": "FBbt:00049819",
+    "fbbt_definition": "Any neuron (FBbt:00005106) that has synaptic IO in region some adult central complex (FBbt:00003632).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "medium"
+  },
+  "justification": "Neurons of the protocerebral bridge, part of the central complex; FBbt has no grouping term for all protocerebral bridge neurons (columnar and intrinsic), so the nearest is adult central complex neuron: broad match (as Park 2022's mFB clusters).",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult intrinsic protocerebral bridge neuron",
+      "fbbt_id": "FBbt:00003666",
+      "fbbt_definition": "Intrinsic neuron of the adult protocerebral bridge. These neurons have somas located in the posterior cell body rind, medial and ventral to the Kenyon cell soma, and fibers that enter the protocerebral bridge laterally.",
+      "reason_rejected": "The authors do not say the cluster is of intrinsic neurons; most protocerebral bridge neurons are columnar neurons that also innervate other central complex neuropils."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00049819 adult central complex neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

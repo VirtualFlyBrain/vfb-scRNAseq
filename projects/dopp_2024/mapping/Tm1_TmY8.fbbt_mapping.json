@@ -1,0 +1,37 @@
+{
+  "cluster_label": "Tm1/TmY8",
+  "working_definition": "The authors' Tm1/TmY8 cluster: transmedullary neurons Tm1 and TmY8 together (Dopp et al. 2024, Supplementary Table 2; resolution 3, cluster 101), from tissue left after removing the optic lobes.",
+  "searches_performed": [
+    "Tm1",
+    "TmY8",
+    "transmedullary neuron Tm1",
+    "transmedullary Y neuron TmY8",
+    "transmedullary neuron"
+  ],
+  "best_match": {
+    "fbbt_term": "transmedullary neuron",
+    "fbbt_id": "FBbt:00003788",
+    "fbbt_definition": "An intrinsic columnar neuron of the optic lobe whose cell body lies in the distal cortex of the medulla and that projects through the medulla and optic chiasm into the lobula. All neurons arborize in the lobula and most, but not all, in the medulla (Fischbach and Dittrich, 1989).",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "Tm1 and TmY8 neurons together; transmedullary neuron is their nearest common FBbt class by morphology (the others are adult cholinergic neuron and Notch ON hemilineage secondary neuron): broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "transmedullary neuron Tm1",
+      "fbbt_id": "FBbt:00003789",
+      "fbbt_definition": "Transmedullary narrow field neuron that terminates in lobula layer 1 with a bleb-type terminal arborization and that has fine arborizations in medulla layer M2 and bleb-type arborizations in M3 and M9 (Fischbach and Dittrich, 1989; Takemura et al., 2011). In the medulla, it receives strong synaptic input from lamina monopolar neuron L2 (Takemura et al., 2011; Takemura et al., 2013). It outputs onto T5 neurons (Shinomiya et al., 2019). It is a cholinergic neuron (Varija Raghu et al., 2011; Shinomiya et al., 2014). There is usually one of these cells per optic column (Nern et al., 2025).",
+      "reason_rejected": "The cluster holds TmY8 neurons too, and the authors give no proportions."
+    },
+    {
+      "fbbt_term": "transmedullary Y neuron TmY8",
+      "fbbt_id": "FBbt:00003826",
+      "fbbt_definition": "Transmedullary Y wide-field neuron that terminates with bleb-type arborizations in lobula layers 4 and 5, and in lobula plate layers 1 and 3. It displays bleb-type arborizations in medulla layers M6 and M10, and has fine arborizations in medulla layers M1, M2, M4, M5 and M6 (Morante and Desplan, 2008; Fischbach and Dittrich, 1989). It is cholinergic (Konstantinides et al., 2022).",
+      "reason_rejected": "As Tm1: the cluster holds both."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00003788 transmedullary neuron.",
+  "new_term_needed": false,
+  "verification_needed": false
+}

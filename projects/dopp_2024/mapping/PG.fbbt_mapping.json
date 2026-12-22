@@ -1,0 +1,25 @@
+{
+  "cluster_label": "PG",
+  "working_definition": "The authors' PG cluster: perineurial glia of the dissected central brain (Dopp et al. 2024, Supplementary Table 2; resolution 4, cluster 81).",
+  "searches_performed": ["perineurial glial cell", "adult brain perineurial glial cell", "adult central brain perineurial glial cell"],
+  "best_match": {
+    "fbbt_term": "adult brain perineurial glial cell",
+    "fbbt_id": "FBbt:00100506",
+    "fbbt_definition": "Small, oblong-shaped glial cell that is part of the (outer) perineurial sheath layer on the surface of the adult brain. It is located on top of the basal glial cell layer that is composed of the subperineurial glial cells.",
+    "match_type": "broad match",
+    "skos_mapping": "skos:broadMatch",
+    "confidence": "high"
+  },
+  "justification": "Perineurial glia of the central brain (optic lobes removed), a subset of adult brain perineurial glial cells; FBbt has no central-brain-specific perineurial glia term: broad match.",
+  "other_candidates": [
+    {
+      "fbbt_term": "adult perineurial glial cell",
+      "fbbt_id": "FBbt:00058251",
+      "fbbt_definition": "Any glial cell (FBbt:00005144) that is part of some adult nervous system (FBbt:00003559) and is part of some perineurial glial sheath (FBbt:00007089).",
+      "reason_rejected": "Less specific than the brain term, which the dissected tissue supports."
+    }
+  ],
+  "recommendation": "Broad match to FBbt:00100506 adult brain perineurial glial cell.",
+  "new_term_needed": false,
+  "verification_needed": false
+}
